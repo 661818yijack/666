@@ -1,2 +1,43 @@
-# 666
-666 · 六六六 — Explore decisions, assumptions and possible outcomes through six views of one decision tree.
+# 666 · 六六六
+
+Explore a decision up to six levels deep. Start with up to six requirements or problem elements, consider up to six alternatives in a group, and follow each path through six levels. Further exploration continues in a linked stage.
+
+This project uses its own first design question as an example. How should 666 present a decision on a phone?
+
+## Try the prototype
+
+Download [web/index.html](web/index.html) and open it in a browser. You can also open the file directly after cloning the repository. No build step is needed.
+
+1. Select “Follow one path” and choose “Branch map”.
+2. At level 3, change “Needs zoom” to “Fits screen”.
+3. Switch to “Compare two options”. Compare Branch map with Reading path. The consequences at levels 4 to 6 change for Branch map.
+4. Open the active options and rule out Orbit as the opening screen. Close the options and choose “Explore from the goal”. You can still use Orbit to inspect the remaining proposals.
+
+The example uses prepared scenarios. It demonstrates the interface and keeps changes in memory during the session. Live AI analysis and automatic view selection are future work.
+
+## Six views of one decision
+
+| To answer this question | Use this view |
+| --- | --- |
+| What outcomes are possible? | Outcome cards |
+| Where did the paths split? | Branch map |
+| What follows from this choice? | Reading path |
+| How do these two options differ? | Paired paths |
+| What happens at the same depth on other paths? | Route map |
+| Which directions can I explore from this goal? | Orbit |
+
+## Read the project documents
+
+- [Current EJJ-MD draft, v0.2](docs/666-project-v0.2.md) covers the objectives, ten requirements and the decision to retain all six views.
+- [First draft, v0.1](docs/history/666-project-v0.1.md) preserves the original definition.
+- [Repository layout decision](docs/decisions/001-repository-layout.md) applies 666 to six possible folder structures.
+
+## Run the checks
+
+From the repository root, run the following command with Node.js 22 or later.
+
+```sh
+node --test tests/views.test.mjs
+```
+
+The [checks](tests/views.test.mjs) exercise the interaction logic in the exported prototype. For a visual check, repeat the example above on a phone and a desktop. Confirm that the controls stay visible and the same assumptions follow you across views.
