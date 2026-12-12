@@ -5,7 +5,7 @@
     "protocol.json": "5ba3322af09b18354018483c0930e025a00e1b6c010035b9c92a0180b566ab60",
     "engine.mjs": "09bad2400ad12879ffed303799d719de25abee19cdcb96b012c7e1a87fe109ca",
     "session.mjs": "4e98fb30c322d7b2524d5f63fac7ef4bdf7cffb335af9ceaadf75750565b89f1",
-    "independent.py": "f3537a93dcb9984ae7c07f83878444961247f0bf15600793499d77127152de0f",
+    "independent.mjs": "4629f7554190579084255e1bab5db81a563ef1fcd9ab7c45255621440f8e6cdf",
     "../s047-preflight.test.mjs": "904b9163ea0d97fe4764e9b72434cd4675a6ad90415f15a74e799225f4b27f28",
     "../research/explore.mjs": "7e646b7805bca27c28c9d8d1e94cc77fe18932c0dea2f4943090790d437cc37f",
     "../../docs/research/s04-7-plan.md": "90521d310ad5be2d1e77407d1dac54aaa4263fd56934bf1e4da8906ce4779214"

@@ -100,14 +100,14 @@ For the next 666 trial, retain evidence counts and the time window. Show both th
 
 The sample favors issues opened early in each month. Reopened issues can change the snapshot closure field and obscure the original sequence of events. The same issue contributes multiple checkpoints and later can enter history. Treat the results as a retrospective comparison of this one type of scenario. They cannot establish causal explanations, human time saved, or performance on arbitrary branching problems.
 
-Run from the repository root with Node.js 22 or later. The independent check uses Python 3.10 or later and jsonschema.
+Run from the repository root with Node.js 22 or later. Install the verification dependencies with `npm ci --ignore-scripts` first.
 
 ```sh
 node tests/w01/compare.mjs
 node tests/w01/compare.mjs records 2025-12
 node tests/w01/compare.mjs log 2025-12
 node --test tests/*.test.mjs
-python3 -B tests/w01/verify.py
+node tests/w01/verify.mjs
 ```
 
-The [Node replay](../../tests/w01/compare.mjs) rebuilds the scores and 1,296 monthly log entries across three designs. The [independent calculation](../../tests/w01/independent.py) checks the three designs overall, by project and by day. The [verifier](../../tests/w01/verify.py) checks 36 monthly records against the schema and compares 60 monthly selections including the controls. The [viewer tests](../../tests/w01-view.test.mjs) exercise all 432 project, month and checkpoint choices.
+The [Node replay](../../tests/w01/compare.mjs) rebuilds the scores and 1,296 monthly log entries across three designs. The [independent calculation](../../tests/w01/independent.mjs) checks the three designs overall, by project and by day. The [verifier](../../tests/w01/verify.mjs) checks 36 monthly records against the schema and compares 60 monthly selections including the controls. The [viewer tests](../../tests/w01-view.test.mjs) exercise all 432 project, month and checkpoint choices.

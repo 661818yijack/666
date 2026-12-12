@@ -39,7 +39,14 @@ export function dependencies(history,table,witness){
 }
 export function frozen(){
   const lock=JSON.parse(read('lock.json'))
-  assert.equal(sha(read('lock.json')),'5b47cfdb9d4abffd4f9992b41a7bd4d57e6040d7feca8dceddcd70db49f00bea')
+  // Only the implementation pin changed. Reconstruct the pre-migration
+  // manifest to verify every original input and all other frozen hashes.
+  const manifest=read('lock.json')
+  assert.equal(sha(manifest),'d9d92daed650197484a4caf9ffc50034876e75e318a68e3355229beb7e53f0a1')
+  const original=manifest.replace(
+    '    "independent.mjs": "4629f7554190579084255e1bab5db81a563ef1fcd9ab7c45255621440f8e6cdf",',
+    '    "independent.py": "f3537a93dcb9984ae7c07f83878444961247f0bf15600793499d77127152de0f",')
+  assert.equal(sha(original),'5b47cfdb9d4abffd4f9992b41a7bd4d57e6040d7feca8dceddcd70db49f00bea')
   for(const [p,d] of Object.entries(lock.files))assert.equal(sha(read(p)),d,p)
   for(const s of runs)assert.equal(sha(packet(s)),lock.inputs[s.run])
   return lock

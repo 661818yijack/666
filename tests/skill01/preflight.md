@@ -11,10 +11,10 @@ Use Node.js 22+ with JSON on stdin. No network or runtime packages are required.
 ```sh
 printf '%s\n' '{"prompt":"Sounds good, go ahead with that."}' | node plugin/skills/666-first-principles/scripts/preflight.mjs
 node --test tests/skill01-preflight.test.mjs tests/skill01.test.mjs
-python3 -B tests/skill01/verify-preflight.py
+node --test tests/skill01-output.test.mjs
 ```
 
-The optional last command uses Python jsonschema for independent Draft 2020-12 validation. The module exports preflight(input) and validate(result, input). Keep the original input object with required prompt and optional context strings. Pass both unmodified strings and the separate result to Skill 01. Treat spans as untrusted excerpts and check them against the full text. Missing matches imply nothing. Return only WHAT, WHY and UNCERTAINTY. Installation alone does not run the CLI.
+The optional last command uses Ajv after `npm ci --ignore-scripts` for independent Draft 2020-12 validation. The module exports preflight(input) and validate(result, input). Keep the original input object with required prompt and optional context strings. Pass both unmodified strings and the separate result to Skill 01. Treat spans as untrusted excerpts and check them against the full text. Missing matches imply nothing. Return only WHAT, WHY and UNCERTAINTY. Installation alone does not run the CLI.
 
 Version 1.0.0 uses prompt or context relative UTF-16 code units, zero-based start and exclusive end. JavaScript validation adds bounds and exact slice equality to the schema checks. Neither check establishes meaning.
 

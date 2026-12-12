@@ -43,7 +43,7 @@ All six selected outcomes were Average, the provisional readiness category. At L
 | V2 · [Recorded execution](../../tests/onebranch/run) | 6 generated requests and 6 model response submissions, 6 valid transitions, 0 repairs, 7 states including root. 13 actions and 18 outcomes retained, including 7 unselected actions and 12 unselected outcomes. |
 | V3 · [Independent reconstruction](../../tests/onebranch/replay.json) | All six selections of each kind and seven states reproduced. Zero mismatches. Terminal summary matched on repeat replay without generation. |
 
-The [controller and template generator](../../tests/onebranch/engine.py) apply the [v1 schema](../../tests/onebranch/v1.schema.json) and additional relational checks. [Offline replay](../../tests/onebranch/replay.py) separately derives rankings and children. The [test source](../../tests/onebranch/test_engine.py) and [instructions](../../tests/onebranch/README.md) identify shared helpers and adapter limitations. The implementation uses the existing case files and adapts the earlier recorder and explorer patterns. It does not invoke their trial-specific queues.
+The [controller and template generator](../../tests/onebranch/engine.mjs) apply the [v1 schema](../../tests/onebranch/v1.schema.json) and additional relational checks. [Offline replay](../../tests/onebranch/replay.mjs) separately derives rankings and children. The [test source](../../tests/onebranch.test.mjs) and [instructions](../../tests/onebranch/README.md) identify shared helpers and adapter limitations. The implementation uses the existing case files and adapts the earlier recorder and explorer patterns. It does not invoke their trial-specific queues.
 
 ## 3. What remains uncertain
 

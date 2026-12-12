@@ -1,3 +1,4 @@
+import { validateOutput } from '../plugin/skills/666-first-principles/scripts/validate-output.mjs';
 import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { join, dirname } from 'node:path';
@@ -9,26 +10,10 @@ const load = path => JSON.parse(readFileSync(join(root, path), 'utf8'));
 const cases = load('tests/skill01/cases.json');
 const responses = load('tests/skill01/responses.json');
 const prior = load('tests/s02/requests.json');
-const keys = ['UNCERTAINTY', 'WHAT', 'WHY'];
 const byId = new Map(responses.map(({ id, ...answer }) => [id, answer]));
 
 function validate(answer) {
-  assert.equal(typeof answer, 'object');
-  assert.ok(answer && !Array.isArray(answer));
-  assert.deepEqual(Object.keys(answer).sort(), keys, 'exactly WHAT, WHY and UNCERTAINTY');
-  for (const field of ['WHAT', 'WHY']) {
-    const value = answer[field];
-    assert.ok(value === null || (typeof value === 'string' && value.trim().length > 0 && value.length <= 400), field);
-  }
-  assert.ok(Array.isArray(answer.UNCERTAINTY));
-  assert.ok(answer.UNCERTAINTY.length <= 3);
-  for (const value of answer.UNCERTAINTY) {
-    assert.ok(typeof value === 'string' && value.trim() && value.length <= 240);
-  }
-  // Detect obvious decomposition; this is NOT a semantic proof of no advice.
-  for (const value of [answer.WHAT, answer.WHY, ...answer.UNCERTAINTY]) {
-    if (value !== null) assert.doesNotMatch(value, /(?:^|\n)\s*(?:step\s*\d+|\d+\.\s+|[-*]\s+)/i);
-  }
+  assert.deepEqual(validateOutput(answer), {valid:true, errors:[]});
 }
 
 test('source cases still point to unchanged S02 inputs', () => {

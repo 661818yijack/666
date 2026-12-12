@@ -92,3 +92,22 @@ test('CLI equals module byte for byte', () => {
   assert.equal(run.status, 0);
   assert.equal(run.stdout, JSON.stringify(preflight(input)) + '\n');
 });
+
+// Retain the extra parsing boundaries from the retired comparison executable.
+test('format, casing, digit and context regression examples', () => {
+  check('We need an XML validator. Our current choice is Rust.', [
+    ['stated_goal','We need an XML validator'], ['settled_decision','Our current choice is Rust']
+  ]);
+  check('We need a JSON parser. We have chosen Go. Give me the language.', [
+    ['stated_goal','We need a JSON parser'], ['settled_decision','We have chosen Go']
+  ]);
+  check('A full investigation takes 12 hours.', [['constraint','A full investigation takes 12 hours']]);
+  check('THE MODEL INCLUDED CANCELLED ORDERS IN THE SALES TOTAL.', [
+    ['observation','THE MODEL INCLUDED CANCELLED ORDERS IN THE SALES TOTAL']
+  ]);
+  check('The sales guide excludes cancelled orders.', [['constraint','The sales guide excludes cancelled orders']]);
+  check('We can afford ٣ reviews per day.', []);
+  check('🤔\r\n  Sounds good, go ahead with that.', [warning]);
+  check(requests.Q6, [warning], 'We have chosen Python.');
+  check(requests.Q6, [['constraint','不要改变截止日期','context'],warning], '🙂。不要改变截止日期。');
+});

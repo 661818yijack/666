@@ -46,33 +46,35 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 - [First draft, v0.1](docs/history/666-project-v0.1.md) preserves the original definition.
 - [Repository layout decision](docs/decisions/001-repository-layout.md) applies 666 to six possible folder structures.
 
-## Package the ChatGPT plugin
+## Run the checks and build the plugin
 
-[plugin/](plugin/) is the installable package root. JavaScript is the canonical Preflight implementation. [Rust](experiments/preflight-rust/) and its existing offline archive remain experimental. Skill 01 still runs from instructions alone. Packaging the script does not invoke it or update an installed plugin.
-
-From the repository root, use Python 3.10+ and Node.js 22+. Choose a new ZIP filename on each build.
+Use Node.js 22+ from the repository root. Install locked development dependencies for schema checks (Ajv), archive processing (fflate) and Unicode case folding in the [one-branch controller](tests/onebranch/README.md).
 
 ```sh
-python3 tools/package_plugin.py 666-plugin.zip
-python3 -m zipfile -l 666-plugin.zip
-node --test tests/plugin-package.test.mjs
-```
-
-The [builder](tools/package_plugin.py) includes only the manifest, Skill 01 instructions, schema and JavaScript CLI. The manifest sits at the ZIP root. Add any future resources to both the allowlist and the independent package test. The test checks the extracted CLI directly. See the [Preflight report](tests/skill01/preflight.md) for manual usage and limitations.
-
-## Run the checks
-
-From the repository root, run the following command with Node.js 22 or later and Python 3.10+ for the package test.
-
-```sh
+npm ci --ignore-scripts
 node --test tests/*.test.mjs
+node tools/package_plugin.mjs 666-plugin.zip
 ```
 
-Run `node tests/w01/compare.mjs` to reproduce the [W01 results](tests/w01/results.json) offline. Add `records 2025-12` to inspect the three records or `log 2025-12` to follow the changes at each level. Use any month in 2025. Run `python3 -B tests/w01/verify.py` with Python 3.10 or later and the `jsonschema` package for independent scoring and schema checks.
+Choose a new output filename for each build. The [builder](tools/package_plugin.mjs) includes six files from [plugin/](plugin/). The manifest is at the ZIP root. Skill 01 includes its instructions, Preflight and output validation scripts, and their separate schemas. The [package test](tests/plugin-package.test.mjs) checks reproducibility, the allowlist, source bytes and both extracted scripts.
+
+### Check a Skill 01 answer
+
+```sh
+node plugin/skills/666-first-principles/scripts/validate-output.mjs < answer.json
+```
+
+The script accepts one JSON object on stdin. Exit 0 means structural success. Exit 1 reports the first error with a path and reason. The result is separate from the original answer. The module exports `validateRaw(text)` and `validateOutput(object)`. Use the raw entry point to catch duplicate keys. WHAT and WHY accept nonblank text or literal null. UNCERTAINTY accepts up to three nonblank strings. The JS checks enforce 400 and 240 UTF-16 code units respectively and reject obvious step lists. The [schema](plugin/skills/666-first-principles/schemas/output.schema.json) counts characters, so it alone cannot enforce those Unicode boundaries.
+
+Both packaged scripts run on Node without npm dependencies. Installation alone does not invoke either one. [Preflight](tests/skill01/preflight.md) checks evidence spans. Compare the answer with the prompt and supplied context separately using the [review criteria](tests/skill01/results.md). Even a structurally valid answer can invent a cause or reopen a settled decision.
+
+### Research checks
+
+Run `node tests/w01/compare.mjs` to reproduce the [W01 results](tests/w01/results.json) offline. Add `records 2025-12` to inspect the three records or `log 2025-12` to follow the changes at each level. Use any month in 2025. Run `node tests/w01/verify.mjs` for independent scoring and schema checks.
 
 Run `node tests/s047e/compare.mjs` to verify the input and response hashes and reproduce the scenario comparison. The [replay tests](tests/s047e-results.test.mjs) check the saved scores and the forecast collection.
 
-Run `node tests/s047/score.mjs` to replay the 24 Stage 4.7 sessions. The [coverage check](tests/s047/coverage.mjs) probes untested transitions. Run `python3 -B tests/s047/crosscheck.py` with Python 3.10 or later for an independent score.
+Run `node tests/s047/score.mjs` to replay the 24 Stage 4.7 sessions. The [coverage check](tests/s047/coverage.mjs) probes untested transitions. Run `node tests/s047/crosscheck.mjs` for an independent score.
 
 Run `node tests/s046/compare.mjs` to replay both routing policies on both sets of recorded reviews. The [Stage 4.6 checks](tests/s046-results.test.mjs) verify the traces and [saved comparison](tests/s046/results.json) without new model calls.
 
