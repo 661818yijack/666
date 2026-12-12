@@ -19,3 +19,22 @@ Supply one UTF-8 JSON object containing a prompt string and optional context str
 The same conservative rules and limitations apply as described in [the original report](../../tests/skill01/preflight.md). Keep the complete input for Skill 01. The evidence alone cannot establish intent or permission.
 
 Four Rust tests passed. The comparison checked 14 existing prompts and 25 additional inputs, running Rust twice per input. All 39 matched the parsed JavaScript result and passed the JavaScript source validator. The 47 existing focused Node checks also passed. These checks establish agreement on this sample only. No accuracy or performance advantage was measured. Keep the port experimental while the rules are duplicated.
+
+## Run the prebuilt executable
+
+From experiments/preflight-rust on x86-64 Linux (including compatible WSL2 distributions) with glibc 2.34+ and libgcc_s:
+
+```sh
+sha256sum -c dist/SHA256SUMS &&
+mkdir -p target/prebuilt &&
+tar -xzf dist/preflight-linux-x86_64.tar.gz -C target/prebuilt &&
+printf '%s\n' '{"prompt":"We have chosen Rust."}' | ./target/prebuilt/preflight
+```
+
+This archive contains the executable built from a086f602cc0aa09ab748d7b5f14c06f9d966dc05 with Rust 1.88.0 on Debian 13. It runs without Cargo, Node or Python. For a native Windows or ARM build, compile from source on the target platform.
+
+Build command after fetching the locked dependencies:
+
+```sh
+CARGO_PROFILE_RELEASE_STRIP=symbols CARGO_PROFILE_RELEASE_OPT_LEVEL=s cargo build --locked --offline --release
+```
