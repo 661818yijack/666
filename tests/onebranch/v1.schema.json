@@ -1,0 +1,661 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "response": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {
+            "when": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "assumption": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "bp": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 10000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "why": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "uncertainty": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "cost": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "action",
+                  "bp",
+                  "why",
+                  "uncertainty"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 6,
+              "uniqueItems": true
+            },
+            "target": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "outcomes": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "category": {
+                    "enum": [
+                      "Best",
+                      "Average",
+                      "Worst"
+                    ]
+                  },
+                  "change": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "phase": {
+                    "enum": [
+                      "Vision",
+                      "Requirements",
+                      "Use Cases"
+                    ]
+                  },
+                  "bp": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  },
+                  "why": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "uncertainty": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "category",
+                  "change",
+                  "phase",
+                  "bp",
+                  "why",
+                  "uncertainty"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 3,
+              "maxItems": 3,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "when",
+            "assumption",
+            "actions",
+            "target",
+            "outcomes"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "when": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "assumption": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "actions": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "action": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "bp": {
+                    "anyOf": [
+                      {
+                        "type": "integer",
+                        "minimum": 0,
+                        "maximum": 10000
+                      },
+                      {
+                        "type": "null"
+                      }
+                    ]
+                  },
+                  "why": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "uncertainty": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  },
+                  "cost": {
+                    "type": "string",
+                    "pattern": "\\S"
+                  }
+                },
+                "required": [
+                  "action",
+                  "bp",
+                  "why",
+                  "uncertainty"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1,
+              "maxItems": 6,
+              "uniqueItems": true
+            },
+            "stop": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "enum": [
+                    "goal_reached",
+                    "missing_evidence",
+                    "no_feasible_action",
+                    "insufficient_basis",
+                    "blocked",
+                    "repeated_state"
+                  ]
+                },
+                "reason": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "support": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "remaining": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "resume": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "code",
+                "reason",
+                "support",
+                "remaining",
+                "resume"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "when",
+            "assumption",
+            "actions",
+            "stop"
+          ],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "stop": {
+              "type": "object",
+              "properties": {
+                "code": {
+                  "enum": [
+                    "goal_reached",
+                    "missing_evidence",
+                    "no_feasible_action",
+                    "insufficient_basis",
+                    "blocked",
+                    "repeated_state"
+                  ]
+                },
+                "reason": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "support": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "remaining": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "resume": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "code",
+                "reason",
+                "support",
+                "remaining",
+                "resume"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "stop"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "state": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 6
+        },
+        "parent": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "parentHash": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "scenario": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "phase": {
+          "enum": [
+            "Vision",
+            "Requirements",
+            "Use Cases"
+          ]
+        },
+        "incoming": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "action": {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                "outcome": {
+                  "type": "string",
+                  "pattern": "\\S"
+                }
+              },
+              "required": [
+                "action",
+                "outcome"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "assumptions": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "minItems": 0,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "hypothetical": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "id",
+        "level",
+        "parent",
+        "parentHash",
+        "scenario",
+        "phase",
+        "incoming",
+        "assumptions",
+        "hypothetical"
+      ],
+      "additionalProperties": false
+    },
+    "transition": {
+      "type": "object",
+      "properties": {
+        "parent": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "actions": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "action": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "bp": {
+                "anyOf": [
+                  {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 10000
+                  },
+                  {
+                    "type": "null"
+                  }
+                ]
+              },
+              "why": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "uncertainty": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "cost": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "id",
+              "action",
+              "bp",
+              "why",
+              "uncertainty"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1,
+          "maxItems": 6,
+          "uniqueItems": true
+        },
+        "selectedAction": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "category": {
+                "enum": [
+                  "Best",
+                  "Average",
+                  "Worst"
+                ]
+              },
+              "change": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "phase": {
+                "enum": [
+                  "Vision",
+                  "Requirements",
+                  "Use Cases"
+                ]
+              },
+              "bp": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 10000
+              },
+              "why": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "uncertainty": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "id",
+              "category",
+              "change",
+              "phase",
+              "bp",
+              "why",
+              "uncertainty"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 3,
+          "maxItems": 3,
+          "uniqueItems": true
+        },
+        "selectedOutcome": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "when": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "assumption": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "child": {
+          "type": "object",
+          "properties": {
+            "id": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "level": {
+              "type": "integer",
+              "minimum": 0,
+              "maximum": 6
+            },
+            "parent": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "parentHash": {
+              "anyOf": [
+                {
+                  "type": "string",
+                  "pattern": "\\S"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "scenario": {
+              "type": "string",
+              "pattern": "\\S"
+            },
+            "phase": {
+              "enum": [
+                "Vision",
+                "Requirements",
+                "Use Cases"
+              ]
+            },
+            "incoming": {
+              "anyOf": [
+                {
+                  "type": "object",
+                  "properties": {
+                    "action": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    },
+                    "outcome": {
+                      "type": "string",
+                      "pattern": "\\S"
+                    }
+                  },
+                  "required": [
+                    "action",
+                    "outcome"
+                  ],
+                  "additionalProperties": false
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "assumptions": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "minItems": 0,
+              "maxItems": 6,
+              "uniqueItems": true
+            },
+            "hypothetical": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "id",
+            "level",
+            "parent",
+            "parentHash",
+            "scenario",
+            "phase",
+            "incoming",
+            "assumptions",
+            "hypothetical"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "parent",
+        "actions",
+        "selectedAction",
+        "outcomes",
+        "selectedOutcome",
+        "when",
+        "assumption",
+        "child"
+      ],
+      "additionalProperties": false
+    },
+    "stop": {
+      "type": "object",
+      "properties": {
+        "code": {
+          "enum": [
+            "goal_reached",
+            "missing_evidence",
+            "no_feasible_action",
+            "insufficient_basis",
+            "blocked",
+            "repeated_state"
+          ]
+        },
+        "reason": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "support": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "remaining": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "resume": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "code",
+        "reason",
+        "support",
+        "remaining",
+        "resume"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$ref": "#/$defs/response"
+}
