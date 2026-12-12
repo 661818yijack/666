@@ -1,0 +1,179 @@
+{
+  "bytes": {
+    "B": 102415,
+    "U": 102126,
+    "U_index_sensitivity": 95574
+  },
+  "monthlyBytes": {
+    "B": [
+      8569,
+      8533,
+      8588,
+      8594,
+      8437,
+      8507,
+      8472,
+      8552,
+      8582,
+      8596,
+      8520,
+      8465
+    ],
+    "U": [
+      8504,
+      8515,
+      8509,
+      8519,
+      8493,
+      8504,
+      8500,
+      8520,
+      8523,
+      8518,
+      8501,
+      8520
+    ],
+    "U_index_sensitivity": [
+      7958,
+      7969,
+      7963,
+      7973,
+      7947,
+      7958,
+      7954,
+      7974,
+      7977,
+      7972,
+      7955,
+      7974
+    ]
+  },
+  "rankings": 12,
+  "coverage": [
+    0.4156667212457202,
+    0.41566672124572024
+  ],
+  "days": [
+    26498.745243055557,
+    63749.98018518518
+  ],
+  "validation": {
+    "B": {
+      "self": [
+        true,
+        false
+      ],
+      "reverse": [
+        true,
+        false
+      ],
+      "impossible": [
+        true,
+        false
+      ],
+      "negative": [
+        false,
+        false
+      ],
+      "range": [
+        false,
+        false
+      ],
+      "missing": [
+        false,
+        false
+      ],
+      "wrongWeight": [
+        true,
+        false
+      ],
+      "missingParent": [
+        true,
+        false
+      ],
+      "unknownWithSupport": [
+        true,
+        false
+      ],
+      "zeroThenUnknown": [
+        true,
+        true
+      ],
+      "zeroInsteadOfUnknown": [
+        true,
+        false
+      ]
+    },
+    "U": {
+      "self": [
+        true,
+        false
+      ],
+      "reverse": [
+        true,
+        false
+      ],
+      "impossible": [
+        true,
+        false
+      ],
+      "negative": [
+        false,
+        false
+      ],
+      "range": [
+        false,
+        false
+      ],
+      "missing": [
+        false,
+        false
+      ],
+      "wrongWeight": [
+        true,
+        false
+      ],
+      "missingParent": [
+        true,
+        false
+      ],
+      "unknownWithSupport": [
+        true,
+        false
+      ],
+      "zeroThenUnknown": [
+        true,
+        true
+      ],
+      "zeroInsteadOfUnknown": [
+        true,
+        false
+      ]
+    }
+  },
+  "opening": [
+    0.22368922325102894,
+    0.22368922325102883,
+    12960
+  ],
+  "conditional": [
+    0.12077421850640803,
+    0.12077421850640797,
+    8739
+  ],
+  "Bstep": {
+    "exact": 432,
+    "max": 0.0,
+    "outside": 0
+  },
+  "Bpath": {
+    "exact": 432,
+    "max": 0.0,
+    "outside": 0
+  },
+  "storedB": {
+    "exact": 413,
+    "max": 5.551115123125783e-17,
+    "outside": 0
+  }
+}

@@ -1,0 +1,174 @@
+{
+  "type": "object",
+  "properties": {
+    "arm": {
+      "const": "U"
+    },
+    "asOf": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "previous": {
+      "oneOf": [
+        {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "direction": {
+      "const": "forward"
+    },
+    "event": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source": {
+      "const": "GitHub issues"
+    },
+    "latest": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "rankBy": {
+      "const": "survivalAt60"
+    },
+    "earliest": {
+      "type": "string",
+      "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+    },
+    "recentMass": {
+      "const": 0.5
+    },
+    "scenarios": {
+      "type": "array",
+      "minItems": 6,
+      "maxItems": 6,
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "links": {
+            "type": "array",
+            "minItems": 6,
+            "maxItems": 6,
+            "items": {
+              "$ref": "#/$defs/evidenceLink"
+            }
+          }
+        },
+        "required": [
+          "id",
+          "links"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "basis": {
+      "const": "frequency"
+    }
+  },
+  "required": [
+    "arm",
+    "asOf",
+    "previous",
+    "direction",
+    "event",
+    "source",
+    "latest",
+    "rankBy",
+    "earliest",
+    "recentMass",
+    "scenarios",
+    "basis"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "weight": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Probability on [0,1]. Null denotes a parent with no support."
+    },
+    "evidenceLink": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "when": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "weight": {
+          "$ref": "#/$defs/weight"
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scenario": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sampleSize": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "occurrences": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "impact": {},
+        "cost": {},
+        "duration": {},
+        "dependencies": {},
+        "alternatives": {},
+        "tags": {},
+        "assumptions": {},
+        "stopReason": {}
+      },
+      "required": [
+        "id",
+        "parent",
+        "when",
+        "weight",
+        "why",
+        "scenario",
+        "sampleSize",
+        "occurrences"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema"
+}

@@ -1,0 +1,94 @@
+{
+  "B": {
+    "self": [
+      true,
+      false
+    ],
+    "reverse": [
+      true,
+      false
+    ],
+    "impossible": [
+      true,
+      false
+    ],
+    "negative": [
+      false,
+      false
+    ],
+    "range": [
+      false,
+      false
+    ],
+    "missing": [
+      false,
+      false
+    ],
+    "wrongWeight": [
+      true,
+      false
+    ],
+    "missingParent": [
+      true,
+      false
+    ],
+    "unknownWithSupport": [
+      true,
+      false
+    ],
+    "zeroThenUnknown": [
+      true,
+      true
+    ],
+    "zeroInsteadOfUnknown": [
+      true,
+      false
+    ]
+  },
+  "U": {
+    "self": [
+      true,
+      false
+    ],
+    "reverse": [
+      true,
+      false
+    ],
+    "impossible": [
+      true,
+      false
+    ],
+    "negative": [
+      false,
+      false
+    ],
+    "range": [
+      false,
+      false
+    ],
+    "missing": [
+      false,
+      false
+    ],
+    "wrongWeight": [
+      true,
+      false
+    ],
+    "missingParent": [
+      true,
+      false
+    ],
+    "unknownWithSupport": [
+      true,
+      false
+    ],
+    "zeroThenUnknown": [
+      true,
+      true
+    ],
+    "zeroInsteadOfUnknown": [
+      true,
+      false
+    ]
+  }
+}
