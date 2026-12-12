@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "666 Skill 01 preflight 1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "evidence", "warnings"],
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "evidence": {"type": "array", "items": {"$ref": "#/$defs/evidence"}},
+    "warnings": {"type": "array", "items": {"$ref": "#/$defs/warning"}}
+  },
+  "$defs": {
+    "span": {
+      "type": "object",
+      "required": ["kind", "source", "text", "start", "end"],
+      "properties": {
+        "source": {"enum": ["prompt", "context"]},
+        "text": {"type": "string", "minLength": 1},
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1}
+      }
+    },
+    "evidence": {
+      "$ref": "#/$defs/span",
+      "properties": {
+        "kind": {"enum": ["stated_goal", "observation", "constraint", "settled_decision", "open_decision", "stated_unknown"]}
+      },
+      "unevaluatedProperties": false
+    },
+    "warning": {
+      "$ref": "#/$defs/span",
+      "properties": {"kind": {"const": "unresolved_reference"}},
+      "unevaluatedProperties": false
+    }
+  }
+}
