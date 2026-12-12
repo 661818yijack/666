@@ -1,0 +1,11 @@
+{
+  "tests/s045/pilot/design.json": "a1c4cba84df0746184d43c24e9c29a7089b97170aea134f6c1c27095f738e53a",
+  "tests/s045/pilot/review.md": "0f9f519a737cc6167bbf1d490f2d3e4dc167bb300bb47ff1bc0e6cb5ee411e24",
+  "tests/s045/pilot/calibration.md": "2e39a197ed30bd8c230d8e279a3320e2368ca973946fc01809bfe81e744e3afc",
+  "tests/s045/recorder.mjs": "494ae662eeea8eb16c37afab4ca19166a479cf393b80b8e3430e7d40f1c0496c",
+  "tests/s045/audit/A.json": "9cb7f12c5b98e11c8a75eff9b360aabb7a65379544354ef21414a1424afcc290",
+  "tests/s045/audit/B.json": "c0f451532769ca5efbe0478066d61ce80778123fc9a6857946ebe02aee54b2c8",
+  "tests/s045/manifest.json": "ecd269d4882e181f414a4f774211a9a6054c89a408ef360e9521d6ee87e97fbc",
+  "tests/s045-fixtures.test.mjs": "e2907c7f2b95bc0019ebf519f6fda5ffb1f3b2a02fb28af1913c0ff8d05192d0",
+  "tests/s045-integrity.test.mjs": "15fe2530d2503361acca02861e0360f02719fa1b3bbb874bab57cf473c0c1e24"
+}

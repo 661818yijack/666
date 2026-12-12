@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [Stage 4.5 results](docs/research/s04-5-results.md) cover the 16 saved answers and four rejected pilot replies. The report explains why a Stage 4.6 trial is recommended.
 - The [Stage 4.5 plan](docs/research/s04-5-plan.md) proposes how to track changes and explain why each branch stops before the Stage 5 comparison.
 - The [Stages 1–4 review](docs/research/666-s01-s04-review.md) summarizes what the original eight answer pairs can show.
 - The [S04 report](docs/research/s04-results.md) includes all eight 666 responses and the word counts for both runs.
@@ -45,5 +46,7 @@ From the repository root, run the following command with Node.js 22 or later.
 ```sh
 node --test tests/*.test.mjs
 ```
+
+The [Stage 4.5 checks](tests/s045-results.test.mjs) verify the saved readings, pilot records and failure diagnosis. Run `node tests/s045/recorder.mjs check` to replay the recorded outcomes locally.
 
 The [input checks](tests/s02.test.mjs) verify the frozen requests, reader assignments and recorded classifications. The [baseline checks](tests/s03.test.mjs) verify the ordinary responses. The [Stage 4 checks](tests/s04.test.mjs) verify the 666 responses and the matching inputs across both runs. The [prototype checks](tests/views.test.mjs) exercise the interaction logic in the exported prototype. For a visual check, repeat the example above on a phone and a desktop. Confirm that the controls stay visible and the same assumptions follow you across views.

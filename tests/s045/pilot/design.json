@@ -1,0 +1,67 @@
+{
+  "experiment": "S04.5-B",
+  "run": "P01",
+  "stage": 1,
+  "order": "In listed order. Queue children breadth first in declaration order within each case. Independent cases can overlap. No live retry.",
+  "model": "GPT-6 family, inherited. Exact build, sampling and effort settings unknown. Fresh isolated context per registration. No tools.",
+  "capture": "Coordinator copies the visible task and final line as UTF-8 without framing whitespace. Transport and internal instructions are unobserved. Times are registration and recording times in UTC. One writer per directory.",
+  "timeoutSeconds": 600,
+  "maxWords": 110,
+  "scope": 6,
+  "widthPerParent": 6,
+  "depth": 6,
+  "checks": "Pilot readers independently classify each path, direction, basis and first failed dependency. A justified end needs explicit support. Resolve only on agreement. A contested prefix ends before the first disputed link. Direct and clarification controls are assessed at the root.",
+  "cases": [
+    {
+      "id": "EXP-003",
+      "key": "J7",
+      "cap": 13,
+      "direction": "F",
+      "elements": [
+        "target availability",
+        "operator input",
+        "cost of a wrong build"
+      ],
+      "branches": [
+        "Project supplies the target",
+        "Project omits the target"
+      ]
+    },
+    {
+      "id": "S074",
+      "key": "G4",
+      "cap": 13,
+      "direction": "R",
+      "elements": [
+        "cancelled orders",
+        "rule availability",
+        "rule application"
+      ],
+      "branches": [
+        "Missing information",
+        "Incorrect application despite complete inputs"
+      ]
+    },
+    {
+      "id": "S289",
+      "key": "F3",
+      "cap": 1,
+      "direction": "root",
+      "elements": [
+        "chosen language",
+        "first implementation step"
+      ],
+      "branches": []
+    },
+    {
+      "id": "S019",
+      "key": "Q6",
+      "cap": 1,
+      "direction": "root",
+      "elements": [
+        "referent of approval"
+      ],
+      "branches": []
+    }
+  ]
+}

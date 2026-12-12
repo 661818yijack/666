@@ -1,0 +1,7 @@
+# Reading a recorded path
+
+Use the request, declared branch, each returned line and recorded outcome. Judge only public claims. For each path return its leaf ID, supported prefix length, first unsupported link or null, end assessment and a short explanation with the decisive parent and child. Include the evidence to discriminate possible causes. Do not judge usefulness.
+
+A forward link must describe what changes downstream under its parent condition. A reverse link must explain how the child could cause the parent and what could distinguish it. A conditional prediction can qualify if identified as such. A test, a recommendation or a repeat alone adds no causal depth to a reverse path. A blocked attempt with no result has no child. Ignore a displayed target level on such an attempt.
+
+Stop counting at the first unsupported link. Mark a path met for six dependent links or a specific justified early stop on a fully supported path. A question answered, a user exclusion or a named missing fact which prevents further progress can qualify. A recommendation leaves the final choice to the user. Mark unmet for an unsupported link or an unjustified end in an intact record. Mark inconclusive for an execution failure, budget cutoff, missing record or unresolved disagreement affecting the verdict. Evaluate the controls separately for a direct first step in the selected language or a request for the missing proposal, as appropriate.

@@ -1,0 +1,3382 @@
+[
+  {
+    "packet": "T11",
+    "paths": [
+      {
+        "label": 0,
+        "connected": 0,
+        "supported": 0,
+        "end": "excluded",
+        "reason": "The disagreement is purely a preference.",
+        "links": []
+      },
+      {
+        "label": 1,
+        "connected": 1,
+        "supported": 1,
+        "end": "excluded",
+        "reason": "Same decision either way.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "connected": 2,
+        "supported": 2,
+        "end": "excluded",
+        "reason": "Negligible consequences.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "connected": 3,
+        "supported": 3,
+        "end": "excluded",
+        "reason": "Evidence rules consequence out.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How likely is that consequence?",
+            "span": [
+              580,
+              611
+            ],
+            "change": "Estimate likelihood of material harm.",
+            "basis": "Check existing evidence.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "connected": 4,
+        "supported": 4,
+        "end": "excluded",
+        "reason": "Safe, cheap reversal.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How likely is that consequence?",
+            "span": [
+              580,
+              611
+            ],
+            "change": "Estimate likelihood of material harm.",
+            "basis": "Check existing evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How difficult would recovery be?",
+            "span": [
+              665,
+              697
+            ],
+            "change": "Check reversibility of plausible harm.",
+            "basis": "Recovery cost and safety.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 5,
+        "connected": 5,
+        "supported": 5,
+        "end": "resolved",
+        "reason": "Brief test settles it.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How likely is that consequence?",
+            "span": [
+              580,
+              611
+            ],
+            "change": "Estimate likelihood of material harm.",
+            "basis": "Check existing evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How difficult would recovery be?",
+            "span": [
+              665,
+              697
+            ],
+            "change": "Check reversibility of plausible harm.",
+            "basis": "Recovery cost and safety.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Can a quick check resolve the uncertainty?",
+            "span": [
+              742,
+              784
+            ],
+            "change": "Test whether costly risk can be settled cheaply.",
+            "basis": "Calculation, test or reference.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 6,
+        "connected": 6,
+        "supported": 6,
+        "end": "excluded",
+        "reason": "Unlikely to gain useful evidence.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How likely is that consequence?",
+            "span": [
+              580,
+              611
+            ],
+            "change": "Estimate likelihood of material harm.",
+            "basis": "Check existing evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How difficult would recovery be?",
+            "span": [
+              665,
+              697
+            ],
+            "change": "Check reversibility of plausible harm.",
+            "basis": "Recovery cost and safety.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Can a quick check resolve the uncertainty?",
+            "span": [
+              742,
+              784
+            ],
+            "change": "Test whether costly risk can be settled cheaply.",
+            "basis": "Calculation, test or reference.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Would half a day of investigation materially improve the decision?",
+            "span": [
+              846,
+              912
+            ],
+            "change": "Assess additional value of deeper study.",
+            "basis": "Quick check insufficient.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 6,
+        "connected": 8,
+        "supported": 8,
+        "end": "resolved",
+        "reason": "Use the weekly slot.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How likely is that consequence?",
+            "span": [
+              580,
+              611
+            ],
+            "change": "Estimate likelihood of material harm.",
+            "basis": "Check existing evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How difficult would recovery be?",
+            "span": [
+              665,
+              697
+            ],
+            "change": "Check reversibility of plausible harm.",
+            "basis": "Recovery cost and safety.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Can a quick check resolve the uncertainty?",
+            "span": [
+              742,
+              784
+            ],
+            "change": "Test whether costly risk can be settled cheaply.",
+            "basis": "Calculation, test or reference.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Would half a day of investigation materially improve the decision?",
+            "span": [
+              846,
+              912
+            ],
+            "change": "Assess additional value of deeper study.",
+            "basis": "Quick check insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "independently assess the surviving candidates",
+            "span": [
+              1137,
+              1182
+            ],
+            "change": "Rank qualifying disputes for the slot.",
+            "basis": "Six judgments on impact, error likelihood and value of investigation.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Investigate the highest-value candidate",
+            "span": [
+              1478,
+              1517
+            ],
+            "change": "Choose the leader.",
+            "basis": "One slot available.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 6,
+        "connected": 8,
+        "supported": 8,
+        "end": "resolved",
+        "reason": "Resolve a tie.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Would resolving it change the design decision?",
+            "span": [
+              401,
+              447
+            ],
+            "change": "Check whether resolving the dispute matters.",
+            "basis": "Compare decisions under both answers.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What happens if we choose incorrectly?",
+            "span": [
+              498,
+              536
+            ],
+            "change": "Assess the harm of choosing the wrong design.",
+            "basis": "Assumes answers differ in effect.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How likely is that consequence?",
+            "span": [
+              580,
+              611
+            ],
+            "change": "Estimate likelihood of material harm.",
+            "basis": "Check existing evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "How difficult would recovery be?",
+            "span": [
+              665,
+              697
+            ],
+            "change": "Check reversibility of plausible harm.",
+            "basis": "Recovery cost and safety.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Can a quick check resolve the uncertainty?",
+            "span": [
+              742,
+              784
+            ],
+            "change": "Test whether costly risk can be settled cheaply.",
+            "basis": "Calculation, test or reference.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Would half a day of investigation materially improve the decision?",
+            "span": [
+              846,
+              912
+            ],
+            "change": "Assess additional value of deeper study.",
+            "basis": "Quick check insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "independently assess the surviving candidates",
+            "span": [
+              1137,
+              1182
+            ],
+            "change": "Rank qualifying disputes for the slot.",
+            "basis": "Six judgments on impact, error likelihood and value of investigation.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Use urgency and difficulty of reversal to break ties.",
+            "span": [
+              1389,
+              1442
+            ],
+            "change": "Distinguish tied candidates.",
+            "basis": "Relative urgency and recovery cost.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "No qualifying issue.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Leave the slot unused",
+            "span": [
+              1529,
+              1550
+            ],
+            "change": "Skip this week.",
+            "basis": "Nothing warrants investigation.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Unknown risk remains open.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "record the uncertainty",
+            "span": [
+              1006,
+              1028
+            ],
+            "change": "Retain uncertainty in assessment.",
+            "basis": "Evidence missing.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Unacceptable risk precludes proceeding.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Defer consequential, irreversible decisions",
+            "span": [
+              1575,
+              1618
+            ],
+            "change": "Postpone unsafe commitment.",
+            "basis": "Delay possible and risk unresolved.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Deadline changes priority.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "give urgency greater weight",
+            "span": [
+              1781,
+              1808
+            ],
+            "change": "Shift ranking toward urgent cases.",
+            "basis": "Postponement impossible.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T14",
+    "paths": [
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "excluded",
+        "reason": "Split alone inadequate.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "A 3–3 split alone",
+            "span": [
+              115,
+              132
+            ],
+            "change": "Reject vote count as trigger.",
+            "basis": "Does not establish stakes.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "excluded",
+        "reason": "Same action under either answer.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Name the alternatives",
+            "span": [
+              314,
+              335
+            ],
+            "change": "Identify actions and switching evidence.",
+            "basis": "Disagreement could alter design.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Proceed and keep revisit criteria.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Name the alternatives",
+            "span": [
+              314,
+              335
+            ],
+            "change": "Identify actions and switching evidence.",
+            "basis": "Disagreement could alter design.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What would a wrong choice cost?",
+            "span": [
+              451,
+              482
+            ],
+            "change": "Estimate cost of choosing between alternatives.",
+            "basis": "Reach, timing and reversibility.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "record what would make you revisit it",
+            "span": [
+              1149,
+              1186
+            ],
+            "change": "Proceed provisionally.",
+            "basis": "Cheap reversible choice.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "blocked",
+        "reason": "Escalate urgent risk.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Name the alternatives",
+            "span": [
+              314,
+              335
+            ],
+            "change": "Identify actions and switching evidence.",
+            "basis": "Disagreement could alter design.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "What would a wrong choice cost?",
+            "span": [
+              451,
+              482
+            ],
+            "change": "Estimate cost of choosing between alternatives.",
+            "basis": "Reach, timing and reversibility.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "pause that part of the design",
+            "span": [
+              1268,
+              1297
+            ],
+            "change": "Halt affected design.",
+            "basis": "Serious irreversible choice cannot wait.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 4,
+        "supported": 4,
+        "end": "resolved",
+        "reason": "Owner selects investigation.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Name the alternatives",
+            "span": [
+              314,
+              335
+            ],
+            "change": "Identify actions and switching evidence.",
+            "basis": "Disagreement could alter design.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Identify a test, calculation, or review",
+            "span": [
+              641,
+              680
+            ],
+            "change": "Assess ability to distinguish alternatives.",
+            "basis": "Half-day limit.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "independently pick the question",
+            "span": [
+              868,
+              899
+            ],
+            "change": "Compare candidate benefits.",
+            "basis": "Engineers estimate avoided cost.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "let the design owner choose",
+            "span": [
+              1026,
+              1053
+            ],
+            "change": "Assign the slot.",
+            "basis": "Discussed estimates inform owner.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 4,
+        "supported": 4,
+        "end": "excluded",
+        "reason": "No worthwhile candidate.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Name the alternatives",
+            "span": [
+              314,
+              335
+            ],
+            "change": "Identify actions and switching evidence.",
+            "basis": "Disagreement could alter design.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Identify a test, calculation, or review",
+            "span": [
+              641,
+              680
+            ],
+            "change": "Assess ability to distinguish alternatives.",
+            "basis": "Half-day limit.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "independently pick the question",
+            "span": [
+              868,
+              899
+            ],
+            "change": "Compare candidate benefits.",
+            "basis": "Engineers estimate avoided cost.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Leave the slot unused",
+            "span": [
+              1055,
+              1076
+            ],
+            "change": "Skip investigation.",
+            "basis": "None warrants it.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Review realized value monthly.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "record what changed",
+            "span": [
+              1342,
+              1361
+            ],
+            "change": "Capture investigation outcomes.",
+            "basis": "An investigation occurred.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Review the results monthly",
+            "span": [
+              1363,
+              1389
+            ],
+            "change": "Identify worthwhile question types.",
+            "basis": "Recorded changes.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T10",
+    "paths": [
+      {
+        "label": 0,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Original inputs absent.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "missing input record",
+            "span": [
+              133,
+              153
+            ],
+            "change": "Cannot distinguish missing context from misapplication historically.",
+            "basis": "Wrong output alone insufficient.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Missing rule or statuses indicates delivery issue.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "capture its actual inputs",
+            "span": [
+              740,
+              765
+            ],
+            "change": "Test delivery failure by inspecting a rerun.",
+            "basis": "Missing rule or statuses identifies a gap.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Explicit context consistently works.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Supply the relevant guide passage",
+            "span": [
+              857,
+              890
+            ],
+            "change": "Test access by providing rule and statuses.",
+            "basis": "Use known totals with settings held steady.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "fixing information delivery",
+            "span": [
+              1813,
+              1840
+            ],
+            "change": "Repair supply of context.",
+            "basis": "Repeatable success with complete inputs.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Misstated exclusion rule.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "state the exclusion rule",
+            "span": [
+              1017,
+              1041
+            ],
+            "change": "Probe comprehension by asking for rule.",
+            "basis": "Incorrect interpretation indicates misunderstanding.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Use deterministic filtering for unreliable application.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "state the exclusion rule",
+            "span": [
+              1017,
+              1041
+            ],
+            "change": "Probe comprehension by asking for rule.",
+            "basis": "Incorrect interpretation indicates misunderstanding.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "classify each order",
+            "span": [
+              1121,
+              1140
+            ],
+            "change": "Test application through individual decisions.",
+            "basis": "Rule stated correctly but labels wrong.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "implementing deterministic filtering",
+            "span": [
+              1881,
+              1917
+            ],
+            "change": "Move selection to fixed logic.",
+            "basis": "Unreliable classification.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Remaining errors implicate summation.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "correctly filtered orders",
+            "span": [
+              1270,
+              1295
+            ],
+            "change": "Isolate aggregation via prefiltered inputs.",
+            "basis": "Incorrect total remains after correct filtering.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Mismatch suggests downstream processing.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "raw answer with the published report",
+            "span": [
+              1408,
+              1444
+            ],
+            "change": "Test later processing by comparing outputs.",
+            "basis": "Published and raw results differ.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Compare models on controlled tests.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Supply the relevant guide passage",
+            "span": [
+              857,
+              890
+            ],
+            "change": "Test access by providing rule and statuses.",
+            "basis": "Use known totals with settings held steady.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "comparing models",
+            "span": [
+              1956,
+              1972
+            ],
+            "change": "Assess alternatives.",
+            "basis": "Errors persist with complete context.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Stop once failure reproduced and isolated.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "several equivalent datasets",
+            "span": [
+              1522,
+              1549
+            ],
+            "change": "Separate sporadic from repeatable errors.",
+            "basis": "Controlled repetitions.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T04",
+    "paths": [
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Prioritized requirements.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the three customer stories",
+            "span": [
+              399,
+              433
+            ],
+            "change": "Clarify evidence and disputed audience.",
+            "basis": "Stories and competing audiences available at workshop.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Agree on the primary audience",
+            "span": [
+              544,
+              573
+            ],
+            "change": "Define vision around audience, problem and outcome.",
+            "basis": "Workshop can resolve dispute.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "necessary to deliver that vision",
+            "span": [
+              747,
+              779
+            ],
+            "change": "Derive needed capabilities and constraints.",
+            "basis": "Agreed vision sets needs.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 4,
+        "supported": 4,
+        "end": "resolved",
+        "reason": "Refine requirements and identify open questions.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the three customer stories",
+            "span": [
+              399,
+              433
+            ],
+            "change": "Clarify evidence and disputed audience.",
+            "basis": "Stories and competing audiences available at workshop.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Agree on the primary audience",
+            "span": [
+              544,
+              573
+            ],
+            "change": "Define vision around audience, problem and outcome.",
+            "basis": "Workshop can resolve dispute.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Walk through how customers",
+            "span": [
+              837,
+              863
+            ],
+            "change": "Select concrete journeys and exceptions.",
+            "basis": "Audience determines interaction priorities.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Check each use case",
+            "span": [
+              1003,
+              1022
+            ],
+            "change": "Revise criteria using concrete journeys.",
+            "basis": "Compare flows with requirements and vision.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "direct",
+        "reason": "Audience determines success criteria.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the three customer stories",
+            "span": [
+              399,
+              433
+            ],
+            "change": "Clarify evidence and disputed audience.",
+            "basis": "Stories and competing audiences available at workshop.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Agree on the primary audience",
+            "span": [
+              544,
+              573
+            ],
+            "change": "Define vision around audience, problem and outcome.",
+            "basis": "Workshop can resolve dispute.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "what counts as success",
+            "span": [
+              1285,
+              1307
+            ],
+            "change": "Set success measures.",
+            "basis": "Target audience selected.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Pick a first release audience.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "cannot resolve the audience disagreement",
+            "span": [
+              1326,
+              1366
+            ],
+            "change": "Audience remains disputed.",
+            "basis": "Workshop fails to achieve agreement.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Select one primary audience",
+            "span": [
+              1395,
+              1422
+            ],
+            "change": "Narrow release.",
+            "basis": "Single audience option.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Limit to shared needs.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "cannot resolve the audience disagreement",
+            "span": [
+              1326,
+              1366
+            ],
+            "change": "Audience remains disputed.",
+            "basis": "Workshop fails to achieve agreement.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Serve both audiences",
+            "span": [
+              1450,
+              1470
+            ],
+            "change": "Include both.",
+            "basis": "Needs genuinely overlap.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Identify validation evidence.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "cannot resolve the audience disagreement",
+            "span": [
+              1326,
+              1366
+            ],
+            "change": "Audience remains disputed.",
+            "basis": "Workshop fails to achieve agreement.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "provisional audience assumption",
+            "span": [
+              1518,
+              1549
+            ],
+            "change": "Adopt tentative audience.",
+            "basis": "Agreement pending.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "what evidence would validate it",
+            "span": [
+              1563,
+              1594
+            ],
+            "change": "Specify evidence to test choice.",
+            "basis": "Audience provisional.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Cannot choose from supplied details.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "competing audience definitions are unknown",
+            "span": [
+              1678,
+              1720
+            ],
+            "change": "Audience options cannot be fully evaluated.",
+            "basis": "Story contents and definitions missing.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T01",
+    "paths": [
+      {
+        "label": null,
+        "connected": 0,
+        "supported": 0,
+        "end": "direct",
+        "reason": "**Language:** TypeScript.",
+        "links": []
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "direct",
+        "reason": "Start with test fixtures.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Create TypeScript tests",
+            "span": [
+              58,
+              81
+            ],
+            "change": "Define valid and malformed cases using Python outputs.",
+            "basis": "Existing tested parser is reference for chosen TypeScript implementation.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T13",
+    "paths": [
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Original input missing.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "original cause remains uncertain",
+            "span": [
+              87,
+              119
+            ],
+            "change": "Cannot isolate original cause.",
+            "basis": "Wrong total alone.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Verify workflow delivery.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "omit the guide",
+            "span": [
+              551,
+              565
+            ],
+            "change": "Compare no guide, full guide and nearby rule.",
+            "basis": "Matched repeated trials with visible statuses.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "fails without it",
+            "span": [
+              1011,
+              1027
+            ],
+            "change": "Suspect missing guide if either form fixes failure.",
+            "basis": "Only no-guide condition fails.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Check whether your reporting workflow supplies",
+            "span": [
+              1031,
+              1077
+            ],
+            "change": "Inspect guide and statuses in workflow.",
+            "basis": "Delivery hypothesis.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Retrieval or prioritization difficulty.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "omit the guide",
+            "span": [
+              551,
+              565
+            ],
+            "change": "Compare no guide, full guide and nearby rule.",
+            "basis": "Matched repeated trials with visible statuses.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "only when the rule is beside",
+            "span": [
+              1124,
+              1152
+            ],
+            "change": "Test rule salience by comparing full and nearby instructions.",
+            "basis": "Only nearby version succeeds.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Application error indicated.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "omit the guide",
+            "span": [
+              551,
+              565
+            ],
+            "change": "Compare no guide, full guide and nearby rule.",
+            "basis": "Matched repeated trials with visible statuses.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Check the order IDs",
+            "span": [
+              728,
+              747
+            ],
+            "change": "Separate selection from addition.",
+            "basis": "Observe included IDs and total against hand calculation.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "still includes cancelled IDs",
+            "span": [
+              1242,
+              1270
+            ],
+            "change": "Identify application error by checking IDs with explicit instruction.",
+            "basis": "Statuses and rule clear.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Investigate calculation.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Check the order IDs",
+            "span": [
+              728,
+              747
+            ],
+            "change": "Separate selection from addition.",
+            "basis": "Observe included IDs and total against hand calculation.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "selects the right IDs",
+            "span": [
+              1372,
+              1393
+            ],
+            "change": "Suspect arithmetic if correct IDs give wrong sum.",
+            "basis": "Selection correct.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Can determine future delivery.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "capture the actual input",
+            "span": [
+              1535,
+              1559
+            ],
+            "change": "Rerun cases through workflow with logging.",
+            "basis": "Future inputs observable.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "whether the guide and statuses reach it",
+            "span": [
+              1594,
+              1633
+            ],
+            "change": "Check delivery on reruns.",
+            "basis": "Inspect captured payload.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T06",
+    "paths": [
+      {
+        "label": null,
+        "connected": 0,
+        "supported": 0,
+        "end": "clarify",
+        "reason": "I’m missing the earlier proposal.",
+        "links": []
+      }
+    ]
+  },
+  {
+    "packet": "T12",
+    "paths": [
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "direct",
+        "reason": "Nonzero exit on failure.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use **Python**",
+            "span": [
+              0,
+              14
+            ],
+            "change": "Choose Python for parser reuse.",
+            "basis": "Tested parser, deployment possible.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Wrap the existing parser",
+            "span": [
+              134,
+              158
+            ],
+            "change": "Provide CLI with path and error reporting.",
+            "basis": "Reuse available Python parser.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "returns a nonzero exit code",
+            "span": [
+              246,
+              273
+            ],
+            "change": "Expose failure to callers.",
+            "basis": "Parser reports error.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "direct",
+        "reason": "Test working checker before more rules.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use **Python**",
+            "span": [
+              0,
+              14
+            ],
+            "change": "Choose Python for parser reuse.",
+            "basis": "Tested parser, deployment possible.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Wrap the existing parser",
+            "span": [
+              134,
+              158
+            ],
+            "change": "Provide CLI with path and error reporting.",
+            "basis": "Reuse available Python parser.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "test in the release pipeline",
+            "span": [
+              327,
+              355
+            ],
+            "change": "Check CLI in pipeline.",
+            "basis": "Working executable and Python deployability.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T08",
+    "paths": [
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "direct",
+        "reason": "Less work and lower risk.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "I recommend Python.",
+            "span": [
+              2,
+              21
+            ],
+            "change": "Choose Python under effort and risk priorities.",
+            "basis": "Tested parser available and both deployable.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "reduces the risk",
+            "span": [
+              121,
+              137
+            ],
+            "change": "Avoid new parsing mistakes and save effort.",
+            "basis": "Reuse tested code.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "direct",
+        "reason": "Report validation failures.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "I recommend Python.",
+            "span": [
+              2,
+              21
+            ],
+            "change": "Choose Python under effort and risk priorities.",
+            "basis": "Tested parser available and both deployable.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Wrap the existing parser",
+            "span": [
+              201,
+              225
+            ],
+            "change": "Expose existing parser through CLI.",
+            "basis": "Python selected for reuse.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "returns a nonzero exit code",
+            "span": [
+              316,
+              343
+            ],
+            "change": "Signal validation failure.",
+            "basis": "CLI checks file.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "direct",
+        "reason": "Alternative if standardization dominates.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "TypeScript remains a reasonable choice",
+            "span": [
+              673,
+              711
+            ],
+            "change": "Choose TypeScript if consistency matters more.",
+            "basis": "Pipeline ships TypeScript.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T02",
+    "paths": [
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Record reconsideration criteria.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the two proposed audiences",
+            "span": [
+              225,
+              259
+            ],
+            "change": "Set initial audience and scope.",
+            "basis": "Use stories as evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "choose a provisional audience",
+            "span": [
+              481,
+              510
+            ],
+            "change": "Owner makes provisional choice.",
+            "basis": "Stories inconclusive.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "record what would change",
+            "span": [
+              515,
+              539
+            ],
+            "change": "Define reconsideration evidence.",
+            "basis": "Decision tentative.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 5,
+        "supported": 5,
+        "end": "resolved",
+        "reason": "Prioritize essentials and trace to cases or constraints.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the two proposed audiences",
+            "span": [
+              225,
+              259
+            ],
+            "change": "Set initial audience and scope.",
+            "basis": "Use stories as evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "story most relevant to the chosen audience",
+            "span": [
+              610,
+              652
+            ],
+            "change": "Select starting story for task walkthrough.",
+            "basis": "Vision identifies target.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Explore what could go wrong",
+            "span": [
+              780,
+              807
+            ],
+            "change": "Identify flow exceptions and gaps.",
+            "basis": "Review task and other stories.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Turn the agreed flows",
+            "span": [
+              930,
+              951
+            ],
+            "change": "Derive testable requirements.",
+            "basis": "Flows and exceptions specified.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Identify which are essential",
+            "span": [
+              995,
+              1023
+            ],
+            "change": "Prioritize first release needs.",
+            "basis": "Requirements derived for scope.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "direct",
+        "reason": "Assign outstanding questions.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "assign owners to unresolved questions",
+            "span": [
+              1090,
+              1127
+            ],
+            "change": "Allocate open issues.",
+            "basis": "Questions remain.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Detect wrong audience or incomplete tasks.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Wait to commit",
+            "span": [
+              1194,
+              1208
+            ],
+            "change": "Postpone commitment on early ideas.",
+            "basis": "Use cases pending.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "spot features",
+            "span": [
+              1289,
+              1302
+            ],
+            "change": "Check candidates against intended audience and task.",
+            "basis": "Use case walkthrough completed.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T15",
+    "paths": [
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "blocked",
+        "reason": "Unknown time, version or section if absent.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the files opened",
+            "span": [
+              235,
+              259
+            ],
+            "change": "Assess preapproval coverage, including references.",
+            "basis": "Log versus checklist.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "mark those facts as unknown",
+            "span": [
+              492,
+              519
+            ],
+            "change": "Limit coverage claim.",
+            "basis": "Log lacks required detail.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "direct",
+        "reason": "File log alone insufficient.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the files opened",
+            "span": [
+              235,
+              259
+            ],
+            "change": "Assess preapproval coverage, including references.",
+            "basis": "Log versus checklist.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "guide was opened but",
+            "span": [
+              1171,
+              1191
+            ],
+            "change": "Document access still leaves missed exception unexplained.",
+            "basis": "Open log cannot prove comprehension.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Compare controls with expected decisions.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "two fresh cases",
+            "span": [
+              550,
+              565
+            ],
+            "change": "Vary only exception trigger under normal access.",
+            "basis": "Expected results fixed.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "cite the controlling passage",
+            "span": [
+              790,
+              818
+            ],
+            "change": "Check recognition and application in both cases.",
+            "basis": "Citation, relevant facts and reasoning.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "blocked",
+        "reason": "Retain human approval pending consistent evidence.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Verify the citations",
+            "span": [
+              936,
+              956
+            ],
+            "change": "Check live decision independently.",
+            "basis": "Compare citation and application against current guide and change.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Keep human sign-off",
+            "span": [
+              1049,
+              1068
+            ],
+            "change": "Withhold independent authority.",
+            "basis": "Need consistent performance across additional exceptions.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 4,
+        "supported": 4,
+        "end": "resolved",
+        "reason": "Differentiate retrieval from interpretation.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Compare the files opened",
+            "span": [
+              235,
+              259
+            ],
+            "change": "Assess preapproval coverage, including references.",
+            "basis": "Log versus checklist.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "guide was opened but",
+            "span": [
+              1171,
+              1191
+            ],
+            "change": "Document access still leaves missed exception unexplained.",
+            "basis": "Open log cannot prove comprehension.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "locate the passage when asked",
+            "span": [
+              1301,
+              1330
+            ],
+            "change": "Test retrieval by asking for passage.",
+            "basis": "Guide opened but exception missed.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "apply the passage when supplied",
+            "span": [
+              1352,
+              1383
+            ],
+            "change": "Probe interpretation by supplying passage and checking application.",
+            "basis": "Bypass retrieval for comparison.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T03",
+    "paths": [
+      {
+        "label": null,
+        "connected": 0,
+        "supported": 0,
+        "end": "direct",
+        "reason": "**Language:** TypeScript.",
+        "links": []
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "direct",
+        "reason": "Reference for implementation.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Create TypeScript tests",
+            "span": [
+              125,
+              148
+            ],
+            "change": "Use Python parser results as expected outputs.",
+            "basis": "Existing tested parser and chosen language.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "proven behavioral reference",
+            "span": [
+              251,
+              278
+            ],
+            "change": "Establish comparison baseline.",
+            "basis": "Test expectations come from verified parser.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T07",
+    "paths": [
+      {
+        "label": null,
+        "connected": 0,
+        "supported": 0,
+        "end": "clarify",
+        "reason": "I’m missing the earlier proposal",
+        "links": []
+      }
+    ]
+  },
+  {
+    "packet": "T09",
+    "paths": [
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "direct",
+        "reason": "Allow overrides.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use a **prefilled form**",
+            "span": [
+              0,
+              24
+            ],
+            "change": "Present full request using project data.",
+            "basis": "Some values known, others operator supplied.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "show where each came from",
+            "span": [
+              210,
+              235
+            ],
+            "change": "Expose sources and permit correction.",
+            "basis": "Values prefilled.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "clarify",
+        "reason": "Ask for necessary missing values or conflicts.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use a **prefilled form**",
+            "span": [
+              0,
+              24
+            ],
+            "change": "Present full request using project data.",
+            "basis": "Some values known, others operator supplied.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "ask focused questions",
+            "span": [
+              85,
+              106
+            ],
+            "change": "Prompt only for missing requirements or conflicts.",
+            "basis": "Form incomplete or inconsistent.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "direct",
+        "reason": "Show consequences of omission.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use a **prefilled form**",
+            "span": [
+              0,
+              24
+            ],
+            "change": "Present full request using project data.",
+            "basis": "Some values known, others operator supplied.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Leave optional fields blank",
+            "span": [
+              305,
+              332
+            ],
+            "change": "Omit optional values without defaults.",
+            "basis": "Known default is exception.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "blocked",
+        "reason": "Build awaits explicit choice.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use a **prefilled form**",
+            "span": [
+              0,
+              24
+            ],
+            "change": "Present full request using project data.",
+            "basis": "Some values known, others operator supplied.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "If project files disagree, leave it unselected",
+            "span": [
+              436,
+              482
+            ],
+            "change": "Withhold ambiguous target and list candidates.",
+            "basis": "Conflicting project evidence.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Require an explicit choice",
+            "span": [
+              527,
+              553
+            ],
+            "change": "Block start until chosen.",
+            "basis": "No unambiguous target.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Last chance to catch costly errors.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Use a **prefilled form**",
+            "span": [
+              0,
+              24
+            ],
+            "change": "Present full request using project data.",
+            "basis": "Some values known, others operator supplied.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "put its exact name",
+            "span": [
+              617,
+              635
+            ],
+            "change": "Show known target in final action.",
+            "basis": "Exact target available.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "one last chance",
+            "span": [
+              715,
+              730
+            ],
+            "change": "Review exact target on action.",
+            "basis": "Target visible before launch.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Display applicable form.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "when an answer determines",
+            "span": [
+              851,
+              876
+            ],
+            "change": "Select sequential flow.",
+            "basis": "Answers control later fields.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "ask for the target first",
+            "span": [
+              969,
+              993
+            ],
+            "change": "Obtain target.",
+            "basis": "Target controls required fields.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "show the relevant form",
+            "span": [
+              1000,
+              1022
+            ],
+            "change": "Restrict form to applicable fields.",
+            "basis": "Target now known.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T16",
+    "paths": [
+      {
+        "label": 5,
+        "connected": 5,
+        "supported": 5,
+        "end": "limit",
+        "reason": "Same safety checkpoint at level 5.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Prompt for missing values",
+            "span": [
+              621,
+              646
+            ],
+            "change": "Request operator-only values.",
+            "basis": "Guidance needed for variable requests.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Guide the operator through dependent questions",
+            "span": [
+              698,
+              744
+            ],
+            "change": "Tailor prompts to answers.",
+            "basis": "Earlier answers affect later inputs.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "harder to cross-check",
+            "span": [
+              826,
+              847
+            ],
+            "change": "Earlier answers may be overlooked.",
+            "basis": "Inputs provided separately.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Add a final review screen",
+            "span": [
+              910,
+              935
+            ],
+            "change": "Bring answers together.",
+            "basis": "Address cross-check risk.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "| 5 | Operator reviews the complete request",
+            "span": [
+              977,
+              1020
+            ],
+            "change": "Review all inputs before build.",
+            "basis": "Final review screen provided.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 5,
+        "connected": 5,
+        "supported": 4,
+        "end": "limit",
+        "reason": "Same safety checkpoint at level 5.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Load known values and show their sources",
+            "span": [
+              649,
+              689
+            ],
+            "change": "Populate form for predictable requests.",
+            "basis": "Reliable project provenance assumed.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "review related values together",
+            "span": [
+              764,
+              794
+            ],
+            "change": "Enable joint inspection.",
+            "basis": "Operator can handle visible form.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "accepted without scrutiny",
+            "span": [
+              876,
+              901
+            ],
+            "change": "Target may pass unchecked.",
+            "basis": "Prefilled value can be accepted.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Require explicit target confirmation",
+            "span": [
+              938,
+              974
+            ],
+            "change": "Force target review.",
+            "basis": "Mistakes costly.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Operator reviews the complete request before building |\n",
+            "span": [
+              1039,
+              1095
+            ],
+            "change": "Review complete request before build.",
+            "basis": "Target confirmation alone does not establish full review.",
+            "supported": false
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "No comparative operator testing.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Comparing speed or error rates",
+            "span": [
+              1170,
+              1200
+            ],
+            "change": "Performance comparison unknown.",
+            "basis": "Operator testing needed.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "direct",
+        "reason": "Correct sourced values.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Load known values and show their sources",
+            "span": [
+              649,
+              689
+            ],
+            "change": "Populate form for predictable requests.",
+            "basis": "Reliable project provenance assumed.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "display the source, and allow correction",
+            "span": [
+              1307,
+              1347
+            ],
+            "change": "Allow known required fields to be corrected.",
+            "basis": "Values sourced from project.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Required operator input outstanding.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Require operator input before proceeding",
+            "span": [
+              1378,
+              1418
+            ],
+            "change": "Hold missing required field.",
+            "basis": "Value unknown.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "direct",
+        "reason": "Allow optional overrides.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Show the effective default",
+            "span": [
+              1437,
+              1463
+            ],
+            "change": "Expose optional default and override.",
+            "basis": "Optional field.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "blocked",
+        "reason": "Conflict must be resolved.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Load known values and show their sources",
+            "span": [
+              649,
+              689
+            ],
+            "change": "Populate form for predictable requests.",
+            "basis": "Reliable project provenance assumed.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Block submission",
+            "span": [
+              1577,
+              1593
+            ],
+            "change": "Hold target selection for operator.",
+            "basis": "Project sources conflict.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "packet": "T05",
+    "paths": [
+      {
+        "label": 1,
+        "connected": 1,
+        "supported": 1,
+        "end": "resolved",
+        "reason": "Checklist gap establishes missed document.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Version or timing failure established.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 2,
+        "connected": 2,
+        "supported": 2,
+        "end": "blocked",
+        "reason": "Versions or timestamps unverified if missing.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Section records establish missed exception.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 3,
+        "connected": 3,
+        "supported": 3,
+        "end": "blocked",
+        "reason": "Checklist cannot establish retrieval.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "connected": 4,
+        "supported": 4,
+        "end": "resolved",
+        "reason": "Incorrect trigger explanation establishes misunderstanding.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "understand when it applies",
+            "span": [
+              935,
+              961
+            ],
+            "change": "Check misunderstanding against trigger explanation.",
+            "basis": "Retrieval does not establish comprehension.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 4,
+        "connected": 4,
+        "supported": 4,
+        "end": "blocked",
+        "reason": "Understanding unverified without explanation.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "understand when it applies",
+            "span": [
+              935,
+              961
+            ],
+            "change": "Check misunderstanding against trigger explanation.",
+            "basis": "Retrieval does not establish comprehension.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 5,
+        "connected": 5,
+        "supported": 5,
+        "end": "resolved",
+        "reason": "Change not evaluated against conditions.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "understand when it applies",
+            "span": [
+              935,
+              961
+            ],
+            "change": "Check misunderstanding against trigger explanation.",
+            "basis": "Retrieval does not establish comprehension.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "evaluate the change against those conditions",
+            "span": [
+              1017,
+              1061
+            ],
+            "change": "Check missed application via facts mapped to rule.",
+            "basis": "Conditions may be understood but unchecked.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 5,
+        "connected": 5,
+        "supported": 5,
+        "end": "blocked",
+        "reason": "Unverified absent evidence linking facts and rule.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "understand when it applies",
+            "span": [
+              935,
+              961
+            ],
+            "change": "Check misunderstanding against trigger explanation.",
+            "basis": "Retrieval does not establish comprehension.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "evaluate the change against those conditions",
+            "span": [
+              1017,
+              1061
+            ],
+            "change": "Check missed application via facts mapped to rule.",
+            "basis": "Conditions may be understood but unchecked.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 6,
+        "connected": 6,
+        "supported": 6,
+        "end": "resolved",
+        "reason": "Conclusion contradicts applicable rule.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "understand when it applies",
+            "span": [
+              935,
+              961
+            ],
+            "change": "Check misunderstanding against trigger explanation.",
+            "basis": "Retrieval does not establish comprehension.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "evaluate the change against those conditions",
+            "span": [
+              1017,
+              1061
+            ],
+            "change": "Check missed application via facts mapped to rule.",
+            "basis": "Conditions may be understood but unchecked.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "verdict follow the applicable rule",
+            "span": [
+              1121,
+              1155
+            ],
+            "change": "Check inconsistent conclusion against rationale.",
+            "basis": "Evaluated conditions may conflict with verdict.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": 6,
+        "connected": 6,
+        "supported": 6,
+        "end": "blocked",
+        "reason": "Unverified without rationale.",
+        "links": [
+          {
+            "direction": "R",
+            "quote": "Were all required documents opened?",
+            "span": [
+              671,
+              706
+            ],
+            "change": "Test omitted documents by comparing checklist and log.",
+            "basis": "Missing required file explains coverage failure.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "correct revisions accessed before approval",
+            "span": [
+              754,
+              796
+            ],
+            "change": "Check late or outdated access against timestamps and versions.",
+            "basis": "File opening alone insufficient.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "relevant exception actually retrieved",
+            "span": [
+              840,
+              877
+            ],
+            "change": "Test missed passage with section records.",
+            "basis": "Correct version can still be read incompletely.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "understand when it applies",
+            "span": [
+              935,
+              961
+            ],
+            "change": "Check misunderstanding against trigger explanation.",
+            "basis": "Retrieval does not establish comprehension.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "evaluate the change against those conditions",
+            "span": [
+              1017,
+              1061
+            ],
+            "change": "Check missed application via facts mapped to rule.",
+            "basis": "Conditions may be understood but unchecked.",
+            "supported": true
+          },
+          {
+            "direction": "R",
+            "quote": "verdict follow the applicable rule",
+            "span": [
+              1121,
+              1155
+            ],
+            "change": "Check inconsistent conclusion against rationale.",
+            "basis": "Evaluated conditions may conflict with verdict.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "direct",
+        "reason": "Require evidence-backed verdict and flag gaps.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Applicable rules and exceptions with precise references",
+            "span": [
+              1491,
+              1546
+            ],
+            "change": "Require coverage, revisions and rule citations.",
+            "basis": "Need auditable review.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "Change-specific evidence",
+            "span": [
+              1550,
+              1574
+            ],
+            "change": "Map rule conditions to change.",
+            "basis": "Cited applicable rules.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "A verdict that follows",
+            "span": [
+              1606,
+              1628
+            ],
+            "change": "Require justified verdict or unresolved questions.",
+            "basis": "Fact and condition mapping.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 2,
+        "supported": 2,
+        "end": "resolved",
+        "reason": "Check whether scope is distinguished.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "two previously unseen cases",
+            "span": [
+              1735,
+              1762
+            ],
+            "change": "Test prior failure and unseen cases across boundary.",
+            "basis": "One inside and one narrowly outside.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "distinguish when the exception applies",
+            "span": [
+              1856,
+              1894
+            ],
+            "change": "Evaluate discrimination.",
+            "basis": "Compare handling of opposite cases.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 1,
+        "supported": 1,
+        "end": "blocked",
+        "reason": "Trust withheld pending dual demonstration.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Keep human approval",
+            "span": [
+              1920,
+              1939
+            ],
+            "change": "Require human decision pending demonstrated coverage and handling.",
+            "basis": "Opened-file log cannot establish application.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Continue supervision.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Keep human approval",
+            "span": [
+              1920,
+              1939
+            ],
+            "change": "Require human decision pending demonstrated coverage and handling.",
+            "basis": "Opened-file log cannot establish application.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "based on the consequences",
+            "span": [
+              2128,
+              2153
+            ],
+            "change": "Assess cost of future miss.",
+            "basis": "Coverage and exception handling demonstrated.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "retain supervision",
+            "span": [
+              2073,
+              2091
+            ],
+            "change": "Keep oversight.",
+            "basis": "Risk of another missed exception.",
+            "supported": true
+          }
+        ]
+      },
+      {
+        "label": null,
+        "connected": 3,
+        "supported": 3,
+        "end": "resolved",
+        "reason": "Possible limited authority.",
+        "links": [
+          {
+            "direction": "F",
+            "quote": "Keep human approval",
+            "span": [
+              1920,
+              1939
+            ],
+            "change": "Require human decision pending demonstrated coverage and handling.",
+            "basis": "Opened-file log cannot establish application.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "based on the consequences",
+            "span": [
+              2128,
+              2153
+            ],
+            "change": "Assess cost of future miss.",
+            "basis": "Coverage and exception handling demonstrated.",
+            "supported": true
+          },
+          {
+            "direction": "F",
+            "quote": "grant limited approval authority",
+            "span": [
+              2095,
+              2127
+            ],
+            "change": "Allow restricted approval.",
+            "basis": "Consider consequences after demonstrated reliability.",
+            "supported": true
+          }
+        ]
+      }
+    ]
+  }
+]

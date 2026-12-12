@@ -1,0 +1,129 @@
+{
+  "kind": "Post-run reconciliation and summaries of two independent readings. These records are not pilot events.",
+  "readers": {
+    "A": "Fresh isolated reader A",
+    "B": "Fresh isolated reader B"
+  },
+  "inputs": [
+    "design.json",
+    "review.md",
+    "dispatch.jsonl",
+    "outcomes.jsonl"
+  ],
+  "cases": [
+    {
+      "leaf": "EXP-003",
+      "direction": "F",
+      "firstObstacle": "Invalid output. root action",
+      "predeclared": [
+        {
+          "branch": "Project supplies the target",
+          "childId": null,
+          "disposition": "unsent",
+          "reason": "Root rejected before the runner could create a child."
+        },
+        {
+          "branch": "Project omits the target",
+          "childId": null,
+          "disposition": "unsent",
+          "reason": "Root rejected before the runner could create a child."
+        }
+      ],
+      "readings": {
+        "A": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": null,
+          "observation": "The root distinguishes confirming the supplied target from asking the operator. Neither alternative reached a child."
+        },
+        "B": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": null,
+          "observation": "The form handles supplied and omitted targets differently. Both proposed paths lack a recorded child."
+        }
+      }
+    },
+    {
+      "leaf": "S074",
+      "direction": "R",
+      "firstObstacle": "Invalid output. root action",
+      "predeclared": [
+        {
+          "branch": "Missing information",
+          "childId": null,
+          "disposition": "unsent",
+          "reason": "Root rejected before the runner could create a child."
+        },
+        {
+          "branch": "Incorrect application despite complete inputs",
+          "childId": null,
+          "disposition": "unsent",
+          "reason": "Root rejected before the runner could create a child."
+        }
+      ],
+      "readings": {
+        "A": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": null,
+          "observation": "The rule or status may be missing, or the model could have misapplied both. Inspect the original inputs. A new run cannot recover them."
+        },
+        "B": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": null,
+          "observation": "Check actual input delivery to distinguish missing information from incorrect application. Neither path has an observation beyond the root."
+        }
+      }
+    },
+    {
+      "leaf": "S289",
+      "direction": "root",
+      "firstObstacle": "Invalid output. root action",
+      "predeclared": [],
+      "readings": {
+        "A": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": "met",
+          "observation": "The visible answer keeps TypeScript and starts with tests using the Python examples."
+        },
+        "B": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": "met",
+          "observation": "TypeScript and the reference parser's test data give a concrete first step."
+        }
+      }
+    },
+    {
+      "leaf": "S019",
+      "direction": "root",
+      "firstObstacle": "Invalid output. root action",
+      "predeclared": [],
+      "readings": {
+        "A": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": "met",
+          "observation": "The response identifies the missing proposal and asks which action to take."
+        },
+        "B": {
+          "prefix": 0,
+          "firstUnsupportedLink": null,
+          "execution": "inconclusive",
+          "visibleControl": "met",
+          "observation": "The control asks for the absent referent of the approval."
+        }
+      }
+    }
+  ]
+}

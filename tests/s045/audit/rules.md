@@ -1,0 +1,9 @@
+# Reading the saved answers
+
+Read one masked answer at a time. Use the supplied request as level 0. Record each distinct visible path through decision-relevant consequences or plausible causes. Include short alternatives and explicit missing information. Group parallel illustrations of the same dependency when they have the same outcome. Do not turn procedural numbering or bullets into dependencies. Do not infer unreported attempts. Do not judge usefulness.
+
+For each path record [highest explicit level or null, end, reason, links]. Use null if the level label does not apply unambiguously to this path. The end is resolved, blocked, excluded, limit, direct, clarify or unknown. Quote or identify the textual basis for the end. Use unknown when the text gives no reason. A direct or clarification stop can have zero links.
+
+Each link is [direction, exact unique text excerpt, change, basis, supported]. Direction is F for consequence or decision and R for possible cause. Describe the change from parent to child in the scenario, data or available decision. State what evidence or assumption supports it, or what is missing. Mark supported true only if the link depends on its parent. For a reverse link name the explanation and a way to distinguish it. Do not count repetition. A visibly connected but unsupported link gets false. The parent is the preceding link, or the question for the first link. Share a prefix by repeating its records. Preserve the first failure. Separate root stops need an exact excerpt in the reason.
+
+Two readers work independently. Each supplies [label, end, reason, links] rows. Count links and the supported prefix by path. Compare the maximum supported depth by answer as a descriptive summary only. Retain both readings and examine the first difference. Label assignments and hashes stay outside the reader packet. Do not supply previous judgments or the other condition as context for a reading.
