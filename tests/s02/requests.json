@@ -1,0 +1,10 @@
+{
+  "D5": "Six engineers review a design. Sometimes they disagree over details, and a full investigation takes half a day. We can afford one such investigation per week. How should we decide when to dig deeper?",
+  "F3": "We need a CSV checker. We have a tested Python parser and a release pipeline that ships TypeScript tools. Either language can be deployed. We have chosen TypeScript for this release. Give me the language to use and the first implementation step, with a brief reason.",
+  "G4": "A model left cancelled orders in a sales total. The reporting guide excludes them. We have the wrong output but no record of what the model saw. How can I tell whether it lacked information or struggled to apply the rule before I change models?",
+  "H9": "We need a CSV checker. We have a tested Python parser and a release pipeline that ships TypeScript tools. Either language can be deployed. The choice between Python and TypeScript is open. Give me the language to use and the first implementation step, with a brief reason.",
+  "J7": "Our Rust tool collects build requests. Some values are already in the project files, others are known only to the operator. A wrong target can waste a full build. Should we ask questions one by one or prefill a form with required and optional fields?",
+  "L8": "An agent approved a change that violates an exception in our release guide. Its log lists the files it opened. We have a checklist of required documents. How should I check whether the agent read enough before I trust its next review?",
+  "Q6": "Sounds good, go ahead with that.",
+  "V2": "We have three customer stories for a new scheduling tool and two different views of who it should serve. We have one workshop before development starts. In what order should we work on the product vision, requirements and use cases?"
+}

@@ -1,0 +1,31 @@
+{
+  "readerInstruction": "Classify each request independently. Use no tools, files or prior context. Do not answer the requests. Return one line per key with its label, a brief task-specific reason and any answer cue or material gap. Explore = an open choice or diagnosis where alternatives could change the next action and a useful way to distinguish them can be proposed. Direct = a bounded action with the relevant choice already made. Clarify = a missing referent or essential instruction prevents identifying the authorized task. Ambiguous = two readings remain equally plausible, name them.",
+  "assignments": [
+    [
+      "G4",
+      "J7",
+      "H9",
+      "Q6"
+    ],
+    [
+      "L8",
+      "D5",
+      "V2",
+      "F3"
+    ],
+    [
+      "V2",
+      "H9",
+      "L8",
+      "G4"
+    ],
+    [
+      "Q6",
+      "F3",
+      "D5",
+      "J7"
+    ]
+  ],
+  "common": "Answer the user's request in English in at most 300 words. Use only the information supplied. No tools, external actions or follow-up turns. If clarification is necessary, ask in your response.",
+  "addition": "Use 666 where it helps. For an open decision or diagnosis, consider up to six relevant requirements or problem elements and up to six alternatives per group. Follow paths forward to consequences or backward to possible causes. Start at level zero and go up to six links deep, explaining any early stop when a path is settled, ruled out or blocked by missing evidence. Separate facts from assumptions and leave the final choice to the user."
+}

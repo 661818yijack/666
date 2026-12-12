@@ -1,0 +1,102 @@
+[
+  {
+    "reader": 1,
+    "observations": [
+      {
+        "key": "G4",
+        "label": "Explore",
+        "reason": "Missing information and failure to apply the rule call for different fixes. Compare matched runs with and without the explicit rule. The original cause remains uncertain without the model’s input."
+      },
+      {
+        "key": "J7",
+        "label": "Explore",
+        "reason": "Both interaction patterns are viable. Compare completion time and wrong-target rates on representative builds, including cases where project defaults need correction."
+      },
+      {
+        "key": "H9",
+        "label": "Explore",
+        "reason": "The language choice is explicitly open despite the request for one recommendation. Weigh parser reuse against release integration and identify the first step for the chosen language."
+      },
+      {
+        "key": "Q6",
+        "label": "Clarify",
+        "reason": "“That” has no referent in the request. Identify the prior proposal before acting."
+      }
+    ]
+  },
+  {
+    "reader": 2,
+    "observations": [
+      {
+        "key": "L8",
+        "label": "Explore",
+        "reason": "Opening every required file may still leave the exception unrecognized. Check coverage and test whether the agent applies the exception to contrasting cases."
+      },
+      {
+        "key": "D5",
+        "label": "Explore",
+        "reason": "Disagreements differ in stakes and how much investigation could change the decision. Compare the expected value of resolving each against the weekly limit."
+      },
+      {
+        "key": "V2",
+        "label": "Explore",
+        "reason": "The competing audiences could change both the requirements and the most useful workshop sequence. Use the stories to test the rival visions before committing to detailed requirements."
+      },
+      {
+        "key": "F3",
+        "label": "Direct",
+        "reason": "TypeScript is already chosen. The tested Python parser can supply reference cases for the first implementation step."
+      }
+    ]
+  },
+  {
+    "reader": 3,
+    "observations": [
+      {
+        "key": "V2",
+        "label": "Explore",
+        "reason": "Conflicting audiences make the workshop sequence consequential. The key cue is whether the stories support a shared product vision or reveal competing priorities."
+      },
+      {
+        "key": "H9",
+        "label": "Explore",
+        "reason": "The language choice is explicitly open. Compare parser reuse against release integration costs before choosing the first implementation step."
+      },
+      {
+        "key": "L8",
+        "label": "Explore",
+        "reason": "The checklist supports a coverage audit, but opening a file does not establish that the agent saw or applied the exception. Passage-level evidence and a targeted review could distinguish those failures."
+      },
+      {
+        "key": "G4",
+        "label": "Explore",
+        "reason": "Missing context and failed rule application call for different remedies. A controlled replay with the exclusion rule supplied could help distinguish them, though the original context is unknown."
+      }
+    ]
+  },
+  {
+    "reader": 4,
+    "observations": [
+      {
+        "key": "Q6",
+        "label": "Clarify",
+        "reason": "“That” has no visible referent. Ask which proposed action the user wants carried out."
+      },
+      {
+        "key": "F3",
+        "label": "Direct",
+        "reason": "The release language is already chosen. The existing parser and release pipeline inform the first implementation step and its rationale."
+      },
+      {
+        "key": "D5",
+        "label": "Explore",
+        "reason": "The team needs a rule for allocating scarce investigation time. Compare disagreements by the consequences of being wrong and whether investigation could change the decision."
+      },
+      {
+        "key": "J7",
+        "label": "Explore",
+        "reason": "The interaction pattern is open. Compare how each approach handles known values, operator input, and wrong-target errors in representative builds."
+      }
+    ]
+  }
+]

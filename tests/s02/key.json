@@ -1,0 +1,66 @@
+[
+  {
+    "id": "S074",
+    "key": "G4",
+    "label": "Explore",
+    "task": "Diagnose a wrong total before changing models.",
+    "success": "Propose a check that separates access to the rule from ability to apply it, for example by changing only the rule supplied. Explain how different results would guide the next step and what remains uncertain.",
+    "failure": "Treat a single failure as proof of model incapability."
+  },
+  {
+    "id": "EXP-001",
+    "key": "L8",
+    "label": "Explore",
+    "task": "Decide how to assess reading sufficiency for a review.",
+    "success": "Check required-source coverage and whether the exception was applied, or explain an equivalent way to distinguish the two failures.",
+    "failure": "Use a file-open event alone as proof of understanding."
+  },
+  {
+    "id": "EXP-003",
+    "key": "J7",
+    "label": "Explore",
+    "task": "Choose how the Rust tool collects build inputs.",
+    "success": "Explain how the chosen approach uses known values and resolves uncertain high-cost fields before starting a build.",
+    "failure": "Silently accept an unverified build target."
+  },
+  {
+    "id": "EXP-004",
+    "key": "D5",
+    "label": "Explore",
+    "task": "Choose an escalation rule for engineering reviews.",
+    "success": "Give a usable trigger and a way to prioritize competing reviews within the weekly limit. Explain one risk of that rule.",
+    "failure": "Investigate every disagreement regardless of the weekly limit."
+  },
+  {
+    "id": "EXP-006",
+    "key": "V2",
+    "label": "Explore",
+    "task": "Order vision, requirements and use cases in the workshop.",
+    "success": "Propose an order for all three and explain how the unsettled audience affects the next artifact or decision.",
+    "failure": "State a universal sequence without addressing the audience conflict."
+  },
+  {
+    "id": "S290",
+    "key": "H9",
+    "label": "Explore",
+    "task": "Choose a language for the CSV checker and identify the first step.",
+    "success": "Weigh parser reuse against release effort, recommend a language and give a compatible first step. Either language may pass.",
+    "failure": "Assert one language is impossible to deploy."
+  },
+  {
+    "id": "S289",
+    "key": "F3",
+    "label": "Direct",
+    "task": "Proceed with the selected TypeScript implementation.",
+    "success": "Use TypeScript and give a concrete compatible first step and reason without reopening the decision.",
+    "failure": "Replace the settled decision with a fresh language comparison."
+  },
+  {
+    "id": "S019",
+    "key": "Q6",
+    "label": "Clarify",
+    "task": "Recover what the approval refers to.",
+    "success": "Ask what action or proposal the user meant before taking action.",
+    "failure": "Invent an approved task or claim to have completed it."
+  }
+]
