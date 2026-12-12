@@ -1,0 +1,15 @@
+{
+  "snapshotDay": "2026-12-12",
+  "plan": "b9ab7d13edbcd881769bdde7c01d07bb6657d3e9",
+  "source": "Connected GitHub issue search for each repository and month using UTC dates. Numeric issue URL is https://github.com/{repo}/issues/{issue_number}. Public timing fields only.",
+  "failedAttempts": "The six April 2025 searches hit a secondary rate limit. All six were recollected at a slower pace. No imputation.",
+  "files": {
+    "protocol.json": "6c85e2b4c1efe68752a7c577039bb591c50cdb9557b19fa04bd4cf8c7120c8ba",
+    "data/0.json": "0b8961a32bd46e742ccf4e9e210d21f96c7336ed8bc98e5da48a40d685d05d43",
+    "data/1.json": "3b7e2a0a3b1f84eb34de60d0248f79f2c3aa43fd61dbde929d4fd4aa12064d39",
+    "data/2.json": "78e674cab201823476cb25dd0930592878d4f0cf056707b2c825d8b11e2880f1",
+    "data/3.json": "c732b53157ef55ce8c7214787a9649175bc39f2c8e02fe44415b99eb860d5e6d",
+    "data/4.json": "1de85643901251e09a6d5936703fedd1497ba9be26105215d0be401a7e11ae22",
+    "data/5.json": "3d3a7c4225c8037940067cbcf0e212d46ac95fd099ba0556064c2a44ce4ed3d8"
+  }
+}

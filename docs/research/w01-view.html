@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>666 · W01 · Issue forecasts</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172f30;--sub:#536665;--line:#d7e1dd;--a:#007366;--b:#88401c;--pale:#def3ed;--act:#485173}
+body{background:#f5f6f1;margin:0;color:var(--ink);font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:0 28px 32px}
+header,.between,.key,.controls{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:22px 0;border-bottom:1px solid #cfdad6;font-size:14px}
+header strong{display:flex;align-items:center;white-space:nowrap;font-size:19px;letter-spacing:.03em}
+header svg{margin-right:9px;color:var(--a)}
+header span{text-align:right;margin-left:8px}
+header span,small,p,footer{color:var(--sub)}
+h1,h2,h3,p{margin:0}
+h1{font:normal clamp(36px,5vw,58px)/1.04 Georgia,serif;letter-spacing:-.04em;margin:32px 0 12px;text-wrap:balance}
+h2{font-size:20px;line-height:1.23;letter-spacing:-.025em}
+h3{font-size:15px;line-height:1.4;margin:15px 0 3px}
+p{font-size:15px;line-height:1.55}
+h2+p,.between+p{margin-top:6px}
+.intro{max-width:77ch}
+.controls{margin:22px 0 18px;justify-content:flex-start;gap:0}
+.controls label+label{margin-left:12px}
+label{font-size:13px;color:var(--sub);font-weight:600;max-width:100%}
+select,button{cursor:pointer;font:inherit;color:inherit;border-radius:8px;min-height:44px}
+select{display:block;margin-top:5px;font-size:16px;min-width:175px;max-width:100%;border:1px solid #b7c9c2;padding:0 28px 0 12px;color:var(--ink);background:white}
+#project{min-width:272px}
+:focus-visible{outline:3px solid #c16529;outline-offset:2px}
+.grid{display:grid;grid-template-columns:1.08fr 1fr;gap:16px}
+section{background:white;border:1px solid var(--line);border-radius:18px;padding:23px;min-width:0}
+.key{margin:18px 0 6px;font-size:13px;font-weight:650;justify-content:flex-start;gap:0}
+.key span{display:flex;align-items:center}
+.key span+span{margin-left:17px}
+.key i{width:21px;margin-right:6px;border-top:3px solid currentColor}
+.a{color:var(--a)}
+.b{color:var(--b)}
+.obs{color:var(--act)}
+.b i{border-top-style:dashed}
+.obs i{border-top-style:dotted}
+#plot{display:block;width:100%;height:185px;overflow:visible}
+#steps{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));margin-left:35px;background:#eef3f1;border-radius:9px}
+#steps button{position:relative;font-size:15px;background:none;border:none;font-weight:650;padding:0}
+#steps button[aria-pressed=true]{color:white;background:var(--ink)}
+#steps button:hover:not([aria-pressed=true]){background:#d5e7df}
+#steps+p{margin:8px 0 0 35px;text-align:center;font-size:13px}
+table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.3;margin-top:14px}
+th,td{text-align:right;padding:13px 3px;border-bottom:1px solid #e4ebe8}
+th{font-weight:600}
+thead th{font-size:13px;color:var(--sub);vertical-align:bottom}
+th:first-child{text-align:left;padding-left:0}
+td:last-child{padding-right:0}
+tr:last-child>*{border-bottom:0}
+#compare td:nth-child(2){font-weight:700}
+#compare td:last-child{background:#f3f7f6;padding-right:7px}
+#compare th:last-child{padding-right:7px}
+#compare tr.obs>*{border-top:2px solid var(--line)}
+.letter{font-size:13px;display:inline-block;min-width:23px;text-align:center;padding:3px 0;background:var(--pale);border-radius:5px;margin-right:5px}
+.b .letter{background:#fce8da}
+#observed{margin-top:12px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+#evidence td{white-space:nowrap}
+small{font-size:13px;font-weight:400;display:block}
+#evidence th small{margin-top:3px}
+.math{padding:12px 15px;background:#f1f6f3;border-radius:9px;font-size:14px;margin-top:12px;color:var(--ink)}
+#order th:not(:first-child),#order td{text-align:center;width:15%}
+#order tbody th{padding:0}
+#order td{padding:4px 0}
+#order button{border:0;background:none;color:var(--ink);padding:5px;text-align:left;overflow-wrap:anywhere;width:100%;font-size:14px}
+#order button:hover{text-decoration:underline}
+#order tr.active{background:#f0f5f2}
+#order button[aria-pressed=true]{color:var(--a);text-decoration:underline;text-underline-offset:3px}
+#order span{display:inline-block;width:30px;line-height:30px}
+#order .top{background:var(--ink);color:white;border-radius:50%;font-weight:650}
+#priority{margin-top:10px;font-size:14px}
+footer{padding:20px 2px 0;font-size:14px;max-width:96ch}
+@media(max-width:950px){
+main{max-width:670px;padding:0 16px 26px}.grid{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:540px){
+main{padding:0 11px 20px}header{padding:14px 4px;font-size:12px}header strong{font-size:16px}
+h1{font-size:36px;margin:22px 3px 9px}.intro{margin:0 3px}
+section{border-radius:14px;padding:17px 13px}.grid{gap:12px}
+.controls{display:grid;grid-template-columns:minmax(0,1fr) 123px;margin:16px 3px 14px;gap:8px}
+.controls label+label{margin-left:0}
+select,#project{min-width:0;width:100%;padding:0 3px;font-size:16px}
+p{font-size:14px}h2{font-size:19px}#plot{height:154px}
+table{font-size:14px}thead th{font-size:12px}.key span+span{margin-left:14px}
+#compare .long{display:none}th,td{padding:12px 2px}
+#order button{font-size:13px}small{font-size:12px}
+}
+@media(max-width:425px){.controls{grid-template-columns:1fr}label{display:grid;grid-template-columns:85px minmax(0,1fr);align-items:center}select{margin:0}#evidence{font-size:13px}}
+@media(max-width:350px){.controls label{display:block}select{margin-top:4px}table{font-size:13px}#compare{font-size:12px}#compare th{font-size:11px}#compare td:last-child,#compare th:last-child{padding-right:2px}#evidence small{font-size:11px}.key span+span{margin-left:8px}.key i{width:16px;margin-right:4px}#order button{font-size:12px}#evidence td{white-space:normal}}
+@media print{body{background:white}main{padding:0}section{break-inside:avoid}*{print-color-adjust:exact}}
+</style>
+<main>
+<header>
+<strong><svg width="32" height="26" viewBox="0 0 32 26" fill="currentColor" aria-hidden="true"><path d="M3 13h10c6 0 3-9 10-9h5M13 13c6 0 3 9 10 9h5M13 13h15" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="4" cy="13" r="4"/><circle cx="28" cy="4" r="3.5"/><circle cx="28" cy="13" r="3.5"/><circle cx="28" cy="22" r="3.5"/></svg>666 &nbsp; / &nbsp; W01</strong>
+<span>Historical replay · GitHub issues</span>
+</header>
+<h1>How long do issues stay outstanding?</h1>
+<p class="intro">Compare three forecasts with what happened to issues opened in the selected month. An issue counts as outstanding if the snapshot shows no recorded closure by that day.</p>
+<div class="controls">
+<label>Project<select id="project"></select></label>
+<label>Opened in<select id="month"></select></label>
+</div>
+<div class="grid">
+<section>
+<h2>Chance of remaining outstanding</h2>
+<p>Each point shows the share of all openings still outstanding. Choose a day to inspect that step.</p>
+<div class="key"><span class="a"><i></i>A and C</span><span class="b"><i></i>B</span><span class="obs"><i></i>Observed</span></div>
+<svg id="plot" role="img" aria-label="Percentage outstanding from opening at each checkpoint"></svg>
+<div id="steps" role="group" aria-label="Days since opening"></div>
+<p>Days since opening · one step per checkpoint</p>
+</section>
+<section aria-live="polite" aria-atomic="true">
+<h2 id="title"></h2>
+<p id="condition"></p>
+<table id="compare">
+<thead><tr><th>Record</th><th>Outstanding<br>after step</th><th>Closed<br>in step</th><th>Outstanding<br>from opening</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="observed"></p>
+</section>
+<section>
+<h2>Where the weights come from</h2>
+<p id="window"></p>
+<table id="evidence">
+<thead><tr><th>History</th><th>Opened</th><th id="at"></th><th id="to"></th></tr></thead>
+<tbody></tbody>
+</table>
+<h3 class="a">A · Basic and C · Effectiveness</h3>
+<p id="raw"></p>
+<h3 class="b">B · Accuracy</h3>
+<p>Give half the weight to the recent month and half to the five older months pooled together. Blend the shares from opening at each day before dividing to get the step weight.</p>
+<p class="math" id="calc"></p>
+</section>
+<section>
+<h2>Which two projects come first?</h2>
+<p>Dark circles mark each record’s top two for the month. Choose a project to inspect its forecasts above.</p>
+<table id="order">
+<thead><tr><th>Project</th><th>A</th><th>B</th><th>C</th></tr></thead>
+<tbody></tbody>
+</table>
+<p id="priority"></p>
+</section>
+</div>
+<footer>
+<strong>How to read the replay</strong> · The study samples the earliest issues returned for each UTC month. Small samples can give unstable percentages, especially late in a path. An empty group gives an unknown step weight. An issue closed exactly at a checkpoint counts as closed. Reopening can change the snapshot timestamp, so the first closure and the actual time spent working remain uncertain.
+</footer>
+<noscript>Enable JavaScript to explore these records offline.</noscript>
+</main>
+<script>
+"use strict";
+const {repos,months,days,rows}={"repos":["rust-lang/rust","microsoft/vscode","kubernetes/kubernetes","python/cpython","golang/go","nodejs/node"],"months":["2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12"],"days":[1,3,7,14,30,60],"rows":[{"repo":0,"month":0,"recent":"2024-09","earliest":"2024-04","n":30,"priorN":150,"A":[27,26,25,23,20,20],"older":[125,119,108,101,90,83],"actual":[28,23,23,21,20,19],"Cdays":43.036581790123456,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":0,"recent":"2024-09","earliest":"2024-04","n":30,"priorN":150,"A":[26,17,14,7,5,3],"older":[110,90,83,54,46,44],"actual":[24,24,17,10,10,9],"Cdays":13.185449845679015,"rankA":6,"rankB":6,"rankC":6},{"repo":2,"month":0,"recent":"2024-09","earliest":"2024-04","n":30,"priorN":150,"A":[23,21,20,18,15,14],"older":[126,120,108,98,85,73],"actual":[27,25,20,17,17,17],"Cdays":32.278250385802465,"rankA":2,"rankB":2,"rankC":2},{"repo":3,"month":0,"recent":"2024-09","earliest":"2024-04","n":30,"priorN":150,"A":[20,12,11,10,10,9],"older":[112,96,82,80,62,54],"actual":[27,23,22,21,17,13],"Cdays":20.64948341049383,"rankA":3,"rankB":4,"rankC":3},{"repo":4,"month":0,"recent":"2024-09","earliest":"2024-04","n":30,"priorN":150,"A":[20,15,13,10,8,7],"older":[96,89,80,72,66,60],"actual":[21,19,16,14,12,12],"Cdays":17.956958333333333,"rankA":5,"rankB":5,"rankC":5},{"repo":5,"month":0,"recent":"2024-09","earliest":"2024-04","n":30,"priorN":150,"A":[18,15,15,12,8,8],"older":[106,94,86,74,71,64],"actual":[25,22,20,18,18,18],"Cdays":19.89177739197531,"rankA":4,"rankB":3,"rankC":4},{"repo":0,"month":1,"recent":"2024-10","earliest":"2024-05","n":30,"priorN":150,"A":[28,27,25,24,18,16],"older":[131,125,114,107,96,90],"actual":[27,27,26,25,25,25],"Cdays":39.50039583333333,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":1,"recent":"2024-10","earliest":"2024-05","n":30,"priorN":150,"A":[21,16,14,9,9,9],"older":[120,92,82,52,44,40],"actual":[26,17,16,13,13,13],"Cdays":20.117999614197526,"rankA":5,"rankB":6,"rankC":6},{"repo":2,"month":1,"recent":"2024-10","earliest":"2024-05","n":30,"priorN":150,"A":[24,21,20,17,15,12],"older":[122,115,106,95,86,75],"actual":[27,25,21,16,14,10],"Cdays":30.610053626543213,"rankA":4,"rankB":3,"rankC":3},{"repo":3,"month":1,"recent":"2024-10","earliest":"2024-05","n":30,"priorN":150,"A":[23,20,19,18,17,16],"older":[111,92,79,77,62,56],"actual":[25,23,21,21,19,15],"Cdays":35.40323302469135,"rankA":2,"rankB":2,"rankC":2},{"repo":4,"month":1,"recent":"2024-10","earliest":"2024-05","n":30,"priorN":150,"A":[13,12,12,12,10,9],"older":[94,82,72,62,54,48],"actual":[15,12,11,10,8,7],"Cdays":21.34521489197531,"rankA":6,"rankB":5,"rankC":5},{"repo":5,"month":1,"recent":"2024-10","earliest":"2024-05","n":30,"priorN":150,"A":[22,19,18,15,13,13],"older":[102,90,86,74,67,61],"actual":[22,20,20,17,14,14],"Cdays":29.135284722222227,"rankA":3,"rankB":4,"rankC":4},{"repo":0,"month":2,"recent":"2024-11","earliest":"2024-06","n":30,"priorN":150,"A":[26,24,22,21,19,18],"older":[134,128,117,109,94,89],"actual":[28,25,22,19,14,11],"Cdays":39.01403973765432,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":2,"recent":"2024-11","earliest":"2024-06","n":30,"priorN":150,"A":[24,24,19,14,13,12],"older":[121,89,77,49,44,41],"actual":[22,18,16,12,11,9],"Cdays":27.988928240740734,"rankA":4,"rankB":5,"rankC":4},{"repo":2,"month":2,"recent":"2024-11","earliest":"2024-06","n":30,"priorN":150,"A":[22,19,18,18,16,15],"older":[120,112,104,91,82,70],"actual":[25,22,19,18,18,17],"Cdays":32.89446836419753,"rankA":2,"rankB":2,"rankC":2},{"repo":3,"month":2,"recent":"2024-11","earliest":"2024-06","n":30,"priorN":150,"A":[21,17,14,10,8,8],"older":[113,94,86,83,70,63],"actual":[22,19,18,15,11,9],"Cdays":19.454945216049385,"rankA":5,"rankB":4,"rankC":5},{"repo":4,"month":2,"recent":"2024-11","earliest":"2024-06","n":30,"priorN":150,"A":[15,9,6,5,4,3],"older":[89,78,68,60,52,46],"actual":[19,16,13,13,12,12],"Cdays":9.143658950617285,"rankA":6,"rankB":6,"rankC":6},{"repo":5,"month":2,"recent":"2024-11","earliest":"2024-06","n":30,"priorN":150,"A":[21,21,19,18,16,15],"older":[103,90,86,74,65,62],"actual":[26,20,15,13,12,11],"Cdays":32.574562114197526,"rankA":3,"rankB":3,"rankC":3},{"repo":0,"month":3,"recent":"2024-12","earliest":"2024-07","n":30,"priorN":150,"A":[26,25,25,25,25,23],"older":[133,126,116,109,93,89],"actual":[24,24,21,20,15,14],"Cdays":48.99888811728395,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":3,"recent":"2024-12","earliest":"2024-07","n":30,"priorN":150,"A":[21,20,16,13,9,9],"older":[119,98,84,57,51,47],"actual":[20,18,18,14,14,13],"Cdays":21.956543595679012,"rankA":6,"rankB":6,"rankC":6},{"repo":2,"month":3,"recent":"2024-12","earliest":"2024-07","n":30,"priorN":150,"A":[28,25,24,22,21,16],"older":[118,108,100,89,79,71],"actual":[29,27,25,24,23,21],"Cdays":40.45691936728396,"rankA":2,"rankB":2,"rankC":2},{"repo":3,"month":3,"recent":"2024-12","earliest":"2024-07","n":30,"priorN":150,"A":[19,15,14,13,12,11],"older":[110,89,78,72,60,55],"actual":[17,16,10,9,7,6],"Cdays":24.68403973765432,"rankA":4,"rankB":4,"rankC":5},{"repo":4,"month":3,"recent":"2024-12","earliest":"2024-07","n":30,"priorN":150,"A":[19,18,16,15,13,12],"older":[82,67,59,52,45,40],"actual":[23,19,17,17,15,13],"Cdays":27.215907021604938,"rankA":3,"rankB":5,"rankC":4},{"repo":5,"month":3,"recent":"2024-12","earliest":"2024-07","n":30,"priorN":150,"A":[23,21,19,17,14,11],"older":[106,96,92,81,70,67],"actual":[23,21,20,18,17,16],"Cdays":29.625707561728397,"rankA":5,"rankB":3,"rankC":3},{"repo":0,"month":4,"recent":"2025-01","earliest":"2024-08","n":30,"priorN":150,"A":[28,23,23,21,20,19],"older":[134,129,121,116,102,96],"actual":[26,24,23,21,20,18],"Cdays":41.30122646604937,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":4,"recent":"2025-01","earliest":"2024-08","n":30,"priorN":150,"A":[24,24,17,10,10,9],"older":[114,97,82,58,51,48],"actual":[27,26,19,16,15,13],"Cdays":23.42109683641975,"rankA":6,"rankB":6,"rankC":6},{"repo":2,"month":4,"recent":"2025-01","earliest":"2024-08","n":30,"priorN":150,"A":[27,25,20,17,17,17],"older":[124,113,107,95,87,74],"actual":[26,24,23,22,19,19],"Cdays":35.95754050925925,"rankA":3,"rankB":2,"rankC":4},{"repo":3,"month":4,"recent":"2025-01","earliest":"2024-08","n":30,"priorN":150,"A":[27,23,22,21,17,13],"older":[108,86,76,69,61,57],"actual":[19,18,15,13,11,8],"Cdays":36.6409888117284,"rankA":4,"rankB":4,"rankC":3},{"repo":4,"month":4,"recent":"2025-01","earliest":"2024-08","n":30,"priorN":150,"A":[21,19,16,14,12,12],"older":[84,70,61,55,48,43],"actual":[25,23,20,17,14,13],"Cdays":26.32077430555556,"rankA":5,"rankB":5,"rankC":5},{"repo":5,"month":4,"recent":"2025-01","earliest":"2024-08","n":30,"priorN":150,"A":[25,22,20,18,18,18],"older":[107,96,90,77,64,60],"actual":[26,23,22,22,18,17],"Cdays":37.13824035493826,"rankA":2,"rankB":3,"rankC":2},{"repo":0,"month":5,"recent":"2025-02","earliest":"2024-09","n":30,"priorN":150,"A":[27,27,26,25,25,25],"older":[135,125,120,114,102,96],"actual":[29,25,24,23,22,21],"Cdays":50.403944830246914,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":5,"recent":"2025-02","earliest":"2024-09","n":30,"priorN":150,"A":[26,17,16,13,13,13],"older":[116,101,80,53,46,42],"actual":[20,16,15,7,7,7],"Cdays":27.73383063271605,"rankA":4,"rankB":5,"rankC":5},{"repo":2,"month":5,"recent":"2025-02","earliest":"2024-09","n":30,"priorN":150,"A":[27,25,21,16,14,10],"older":[124,111,102,92,84,74],"actual":[24,22,21,17,14,11],"Cdays":29.95314660493828,"rankA":5,"rankB":4,"rankC":4},{"repo":3,"month":5,"recent":"2025-02","earliest":"2024-09","n":30,"priorN":150,"A":[25,23,21,21,19,15],"older":[110,87,80,72,64,57],"actual":[18,16,13,11,9,8],"Cdays":37.47846913580247,"rankA":2,"rankB":3,"rankC":2},{"repo":4,"month":5,"recent":"2025-02","earliest":"2024-09","n":30,"priorN":150,"A":[15,12,11,10,8,7],"older":[88,73,63,56,47,43],"actual":[20,18,18,14,11,9],"Cdays":17.820087962962962,"rankA":6,"rankB":6,"rankC":6},{"repo":5,"month":5,"recent":"2025-02","earliest":"2024-09","n":30,"priorN":150,"A":[22,20,20,17,14,14],"older":[109,98,91,80,69,65],"actual":[22,20,19,16,13,13],"Cdays":31.352688657407406,"rankA":3,"rankB":2,"rankC":3},{"repo":0,"month":6,"recent":"2025-03","earliest":"2024-10","n":30,"priorN":150,"A":[28,25,22,19,14,11],"older":[135,126,121,116,107,101],"actual":[26,24,22,20,18,17],"Cdays":30.49930362654321,"rankA":3,"rankB":1,"rankC":2},{"repo":1,"month":6,"recent":"2025-03","earliest":"2024-10","n":30,"priorN":150,"A":[22,18,16,12,11,9],"older":[116,101,82,59,54,52],"actual":[17,15,13,8,7,7],"Cdays":23.415012345679017,"rankA":5,"rankB":6,"rankC":6},{"repo":2,"month":6,"recent":"2025-03","earliest":"2024-10","n":30,"priorN":150,"A":[25,22,19,18,18,17],"older":[128,115,103,90,83,70],"actual":[28,22,18,17,13,9],"Cdays":36.64267206790124,"rankA":1,"rankB":2,"rankC":1},{"repo":3,"month":6,"recent":"2025-03","earliest":"2024-10","n":30,"priorN":150,"A":[22,19,18,15,11,9],"older":[115,98,90,83,73,63],"actual":[17,16,15,13,12,12],"Cdays":24.35333796296297,"rankA":6,"rankB":4,"rankC":5},{"repo":4,"month":6,"recent":"2025-03","earliest":"2024-10","n":30,"priorN":150,"A":[19,16,13,13,12,12],"older":[83,70,61,56,47,43],"actual":[18,18,18,16,14,12],"Cdays":25.315319444444444,"rankA":2,"rankB":5,"rankC":4},{"repo":5,"month":6,"recent":"2025-03","earliest":"2024-10","n":30,"priorN":150,"A":[26,20,15,13,12,11],"older":[113,103,96,85,75,71],"actual":[26,26,23,21,17,15],"Cdays":25.804161265432096,"rankA":4,"rankB":3,"rankC":3},{"repo":0,"month":7,"recent":"2025-04","earliest":"2024-11","n":30,"priorN":150,"A":[24,24,21,20,15,14],"older":[135,124,118,111,103,96],"actual":[27,25,23,23,23,21],"Cdays":34.60628317901235,"rankA":3,"rankB":2,"rankC":3},{"repo":1,"month":7,"recent":"2025-04","earliest":"2024-11","n":30,"priorN":150,"A":[20,18,18,14,14,13],"older":[117,103,84,62,56,52],"actual":[20,18,15,12,7,5],"Cdays":28.789903549382718,"rankA":4,"rankB":4,"rankC":5},{"repo":2,"month":7,"recent":"2025-04","earliest":"2024-11","n":30,"priorN":150,"A":[29,27,25,24,23,21],"older":[129,116,102,91,86,75],"actual":[25,23,22,20,15,13],"Cdays":46.535405864197536,"rankA":1,"rankB":1,"rankC":1},{"repo":3,"month":7,"recent":"2025-04","earliest":"2024-11","n":30,"priorN":150,"A":[17,16,10,9,7,6],"older":[114,97,89,80,67,56],"actual":[21,20,18,17,14,12],"Cdays":15.99135339506173,"rankA":6,"rankB":6,"rankC":6},{"repo":4,"month":7,"recent":"2025-04","earliest":"2024-11","n":30,"priorN":150,"A":[23,19,17,17,15,13],"older":[89,74,62,57,49,46],"actual":[23,23,21,17,15,11],"Cdays":31.12738773148148,"rankA":5,"rankB":5,"rankC":4},{"repo":5,"month":7,"recent":"2025-04","earliest":"2024-11","n":30,"priorN":150,"A":[23,21,20,18,17,16],"older":[117,104,93,83,74,69],"actual":[24,22,21,18,14,12],"Cdays":34.64488695987654,"rankA":2,"rankB":3,"rankC":2},{"repo":0,"month":8,"recent":"2025-05","earliest":"2024-12","n":30,"priorN":150,"A":[26,24,23,21,20,18],"older":[133,124,117,110,99,92],"actual":[26,21,20,14,13,12],"Cdays":40.35402237654321,"rankA":2,"rankB":1,"rankC":2},{"repo":1,"month":8,"recent":"2025-05","earliest":"2024-12","n":30,"priorN":150,"A":[27,26,19,16,15,13],"older":[113,97,83,62,57,53],"actual":[18,12,11,5,4,4],"Cdays":31.122552469135808,"rankA":4,"rankB":5,"rankC":5},{"repo":2,"month":8,"recent":"2025-05","earliest":"2024-12","n":30,"priorN":150,"A":[26,24,23,22,19,19],"older":[136,124,109,97,93,81],"actual":[22,21,19,17,16,14],"Cdays":40.47258101851852,"rankA":1,"rankB":2,"rankC":1},{"repo":3,"month":8,"recent":"2025-05","earliest":"2024-12","n":30,"priorN":150,"A":[19,18,15,13,11,8],"older":[110,96,85,79,66,54],"actual":[23,18,17,13,12,12],"Cdays":23.32738155864197,"rankA":6,"rankB":6,"rankC":6},{"repo":4,"month":8,"recent":"2025-05","earliest":"2024-12","n":30,"priorN":150,"A":[25,23,20,17,14,13],"older":[97,84,73,69,60,56],"actual":[23,22,21,17,16,12],"Cdays":31.35073726851852,"rankA":5,"rankB":4,"rankC":4},{"repo":5,"month":8,"recent":"2025-05","earliest":"2024-12","n":30,"priorN":150,"A":[26,23,22,22,18,17],"older":[119,104,94,83,75,70],"actual":[25,20,15,15,13,12],"Cdays":39.26009297839506,"rankA":3,"rankB":3,"rankC":3},{"repo":0,"month":9,"recent":"2025-06","earliest":"2025-01","n":30,"priorN":150,"A":[29,25,24,23,22,21],"older":[133,123,115,106,94,87],"actual":[21,19,16,16,15,13],"Cdays":44.35488850308642,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":9,"recent":"2025-06","earliest":"2025-01","n":30,"priorN":150,"A":[20,16,15,7,7,7],"older":[119,103,86,65,63,57],"actual":[23,22,22,12,9,6],"Cdays":16.787311728395064,"rankA":6,"rankB":5,"rankC":6},{"repo":2,"month":9,"recent":"2025-06","earliest":"2025-01","n":30,"priorN":150,"A":[24,22,21,17,14,11],"older":[134,123,108,97,91,84],"actual":[25,22,20,17,17,14],"Cdays":30.233581018518517,"rankA":3,"rankB":3,"rankC":2},{"repo":3,"month":9,"recent":"2025-06","earliest":"2025-01","n":30,"priorN":150,"A":[18,16,13,11,9,8],"older":[110,99,86,79,65,51],"actual":[15,14,12,11,11,10],"Cdays":19.98381674382716,"rankA":5,"rankB":6,"rankC":5},{"repo":4,"month":9,"recent":"2025-06","earliest":"2025-01","n":30,"priorN":150,"A":[20,18,18,14,11,9],"older":[103,89,77,71,61,57],"actual":[27,27,9,8,8,8],"Cdays":23.607303240740745,"rankA":4,"rankB":4,"rankC":4},{"repo":5,"month":9,"recent":"2025-06","earliest":"2025-01","n":30,"priorN":150,"A":[22,20,19,16,13,13],"older":[122,106,97,88,79,76],"actual":[24,22,17,17,15,15],"Cdays":29.19035763888889,"rankA":2,"rankB":2,"rankC":3},{"repo":0,"month":10,"recent":"2025-07","earliest":"2025-02","n":30,"priorN":150,"A":[26,24,22,20,18,17],"older":[134,125,116,108,96,89],"actual":[29,29,28,25,23,23],"Cdays":38.597709104938275,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":10,"recent":"2025-07","earliest":"2025-02","n":30,"priorN":150,"A":[17,15,13,8,7,7],"older":[115,95,84,62,60,55],"actual":[18,17,15,6,5,3],"Cdays":16.398956018518522,"rankA":6,"rankB":6,"rankC":6},{"repo":2,"month":10,"recent":"2025-07","earliest":"2025-02","n":30,"priorN":150,"A":[28,22,18,17,13,9],"older":[131,120,109,97,88,78],"actual":[25,18,16,16,16,14],"Cdays":26.6092025462963,"rankA":5,"rankB":3,"rankC":4},{"repo":3,"month":10,"recent":"2025-07","earliest":"2025-02","n":30,"priorN":150,"A":[17,16,15,13,12,12],"older":[101,92,77,69,57,46],"actual":[19,18,14,11,8,7],"Cdays":25.581874228395066,"rankA":3,"rankB":5,"rankC":5},{"repo":4,"month":10,"recent":"2025-07","earliest":"2025-02","n":30,"priorN":150,"A":[18,18,18,16,14,12],"older":[102,88,79,71,60,54],"actual":[19,14,12,11,11,11],"Cdays":29.15101427469136,"rankA":4,"rankB":4,"rankC":3},{"repo":5,"month":10,"recent":"2025-07","earliest":"2025-02","n":30,"priorN":150,"A":[26,26,23,21,17,15],"older":[119,104,96,86,74,71],"actual":[25,20,19,13,13,12],"Cdays":37.52460300925926,"rankA":2,"rankB":2,"rankC":2},{"repo":0,"month":11,"recent":"2025-08","earliest":"2025-03","n":30,"priorN":150,"A":[27,25,23,23,23,21],"older":[133,122,112,103,89,81],"actual":[22,21,19,18,17,16],"Cdays":45.23858449074074,"rankA":1,"rankB":1,"rankC":1},{"repo":1,"month":11,"recent":"2025-08","earliest":"2025-03","n":30,"priorN":150,"A":[20,18,15,12,7,5],"older":[106,93,81,57,54,49],"actual":[19,16,14,6,3,3],"Cdays":17.161459876543212,"rankA":6,"rankB":6,"rankC":6},{"repo":2,"month":11,"recent":"2025-08","earliest":"2025-03","n":30,"priorN":150,"A":[25,23,22,20,15,13],"older":[132,117,106,98,87,77],"actual":[24,24,22,20,19,15],"Cdays":32.88563695987654,"rankA":2,"rankB":2,"rankC":2},{"repo":3,"month":11,"recent":"2025-08","earliest":"2025-03","n":30,"priorN":150,"A":[21,20,18,17,14,12],"older":[93,85,71,61,50,43],"actual":[22,17,14,10,8,8],"Cdays":29.991726466049386,"rankA":3,"rankB":5,"rankC":5},{"repo":4,"month":11,"recent":"2025-08","earliest":"2025-03","n":30,"priorN":150,"A":[23,23,21,17,15,11],"older":[105,94,86,77,66,59],"actual":[18,16,15,15,15,13],"Cdays":30.536924768518514,"rankA":5,"rankB":4,"rankC":3},{"repo":5,"month":11,"recent":"2025-08","earliest":"2025-03","n":30,"priorN":150,"A":[24,22,21,18,14,12],"older":[123,110,99,90,77,72],"actual":[20,20,19,18,13,11],"Cdays":30.21436728395062,"rankA":4,"rankB":3,"rankC":4}]};
+const $=s=>document.querySelector(s);
+const project=$("#project"),month=$("#month"),plot=$("#plot");
+const date=s=>new Date(s+"-01T00:00:00Z").toLocaleString("en-US",{month:"short",year:"numeric",timeZone:"UTC"});
+const pct=x=>x==null?"Unknown":(Math.round(1000*x+1e-9)/10).toFixed(1)+"%";
+const div=(a,b)=>a==null||!b?null:a/b;
+const blend=(a,b)=>a==null||b==null?null:(a+b)/2;
+const day=d=>d?"day "+d:"opening";
+const get=(i,m)=>rows.find(r=>r.repo===i&&r.month===m);
+const curves=r=>{
+  const a=r.A.map(v=>div(v,r.n));
+  const b=a.map((v,i)=>blend(v,div(r.older[i],r.priorN)));
+  return [a,b,r.actual.map(v=>div(v,r.n))];
+};
+let step=days.length-1;
+repos.forEach((name,i)=>project.add(new Option(name,i)));
+months.forEach((m,i)=>month.add(new Option(date(m),i)));
+project.value=repos.indexOf("nodejs/node");
+month.value=months.indexOf("2025-12");
+days.forEach((d,i)=>{
+  const btn=document.createElement("button");
+  btn.textContent=d;
+  btn.setAttribute("aria-label","Day "+d);
+  btn.onclick=()=>{step=i;render()};
+  $("#steps").append(btn);
+});
+repos.forEach((name,i)=>{
+  const row=$("#order tbody").insertRow();
+  row.innerHTML='<th scope="row"><button></button></th><td></td><td></td><td></td>';
+  const btn=row.querySelector("button");
+  btn.textContent=name;
+  btn.onclick=()=>{
+    project.value=i;
+    render();
+    project.focus({preventScroll:true});
+    project.scrollIntoView({block:"center"});
+  };
+});
+function draw(){
+  const [a,b,c]=curves(get(+project.value,+month.value));
+  const w=plot.clientWidth,h=plot.clientHeight;
+  const dx=(w-35)/days.length,x=i=>35+dx*(i+.5),y=p=>12+(1-p)*(h-25);
+  const points=[],labels=[];
+  let svg='<rect fill="#e9f2ee" x="'+(x(step)-dx/2)+'" width="'+dx+'" height="'+h+'" rx="6"/>';
+  for(const p of [1,.75,.5,.25,0]){
+    svg+='<path stroke="#d9e2df" d="M35 '+y(p)+' H'+w+'"/><text fill="#617572" text-anchor="end" x="31" y="'+(y(p)+4)+'" font-size="11">'+100*p+'%</text>';
+  }
+  [a,b,c].forEach((values,k)=>{
+    const color=["#007366","#98491f","#485173"][k];
+    const dash=["none","7 5","1 5"][k];
+    let path="";
+    values.forEach((p,i)=>{
+      if(p==null)return;
+      const px=x(i),py=y(p);
+      path+=(i&&values[i-1]!=null?" L":" M")+px+" "+py;
+      const marker=k===0?'<circle r="4.5"/>':k===1?'<path d="M0 -5L5 0 0 5 -5 0Z"/>':'<rect x="-3" y="-3" width="6" height="6"/>';
+      points.push('<g transform="translate('+px+' '+py+')" fill="'+(k===0?"white":color)+'" stroke="'+(k===0?color:"white")+'" stroke-width="'+(k===0?2:1)+'">'+marker+'</g>');
+    });
+    svg+='<path d="'+path+'" stroke="'+color+'" stroke-width="2.4" stroke-dasharray="'+dash+'" stroke-linecap="round" fill="none"/>';
+  });
+  days.forEach((d,i)=>labels.push("Day "+d+", A and C "+pct(a[i])+", B "+pct(b[i])+", observed "+pct(c[i])));
+  plot.setAttribute("aria-label","Outstanding from opening. "+labels.join(". "));
+  plot.innerHTML=svg+points.join("");
+}
+plot.onclick=e=>{
+  const i=Math.floor((e.clientX-plot.getBoundingClientRect().left-35)/(plot.clientWidth-35)*days.length);
+  if(i>=0&&i<days.length){step=i;render()}
+};
+plot.style.cursor="pointer";
+function render(){
+  const i=+project.value,m=+month.value,r=get(i,m),j=step;
+  const [a,b,c]=curves(r),d=days[j],prev=days[j-1],start=day(prev);
+  const base=v=>j?v[j-1]:1;
+  const weight=v=>div(v[j],base(v));
+  const left=(v,n)=>j?v[j-1]:n;
+  const n=left(r.actual,r.n),surv=r.actual[j],recent=left(r.A,r.n);
+  const out=(label,v,cls,name)=>{
+    const p=weight(v);
+    const title=name?'<span class="letter">'+label+'</span><span class="long">'+name+'</span>':label;
+    return '<tr class="'+cls+'"><th scope="row">'+title+'</th><td>'+pct(p)+'</td><td>'+pct(p==null?null:1-p)+'</td><td>'+pct(v[j])+'</td></tr>';
+  };
+  Array.from($("#steps").children).forEach((btn,k)=>btn.setAttribute("aria-pressed",k===j));
+  $("#title").textContent=(prev?"Day "+prev:"Opening")+" to day "+d;
+  $("#condition").textContent=(prev?"Given the issue was still outstanding on day "+prev+", what happens by day "+d+"?":"Every issue starts here. The first step and the forecast from opening have the same starting group.");
+  $("#compare tbody").innerHTML=out("A",a,"a","Basic")+out("B",b,"b","Accuracy")+out("C",a,"a","Effectiveness")+out("Observed",c,"obs");
+  $("#observed").textContent=date(months[m])+" · "+(n?surv+" of "+n+" issues outstanding at "+start+" remained outstanding on day "+d+".":"No issues reached this step.")+" The last column uses all "+r.n+" openings.";
+  $("#window").textContent="Three full months separate the latest sample from "+date(months[m])+" so every historical issue can reach day 60. Counts show how many remained outstanding.";
+  $("#at").textContent=prev?"Day "+prev:"At start";
+  $("#to").textContent="Day "+d;
+  const olderEnd=new Date(r.recent+"-01T00:00:00Z");
+  olderEnd.setUTCMonth(olderEnd.getUTCMonth()-1);
+  const line=(name,dates,v,n)=>'<tr><th scope="row">'+name+'<small>'+dates+'</small></th><td>'+n+'</td><td>'+left(v,n)+'</td><td>'+v[j]+'</td></tr>';
+  $("#evidence tbody").innerHTML=line("Recent",date(r.recent),r.A,r.n)+line("Older",date(r.earliest)+" – "+date(olderEnd.toISOString().slice(0,7)),r.older,r.priorN);
+  $("#raw").textContent="Both use the recent month. "+(recent?r.A[j]+" of "+recent+" remain at this step ("+pct(weight(a))+").":"No issues reached this step, so its weight is unknown.")+" From opening, "+r.A[j]+" of "+r.n+" remain ("+pct(a[j])+"). C uses a different measure to rank projects.";
+  $("#calc").textContent="Day "+d+" from opening · ½ × "+r.A[j]+"/"+r.n+" + ½ × "+r.older[j]+"/"+r.priorN+" = "+pct(b[j])+". "+(base(b)?"Step · "+pct(b[j])+" ÷ "+pct(base(b))+" at "+start+" gives about "+pct(weight(b))+".":"The step is unknown because no issues reached it.");
+  Array.from($("#order tbody").rows).forEach((row,k)=>{
+    const q=get(k,m);
+    row.classList.toggle("active",i===k);
+    row.querySelector("button").setAttribute("aria-pressed",i===k);
+    [q.rankA,q.rankB,q.rankC].forEach((rank,l)=>{
+      row.cells[l+1].innerHTML='<span class="'+(rank&&rank<=2?"top":"")+'">'+(rank??"–")+'</span>';
+    });
+  });
+  $("#priority").textContent="A and B rank by day 60 probability from opening. For "+repos[i]+", A gives "+pct(a[days.length-1])+" and B gives "+pct(b[days.length-1])+". C ranks by the recent mean time outstanding, capped at 60 days per issue ("+(r.Cdays==null?"unknown":r.Cdays.toFixed(1)+" days")+").";
+  draw();
+}
+project.onchange=month.onchange=render;
+window.addEventListener("resize",draw);
+render();
+</script>
+</html>

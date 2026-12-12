@@ -1,0 +1,418 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "666 W01 monthly scenario set",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/A"
+    },
+    {
+      "$ref": "#/$defs/B"
+    },
+    {
+      "$ref": "#/$defs/C"
+    }
+  ],
+  "$defs": {
+    "weight": {
+      "type": [
+        "number",
+        "null"
+      ],
+      "minimum": 0,
+      "maximum": 1,
+      "description": "Probability on [0,1]. Null denotes a parent with no support."
+    },
+    "basicLink": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "when": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "weight": {
+          "$ref": "#/$defs/weight"
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "id",
+        "parent",
+        "level",
+        "when",
+        "weight",
+        "why"
+      ],
+      "additionalProperties": false
+    },
+    "evidenceLink": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parent": {
+          "type": "string",
+          "minLength": 1
+        },
+        "level": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 6
+        },
+        "when": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "weight": {
+          "$ref": "#/$defs/weight"
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fromOpening": {
+          "$ref": "#/$defs/weight"
+        },
+        "latest": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "older": {
+          "type": "array",
+          "minItems": 2,
+          "maxItems": 2,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        }
+      },
+      "required": [
+        "id",
+        "parent",
+        "level",
+        "when",
+        "weight",
+        "why",
+        "fromOpening",
+        "latest",
+        "older"
+      ],
+      "additionalProperties": false
+    },
+    "A": {
+      "type": "object",
+      "properties": {
+        "arm": {
+          "const": "A"
+        },
+        "asOf": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "previous": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "direction": {
+          "const": "forward"
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "const": "GitHub issues"
+        },
+        "latest": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "rankBy": {
+          "const": "survivalAt60"
+        },
+        "scenarios": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "links": {
+                "type": "array",
+                "minItems": 6,
+                "maxItems": 6,
+                "items": {
+                  "$ref": "#/$defs/basicLink"
+                }
+              }
+            },
+            "required": [
+              "id",
+              "links"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "arm",
+        "asOf",
+        "previous",
+        "direction",
+        "event",
+        "source",
+        "latest",
+        "rankBy",
+        "scenarios"
+      ],
+      "additionalProperties": false
+    },
+    "B": {
+      "type": "object",
+      "properties": {
+        "arm": {
+          "const": "B"
+        },
+        "asOf": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "previous": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "direction": {
+          "const": "forward"
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "const": "GitHub issues"
+        },
+        "latest": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "rankBy": {
+          "const": "survivalAt60"
+        },
+        "earliest": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "recentMass": {
+          "const": 0.5
+        },
+        "scenarios": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "links": {
+                "type": "array",
+                "minItems": 6,
+                "maxItems": 6,
+                "items": {
+                  "$ref": "#/$defs/evidenceLink"
+                }
+              }
+            },
+            "required": [
+              "id",
+              "links"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "arm",
+        "asOf",
+        "previous",
+        "direction",
+        "event",
+        "source",
+        "latest",
+        "rankBy",
+        "earliest",
+        "recentMass",
+        "scenarios"
+      ],
+      "additionalProperties": false
+    },
+    "C": {
+      "type": "object",
+      "properties": {
+        "arm": {
+          "const": "C"
+        },
+        "asOf": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "previous": {
+          "oneOf": [
+            {
+              "type": "string",
+              "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "direction": {
+          "const": "forward"
+        },
+        "event": {
+          "type": "string",
+          "minLength": 1
+        },
+        "source": {
+          "const": "GitHub issues"
+        },
+        "latest": {
+          "type": "string",
+          "pattern": "^[0-9]{4}-(0[1-9]|1[0-2])$"
+        },
+        "rankBy": {
+          "const": "meanDays"
+        },
+        "when": {
+          "const": [
+            1,
+            3,
+            7,
+            14,
+            30,
+            60
+          ]
+        },
+        "why": {
+          "type": "string",
+          "minLength": 1
+        },
+        "links": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scenarios": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "opened": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "remaining": {
+                "type": "array",
+                "minItems": 6,
+                "maxItems": 6,
+                "items": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              },
+              "meanDays": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0,
+                "maximum": 60
+              }
+            },
+            "required": [
+              "id",
+              "opened",
+              "remaining",
+              "meanDays"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "arm",
+        "asOf",
+        "previous",
+        "direction",
+        "event",
+        "source",
+        "latest",
+        "rankBy",
+        "when",
+        "why",
+        "links",
+        "scenarios"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

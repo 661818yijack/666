@@ -1,0 +1,1304 @@
+{
+  "A": {
+    "arm": "A",
+    "asOf": "2025-12",
+    "previous": "2025-11",
+    "direction": "forward",
+    "event": "No recorded closure by age in days",
+    "source": "GitHub issues",
+    "latest": "2025-08",
+    "rankBy": "survivalAt60",
+    "scenarios": [
+      {
+        "id": "rust-lang/rust",
+        "links": [
+          {
+            "id": "rust-lang/rust/1",
+            "parent": "rust-lang/rust",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.9,
+            "why": "27 of 30 eligible issues"
+          },
+          {
+            "id": "rust-lang/rust/2",
+            "parent": "rust-lang/rust/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9259259259259259,
+            "why": "25 of 27 eligible issues"
+          },
+          {
+            "id": "rust-lang/rust/3",
+            "parent": "rust-lang/rust/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.92,
+            "why": "23 of 25 eligible issues"
+          },
+          {
+            "id": "rust-lang/rust/4",
+            "parent": "rust-lang/rust/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 1,
+            "why": "23 of 23 eligible issues"
+          },
+          {
+            "id": "rust-lang/rust/5",
+            "parent": "rust-lang/rust/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 1,
+            "why": "23 of 23 eligible issues"
+          },
+          {
+            "id": "rust-lang/rust/6",
+            "parent": "rust-lang/rust/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.9130434782608695,
+            "why": "21 of 23 eligible issues"
+          }
+        ]
+      },
+      {
+        "id": "microsoft/vscode",
+        "links": [
+          {
+            "id": "microsoft/vscode/1",
+            "parent": "microsoft/vscode",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.6666666666666666,
+            "why": "20 of 30 eligible issues"
+          },
+          {
+            "id": "microsoft/vscode/2",
+            "parent": "microsoft/vscode/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9,
+            "why": "18 of 20 eligible issues"
+          },
+          {
+            "id": "microsoft/vscode/3",
+            "parent": "microsoft/vscode/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.8333333333333334,
+            "why": "15 of 18 eligible issues"
+          },
+          {
+            "id": "microsoft/vscode/4",
+            "parent": "microsoft/vscode/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.8,
+            "why": "12 of 15 eligible issues"
+          },
+          {
+            "id": "microsoft/vscode/5",
+            "parent": "microsoft/vscode/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.5833333333333334,
+            "why": "7 of 12 eligible issues"
+          },
+          {
+            "id": "microsoft/vscode/6",
+            "parent": "microsoft/vscode/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.7142857142857143,
+            "why": "5 of 7 eligible issues"
+          }
+        ]
+      },
+      {
+        "id": "kubernetes/kubernetes",
+        "links": [
+          {
+            "id": "kubernetes/kubernetes/1",
+            "parent": "kubernetes/kubernetes",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.8333333333333334,
+            "why": "25 of 30 eligible issues"
+          },
+          {
+            "id": "kubernetes/kubernetes/2",
+            "parent": "kubernetes/kubernetes/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.92,
+            "why": "23 of 25 eligible issues"
+          },
+          {
+            "id": "kubernetes/kubernetes/3",
+            "parent": "kubernetes/kubernetes/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9565217391304348,
+            "why": "22 of 23 eligible issues"
+          },
+          {
+            "id": "kubernetes/kubernetes/4",
+            "parent": "kubernetes/kubernetes/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.9090909090909091,
+            "why": "20 of 22 eligible issues"
+          },
+          {
+            "id": "kubernetes/kubernetes/5",
+            "parent": "kubernetes/kubernetes/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.75,
+            "why": "15 of 20 eligible issues"
+          },
+          {
+            "id": "kubernetes/kubernetes/6",
+            "parent": "kubernetes/kubernetes/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8666666666666667,
+            "why": "13 of 15 eligible issues"
+          }
+        ]
+      },
+      {
+        "id": "python/cpython",
+        "links": [
+          {
+            "id": "python/cpython/1",
+            "parent": "python/cpython",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.7,
+            "why": "21 of 30 eligible issues"
+          },
+          {
+            "id": "python/cpython/2",
+            "parent": "python/cpython/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9523809523809523,
+            "why": "20 of 21 eligible issues"
+          },
+          {
+            "id": "python/cpython/3",
+            "parent": "python/cpython/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9,
+            "why": "18 of 20 eligible issues"
+          },
+          {
+            "id": "python/cpython/4",
+            "parent": "python/cpython/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.9444444444444444,
+            "why": "17 of 18 eligible issues"
+          },
+          {
+            "id": "python/cpython/5",
+            "parent": "python/cpython/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.8235294117647058,
+            "why": "14 of 17 eligible issues"
+          },
+          {
+            "id": "python/cpython/6",
+            "parent": "python/cpython/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8571428571428571,
+            "why": "12 of 14 eligible issues"
+          }
+        ]
+      },
+      {
+        "id": "golang/go",
+        "links": [
+          {
+            "id": "golang/go/1",
+            "parent": "golang/go",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.7666666666666667,
+            "why": "23 of 30 eligible issues"
+          },
+          {
+            "id": "golang/go/2",
+            "parent": "golang/go/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 1,
+            "why": "23 of 23 eligible issues"
+          },
+          {
+            "id": "golang/go/3",
+            "parent": "golang/go/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9130434782608695,
+            "why": "21 of 23 eligible issues"
+          },
+          {
+            "id": "golang/go/4",
+            "parent": "golang/go/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.8095238095238095,
+            "why": "17 of 21 eligible issues"
+          },
+          {
+            "id": "golang/go/5",
+            "parent": "golang/go/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.8823529411764706,
+            "why": "15 of 17 eligible issues"
+          },
+          {
+            "id": "golang/go/6",
+            "parent": "golang/go/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.7333333333333333,
+            "why": "11 of 15 eligible issues"
+          }
+        ]
+      },
+      {
+        "id": "nodejs/node",
+        "links": [
+          {
+            "id": "nodejs/node/1",
+            "parent": "nodejs/node",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.8,
+            "why": "24 of 30 eligible issues"
+          },
+          {
+            "id": "nodejs/node/2",
+            "parent": "nodejs/node/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9166666666666666,
+            "why": "22 of 24 eligible issues"
+          },
+          {
+            "id": "nodejs/node/3",
+            "parent": "nodejs/node/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9545454545454546,
+            "why": "21 of 22 eligible issues"
+          },
+          {
+            "id": "nodejs/node/4",
+            "parent": "nodejs/node/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.8571428571428571,
+            "why": "18 of 21 eligible issues"
+          },
+          {
+            "id": "nodejs/node/5",
+            "parent": "nodejs/node/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.7777777777777778,
+            "why": "14 of 18 eligible issues"
+          },
+          {
+            "id": "nodejs/node/6",
+            "parent": "nodejs/node/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8571428571428571,
+            "why": "12 of 14 eligible issues"
+          }
+        ]
+      }
+    ]
+  },
+  "B": {
+    "arm": "B",
+    "asOf": "2025-12",
+    "previous": "2025-11",
+    "direction": "forward",
+    "event": "No recorded closure by age in days",
+    "source": "GitHub issues",
+    "latest": "2025-08",
+    "rankBy": "survivalAt60",
+    "earliest": "2025-03",
+    "recentMass": 0.5,
+    "scenarios": [
+      {
+        "id": "rust-lang/rust",
+        "links": [
+          {
+            "id": "rust-lang/rust/1",
+            "parent": "rust-lang/rust",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.8933333333333333,
+            "fromOpening": 0.8933333333333333,
+            "latest": [
+              27,
+              30
+            ],
+            "older": [
+              133,
+              150
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "rust-lang/rust/2",
+            "parent": "rust-lang/rust/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9216417910447762,
+            "fromOpening": 0.8233333333333334,
+            "latest": [
+              25,
+              27
+            ],
+            "older": [
+              122,
+              133
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "rust-lang/rust/3",
+            "parent": "rust-lang/rust/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9190283400809717,
+            "fromOpening": 0.7566666666666667,
+            "latest": [
+              23,
+              25
+            ],
+            "older": [
+              112,
+              122
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "rust-lang/rust/4",
+            "parent": "rust-lang/rust/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.9603524229074889,
+            "fromOpening": 0.7266666666666667,
+            "latest": [
+              23,
+              23
+            ],
+            "older": [
+              103,
+              112
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "rust-lang/rust/5",
+            "parent": "rust-lang/rust/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.9357798165137615,
+            "fromOpening": 0.68,
+            "latest": [
+              23,
+              23
+            ],
+            "older": [
+              89,
+              103
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "rust-lang/rust/6",
+            "parent": "rust-lang/rust/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.9117647058823529,
+            "fromOpening": 0.62,
+            "latest": [
+              21,
+              23
+            ],
+            "older": [
+              81,
+              89
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          }
+        ]
+      },
+      {
+        "id": "microsoft/vscode",
+        "links": [
+          {
+            "id": "microsoft/vscode/1",
+            "parent": "microsoft/vscode",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.6866666666666666,
+            "fromOpening": 0.6866666666666666,
+            "latest": [
+              20,
+              30
+            ],
+            "older": [
+              106,
+              150
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "microsoft/vscode/2",
+            "parent": "microsoft/vscode/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.8883495145631068,
+            "fromOpening": 0.61,
+            "latest": [
+              18,
+              20
+            ],
+            "older": [
+              93,
+              106
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "microsoft/vscode/3",
+            "parent": "microsoft/vscode/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.8524590163934427,
+            "fromOpening": 0.52,
+            "latest": [
+              15,
+              18
+            ],
+            "older": [
+              81,
+              93
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "microsoft/vscode/4",
+            "parent": "microsoft/vscode/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.75,
+            "fromOpening": 0.39,
+            "latest": [
+              12,
+              15
+            ],
+            "older": [
+              57,
+              81
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "microsoft/vscode/5",
+            "parent": "microsoft/vscode/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.7606837606837605,
+            "fromOpening": 0.29666666666666663,
+            "latest": [
+              7,
+              12
+            ],
+            "older": [
+              54,
+              57
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "microsoft/vscode/6",
+            "parent": "microsoft/vscode/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8314606741573034,
+            "fromOpening": 0.24666666666666665,
+            "latest": [
+              5,
+              7
+            ],
+            "older": [
+              49,
+              54
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          }
+        ]
+      },
+      {
+        "id": "kubernetes/kubernetes",
+        "links": [
+          {
+            "id": "kubernetes/kubernetes/1",
+            "parent": "kubernetes/kubernetes",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.8566666666666667,
+            "fromOpening": 0.8566666666666667,
+            "latest": [
+              25,
+              30
+            ],
+            "older": [
+              132,
+              150
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "kubernetes/kubernetes/2",
+            "parent": "kubernetes/kubernetes/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9027237354085604,
+            "fromOpening": 0.7733333333333334,
+            "latest": [
+              23,
+              25
+            ],
+            "older": [
+              117,
+              132
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "kubernetes/kubernetes/3",
+            "parent": "kubernetes/kubernetes/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9310344827586206,
+            "fromOpening": 0.72,
+            "latest": [
+              22,
+              23
+            ],
+            "older": [
+              106,
+              117
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "kubernetes/kubernetes/4",
+            "parent": "kubernetes/kubernetes/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.9166666666666666,
+            "fromOpening": 0.6599999999999999,
+            "latest": [
+              20,
+              22
+            ],
+            "older": [
+              98,
+              106
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "kubernetes/kubernetes/5",
+            "parent": "kubernetes/kubernetes/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.8181818181818183,
+            "fromOpening": 0.54,
+            "latest": [
+              15,
+              20
+            ],
+            "older": [
+              87,
+              98
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "kubernetes/kubernetes/6",
+            "parent": "kubernetes/kubernetes/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8765432098765431,
+            "fromOpening": 0.47333333333333333,
+            "latest": [
+              13,
+              15
+            ],
+            "older": [
+              77,
+              87
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          }
+        ]
+      },
+      {
+        "id": "python/cpython",
+        "links": [
+          {
+            "id": "python/cpython/1",
+            "parent": "python/cpython",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.6599999999999999,
+            "fromOpening": 0.6599999999999999,
+            "latest": [
+              21,
+              30
+            ],
+            "older": [
+              93,
+              150
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "python/cpython/2",
+            "parent": "python/cpython/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9343434343434345,
+            "fromOpening": 0.6166666666666667,
+            "latest": [
+              20,
+              21
+            ],
+            "older": [
+              85,
+              93
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "python/cpython/3",
+            "parent": "python/cpython/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.8702702702702702,
+            "fromOpening": 0.5366666666666666,
+            "latest": [
+              18,
+              20
+            ],
+            "older": [
+              71,
+              85
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "python/cpython/4",
+            "parent": "python/cpython/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.9068322981366461,
+            "fromOpening": 0.4866666666666667,
+            "latest": [
+              17,
+              18
+            ],
+            "older": [
+              61,
+              71
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "python/cpython/5",
+            "parent": "python/cpython/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.821917808219178,
+            "fromOpening": 0.4,
+            "latest": [
+              14,
+              17
+            ],
+            "older": [
+              50,
+              61
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "python/cpython/6",
+            "parent": "python/cpython/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8583333333333334,
+            "fromOpening": 0.3433333333333334,
+            "latest": [
+              12,
+              14
+            ],
+            "older": [
+              43,
+              50
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          }
+        ]
+      },
+      {
+        "id": "golang/go",
+        "links": [
+          {
+            "id": "golang/go/1",
+            "parent": "golang/go",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.7333333333333334,
+            "fromOpening": 0.7333333333333334,
+            "latest": [
+              23,
+              30
+            ],
+            "older": [
+              105,
+              150
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "golang/go/2",
+            "parent": "golang/go/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.9500000000000001,
+            "fromOpening": 0.6966666666666668,
+            "latest": [
+              23,
+              23
+            ],
+            "older": [
+              94,
+              105
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "golang/go/3",
+            "parent": "golang/go/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9138755980861243,
+            "fromOpening": 0.6366666666666667,
+            "latest": [
+              21,
+              23
+            ],
+            "older": [
+              86,
+              94
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "golang/go/4",
+            "parent": "golang/go/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.8481675392670157,
+            "fromOpening": 0.54,
+            "latest": [
+              17,
+              21
+            ],
+            "older": [
+              77,
+              86
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "golang/go/5",
+            "parent": "golang/go/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.8703703703703702,
+            "fromOpening": 0.47,
+            "latest": [
+              15,
+              17
+            ],
+            "older": [
+              66,
+              77
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "golang/go/6",
+            "parent": "golang/go/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8085106382978724,
+            "fromOpening": 0.38,
+            "latest": [
+              11,
+              15
+            ],
+            "older": [
+              59,
+              66
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          }
+        ]
+      },
+      {
+        "id": "nodejs/node",
+        "links": [
+          {
+            "id": "nodejs/node/1",
+            "parent": "nodejs/node",
+            "level": 1,
+            "when": [
+              0,
+              1
+            ],
+            "weight": 0.81,
+            "fromOpening": 0.81,
+            "latest": [
+              24,
+              30
+            ],
+            "older": [
+              123,
+              150
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "nodejs/node/2",
+            "parent": "nodejs/node/1",
+            "level": 2,
+            "when": [
+              1,
+              3
+            ],
+            "weight": 0.905349794238683,
+            "fromOpening": 0.7333333333333333,
+            "latest": [
+              22,
+              24
+            ],
+            "older": [
+              110,
+              123
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "nodejs/node/3",
+            "parent": "nodejs/node/2",
+            "level": 3,
+            "when": [
+              3,
+              7
+            ],
+            "weight": 0.9272727272727272,
+            "fromOpening": 0.6799999999999999,
+            "latest": [
+              21,
+              22
+            ],
+            "older": [
+              99,
+              110
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "nodejs/node/4",
+            "parent": "nodejs/node/3",
+            "level": 4,
+            "when": [
+              7,
+              14
+            ],
+            "weight": 0.8823529411764707,
+            "fromOpening": 0.6,
+            "latest": [
+              18,
+              21
+            ],
+            "older": [
+              90,
+              99
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "nodejs/node/5",
+            "parent": "nodejs/node/4",
+            "level": 5,
+            "when": [
+              14,
+              30
+            ],
+            "weight": 0.8166666666666667,
+            "fromOpening": 0.49,
+            "latest": [
+              14,
+              18
+            ],
+            "older": [
+              77,
+              90
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          },
+          {
+            "id": "nodejs/node/6",
+            "parent": "nodejs/node/5",
+            "level": 6,
+            "when": [
+              30,
+              60
+            ],
+            "weight": 0.8979591836734694,
+            "fromOpening": 0.44,
+            "latest": [
+              12,
+              14
+            ],
+            "older": [
+              72,
+              77
+            ],
+            "why": "Blend cumulative frequencies before conditioning"
+          }
+        ]
+      }
+    ]
+  },
+  "C": {
+    "arm": "C",
+    "asOf": "2025-12",
+    "previous": "2025-11",
+    "direction": "forward",
+    "event": "No recorded closure by age in days",
+    "source": "GitHub issues",
+    "latest": "2025-08",
+    "rankBy": "meanDays",
+    "when": [
+      1,
+      3,
+      7,
+      14,
+      30,
+      60
+    ],
+    "why": "Survivors divided by prior survivors, starting with opened. Mean days capped at 60.",
+    "links": "Each count follows the previous checkpoint. The first follows opening.",
+    "scenarios": [
+      {
+        "id": "rust-lang/rust",
+        "opened": 30,
+        "remaining": [
+          27,
+          25,
+          23,
+          23,
+          23,
+          21
+        ],
+        "meanDays": 45.23858449074074
+      },
+      {
+        "id": "microsoft/vscode",
+        "opened": 30,
+        "remaining": [
+          20,
+          18,
+          15,
+          12,
+          7,
+          5
+        ],
+        "meanDays": 17.161459876543212
+      },
+      {
+        "id": "kubernetes/kubernetes",
+        "opened": 30,
+        "remaining": [
+          25,
+          23,
+          22,
+          20,
+          15,
+          13
+        ],
+        "meanDays": 32.88563695987654
+      },
+      {
+        "id": "python/cpython",
+        "opened": 30,
+        "remaining": [
+          21,
+          20,
+          18,
+          17,
+          14,
+          12
+        ],
+        "meanDays": 29.991726466049386
+      },
+      {
+        "id": "golang/go",
+        "opened": 30,
+        "remaining": [
+          23,
+          23,
+          21,
+          17,
+          15,
+          11
+        ],
+        "meanDays": 30.536924768518514
+      },
+      {
+        "id": "nodejs/node",
+        "opened": 30,
+        "remaining": [
+          24,
+          22,
+          21,
+          18,
+          14,
+          12
+        ],
+        "meanDays": 30.21436728395062
+      }
+    ]
+  }
+}

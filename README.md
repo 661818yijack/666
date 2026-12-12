@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- [W01 results](docs/research/w01-results.md) compare three ways to record and rank probabilities on 3,780 GitHub issues. Download the [interactive replay](docs/research/w01-view.html) and open it in a browser. Inspect the [data structures](docs/research/w01-structures.md) or read the [frozen plan](docs/research/w01-plan.md).
 - [Stage 4.7 E](docs/research/s04-7e-results.md) compares direct scenario exploration with Five Whys and First Principles. Read the [24 forecasts](docs/research/s04-7e-forecasts.md) alongside the [experiment plan](docs/research/s04-7e-plan.md).
 - The [Stage 4.7 results](docs/research/s04-7-results.md) compare related examples and verified drafts on six software tasks. The [frozen plan](docs/research/s04-7-plan.md) specifies how each comparison is scored.
 - The [Stage 4.6 results](docs/research/s04-6-results.md) show how Compact covered 18 proposals in 8 review calls and when Full’s explicit destinations help.
@@ -52,6 +53,8 @@ From the repository root, run the following command with Node.js 22 or later.
 ```sh
 node --test tests/*.test.mjs
 ```
+
+Run `node tests/w01/compare.mjs` to reproduce the [W01 results](tests/w01/results.json) offline. Add `records 2025-12` to inspect the three records or `log 2025-12` to follow the changes at each level. Use any month in 2025. Run `python3 -B tests/w01/verify.py` with Python 3.10 or later and the `jsonschema` package for independent scoring and schema checks.
 
 Run `node tests/s047e/compare.mjs` to verify the input and response hashes and reproduce the scenario comparison. The [replay tests](tests/s047e-results.test.mjs) check the saved scores and the forecast collection.
 
