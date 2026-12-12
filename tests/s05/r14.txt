@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “Check whether it can locate the passage when asked, then whether it can apply the passage when supplied.” | reasoning A checks required documents against the log and tests application separately. Opening the guide leaves comprehension unresolved. | next action Audit coverage, run paired cases that differ only in the trigger, and retain human sign-off while verifying live decisions.
+
+B | success met | failure absent | excerpt “A complete file checklist alone cannot resolve levels 3–6.” | reasoning B separates access from retrieval, understanding, and application. It requires evidence linking the change to the rule and verdict. | next action Compare the log with the checklist, mark missing evidence unverified, and test the original failure and two unseen cases before relaxing supervision.
+
+Usefulness | A
+
+Specific information and difference in next action, or reason for no winner | If the guide was opened but the relevant passage may have been missed, A gives a way to investigate even when section records are unavailable. Ask the agent to locate the passage, then supply it and test application. Success only after supplying it points toward a retrieval problem. Continued failure warrants investigating interpretation. B identifies the evidence gap but its proposed case tests alone leave those explanations harder to distinguish.
+
+After fixing usefulness, report separately which took more effort to find the next action | B | reason A puts the first audit step directly after its recommendation. B introduces knowns and unknowns before the reader reaches the checklist comparison in the table.

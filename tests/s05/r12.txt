@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “have the decision owner choose a provisional audience and record what would change that choice” | reasoning A orders vision, use cases, then requirements. The audience determines which story to walk through first and which requirements to commit to. | next action Compare the stories against both audiences. If disagreement persists, have the decision owner make a provisional choice and start with the most relevant story.
+
+B | success met | failure absent | excerpt “That choice affects which requirements matter, which interactions deserve priority and what counts as success.” | reasoning B orders vision, high-level requirements, then use cases, followed by refinement. It explains how audience selection shapes priorities. | next action Compare the stories and agree on the primary audience before prioritizing capabilities. If agreement stalls, decide whether to focus on one audience, serve shared needs or proceed provisionally.
+
+Usefulness | A
+
+Specific information and difference in next action, or reason for no winner | A names who makes the provisional choice and how to use it to select the first story. B leaves the team to choose among three approaches if disagreement persists. A gives the team a clearer way to continue within its only workshop.
+
+After fixing usefulness, report separately which took more effort to find the next action | B | reason B places the fallback after the workshop plan and leaves the reader to work out which option to use. A puts the fallback in the first step.

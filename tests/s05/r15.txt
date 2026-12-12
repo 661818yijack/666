@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “require deliberate confirmation, even when prefilled” | reasoning Uses project values with visible sources, requires missing inputs and blocks conflicting targets. | next action Prefill the form and block submission until the operator resolves conflicts and confirms the target.
+
+B | success met | failure absent | excerpt “leave it unselected and show the candidates with their sources” | reasoning Makes conflicting targets an explicit decision and shows an already known target on the build button. | next action Prefill the form, ask for missing required values and require a choice among conflicting targets before building.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | B explains how to present conflicting targets without favoring a default and when to ask for the target first. The reader can implement conflict resolution and show only the fields relevant to the chosen target. A requires conflict resolution but leaves that interaction unspecified.
+
+After fixing usefulness, report separately which took more effort to find the next action | A | reason The decision table separates the initial recommendation from the field rules needed to implement it.

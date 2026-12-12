@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “That choice affects which requirements matter, which interactions deserve priority and what counts as success.” | reasoning A orders vision, high-level requirements and use cases, then revisits requirements. It explains how audience choice affects priorities. | next action Compare the stories against both audiences, agree on a primary audience or working assumption, then draft high-level requirements.
+
+B | success met | failure absent | excerpt “Start with the story most relevant to the chosen audience.” | reasoning B orders vision, use cases and requirements. It uses audience choice to select the first scenario and delays commitment until the team checks the flows. | next action Compare the audiences against the stories. If disagreement persists, have the decision owner choose a provisional audience and record what would change the choice. Walk through the most relevant story before committing to requirements.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | B gives the team a way to break a deadlock in its only workshop and specifies how that decision selects the first use case. A offers several options without saying who should choose among them, then moves directly to drafting requirements.
+
+After fixing usefulness, report separately which took more effort to find the next action | equal | reason Both put the sequence up front and make the initial comparison easy to find.

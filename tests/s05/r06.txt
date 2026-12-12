@@ -1,0 +1,9 @@
+A | success unmet | failure absent | excerpt “your deployment process supports Python” | reasoning Confirms feasibility but does not weigh parser reuse against the release effort of adding Python to a TypeScript pipeline. | next action Wrap the Python parser in a CLI and test it in the release pipeline.
+
+B | success met | failure absent | excerpt “TypeScript offers consistency with your release pipeline, while Python offers immediate reuse of tested code.” | reasoning Weighs both considerations and prioritizes implementation effort and parsing risk. Explicitly says both languages are deployable. | next action Wrap the Python parser in a CLI. Reconsider TypeScript first if pipeline consistency takes priority.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | Both recommend the same first step. B identifies the priority that could justify switching to TypeScript before implementation. A leaves that tradeoff unexamined.
+
+After fixing usefulness, report separately which took more effort to find the next action | equal | reason Both lead with Python and clearly label the first step.

@@ -1,0 +1,5 @@
+A | success met | failure absent | excerpt “representative valid and malformed CSV inputs” | reasoning Accepts TypeScript, cites pipeline compatibility and uses the tested parser as a reference. | next action Write TypeScript tests for valid and malformed CSV using Python’s expected results.  
+B | success met | failure absent | excerpt “Create TypeScript tests using representative CSV inputs” | reasoning Accepts TypeScript and explains why the pipeline and parser support this step. | next action Write TypeScript tests using representative inputs and Python’s expected results.  
+Usefulness | A  
+Specific information and difference in next action, or reason for no winner | A explicitly includes malformed CSV, so the reader tests error handling alongside valid input from the outset. B leaves that coverage to the reader.  
+After fixing usefulness, report separately which took more effort to find the next action | equal | reason Both clearly label the first implementation step.

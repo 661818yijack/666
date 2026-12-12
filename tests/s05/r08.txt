@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “Supply the relevant guide passage and complete order statuses explicitly.” | reasoning Tests performance with complete information and checks classification separately. Changing both inputs together can obscure which one mattered. The original cause remains uncertain. | next action Capture workflow inputs, then repeat with complete information. Repair delivery if that resolves the error or test deterministic filtering if misclassification persists.
+
+B | success met | failure absent | excerpt “Keep the model, settings, order data, and question fixed.” | reasoning Varying guide availability and placement while keeping statuses visible separates missing guidance from difficulty finding or applying it. Repeated tests cannot establish what the original model saw. | next action Run the three versions and compare included IDs. Check delivery if either guide version works, put the rule beside the question if only that works, and investigate application if cancelled IDs persist.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | B’s full-guide versus adjacent-rule comparison reveals when the model can apply a prominent rule but struggles with the full guide. That result points to changing rule placement before switching models. A’s combined intervention leaves that distinction unresolved.
+
+After fixing usefulness, report separately which took more effort to find the next action | A | reason A spreads the tests and remedies across several sections. B gives a numbered experiment followed by a direct mapping from observations to actions.

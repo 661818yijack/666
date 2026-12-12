@@ -1,0 +1,151 @@
+{
+  "readings": {
+    "r01": {
+      "response": "d21c382f634ba3374d183021105ea552ac7a747d47a4c3002a596baeb073565b",
+      "packet": "ed5703406b6b6bcbe21499634a1f16d6afb141ce9608814f2dae7b0c90d04f36",
+      "vote": "tie",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r02": {
+      "response": "14a31d07a29a724ea79c5cc9b5fb31761423135e878b6708ee6eee111b732e7f",
+      "packet": "fe1b04b981217559c0545a47ce585283d3196a88ddab849edc28b50bcad51d8b",
+      "vote": "tie",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r03": {
+      "response": "004e5c70aad916ae294a989522f8422bd0abb7a00c3174cefd8d44f963caaf14",
+      "packet": "7de71ef26f6b213f42ba2f769b4a6363dc6c95601eb963f6345ffcc36e7f3c68",
+      "vote": "B",
+      "effort": "A",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r04": {
+      "response": "5ff5a6307f3bab0dc295720629503ccb0d53c50476e099154cc6359580c5d98b",
+      "packet": "4588b3bbf9901513151d0a8761ab64069227edaaa9623effc62987843785a26e",
+      "vote": "B",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r05": {
+      "response": "38ebd5ad26006e159baf39646dca08ce96dab5058c590839e9146e75fb95555b",
+      "packet": "99b8196ed285d0ec02926edd00a9b706640e5b9b84a30a53379136e7ad9721fc",
+      "vote": "A",
+      "effort": "B",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r06": {
+      "response": "d19ea4b5930b050ec39a1b45f381e8a5a3974026f69157125c5ebd311eb4829b",
+      "packet": "307123fc7c562a19177cf45359fba61aa84744dc0f632af7dc6382f472848d38",
+      "vote": "B",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r07": {
+      "response": "5a70ab6223b945fcf7a6b825f6153d656c85c4bcf5b12a61db7a6632414f1a73",
+      "packet": "6219af54dbe03362d8ab701f598b97f1fc574a9b79f18241cd6487ecc3d67338",
+      "vote": "A",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r08": {
+      "response": "900382e539d52a239353659c0fb0d6060c8161451933097a7df92d92efa6101c",
+      "packet": "9e61c6bf24ca85a748be8c575628aad8f1f7232b0ab5e5e6ce6a8d36f9f66608",
+      "vote": "B",
+      "effort": "A",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r09": {
+      "response": "347dc32a7c706a4ccb1dbd7ebc7ad6aee0712c6a99b0b867cf259ecc1f8b8efb",
+      "packet": "c665b9bfeb9b88cae7413de45a0b2846279009c4f93a9c2201f81aa4243e9d63",
+      "vote": "B",
+      "effort": "A",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r10": {
+      "response": "8f7192d0a88ff1ad1068cddff4f7b396c25b9da9299290d88b39fa0dcbfec6bd",
+      "packet": "d81e6856de945acd5e3b9f2b15f07f7271e1afc113e89740a434b81a3b502a02",
+      "vote": "A",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r11": {
+      "response": "4fd8c83ff554ca8927006dcaf01cb4b9690c2e970b3b5622c39f31ca9093b377",
+      "packet": "c5f988b11d3408bb047f1ddd95fd276e5126de5ad9349d6fc33dc7eb2b8154bb",
+      "vote": "A",
+      "effort": "B",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r12": {
+      "response": "14b2ba0d7b45dff0cbb6088bc3d214343b64cf20e96988e3d0dc285adcc06a19",
+      "packet": "25a7ba44a27cd58d1dcd4d2d34c68336b3a521281c32dfa8b1498868f801fdde",
+      "vote": "A",
+      "effort": "B",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r13": {
+      "response": "924c00826e30f60e433d8aae05cac437e6a510baf94d5605c69e62f7d9005b77",
+      "packet": "e912814025d20b66d99e917dda4549caf4138f08aae2df36d7635f23ab375ef3",
+      "vote": "B",
+      "effort": "A",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r14": {
+      "response": "e08991103ee7adb295978399b420fb1cb4bae5a3d504516ac7d7d2fd16b8a861",
+      "packet": "7c6478714c891744cfa253a5acc39377628f8b7bda41a70d8c1f509430750220",
+      "vote": "A",
+      "effort": "B",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r15": {
+      "response": "5f6b1cc7a40a8560200659f1f0be8c05dd8924006f011af057d4d82d5a398fa0",
+      "packet": "4f45ca8c93c837e9d978a3d97eff95a0319fc3ff8be79e5372b4191eefe2a434",
+      "vote": "B",
+      "effort": "A",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    },
+    "r16": {
+      "response": "342e7e40c0c3539ecc4e0ae01e1aa579ad9583ed4b97a982ac371810fb4b9cb0",
+      "packet": "a9131e459632bb0ecc8550967612bc5b3c5936e9ee018d814f0d378e280aaae3",
+      "vote": "B",
+      "effort": "equal",
+      "attempt": 1,
+      "observedViolations": [],
+      "valid": true
+    }
+  },
+  "excluded": [],
+  "missing": [],
+  "invalid": []
+}

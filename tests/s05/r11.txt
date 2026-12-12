@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “Keep the model, settings, order data, and question fixed.” | reasoning Varying rule availability and placement with statuses visible separates missing guidance from difficulty finding or applying it. The original input remains unknown. | next action Repeat the three versions and compare included IDs. Check delivery if supplying the guide helps, highlight the rule if only that works, and investigate application if cancelled IDs persist.
+
+B | success met | failure absent | excerpt “Correct interpretation but incorrect classifications suggests an application problem.” | reasoning Capturing inputs and testing interpretation and classification separately can reveal whether the rule arrived and whether the model applied it. The original cause remains uncertain. | next action Capture a workflow run, repair missing inputs, and test classification with complete information before considering deterministic filtering or another model.
+
+Usefulness | A
+
+Specific information and difference in next action, or reason for no winner | A holds statuses visible while comparing no guide, the full guide and the isolated rule. If only the isolated rule works, the reader can try moving it beside the question before switching models. B supplies the passage and statuses together, so improvement alone leaves which change helped unresolved.
+
+After fixing usefulness, report separately which took more effort to find the next action | B | reason B separates the tests from the recommended remedies, requiring the reader to connect the table to the closing paragraph. A puts the relevant checks beside the outcomes.

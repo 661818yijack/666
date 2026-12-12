@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “If a potentially serious, irreversible decision can’t wait for the weekly slot, pause that part of the design and escalate it.” | reasoning A screens for evidence that could change a consequential decision, assigns one weekly slot, and identifies the danger of proceeding before an urgent risk can be investigated. | next action Spend five minutes screening each disagreement. Have the design owner choose one candidate after hearing independent recommendations. Pause and escalate urgent, irreversible decisions.
+
+B | success met | failure absent | excerpt “If deadlines prevent that, give urgency greater weight.” | reasoning B screens out low-value investigations, ranks the survivors for one weekly slot, and explains how postponement can conflict with deadlines. | next action Screen each disagreement, rank survivors by impact, likelihood of error and probable benefit of investigation, then investigate the top candidate. Increase urgency’s weight if decisions cannot wait.
+
+Usefulness | A
+
+Specific information and difference in next action, or reason for no winner | A names who decides when the six engineers disagree about priorities and gives them a procedure for resolving competing estimates. B leaves them to reconcile six assessments themselves. A also gives an escalation path when an irreversible decision cannot wait for the slot.
+
+After fixing usefulness, report separately which took more effort to find the next action | B | reason B requires working through seven screening levels before reaching the allocation rule. A opens with the selection rule and immediately gives a five-minute screen.

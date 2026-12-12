@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “TypeScript offers consistency with your release pipeline, while Python offers immediate reuse of tested code.” | reasoning A weighs release consistency against reuse and prioritizes lower implementation risk. It explicitly says both languages are deployable. | next action Wrap the Python parser in a CLI that reports validation errors and exits nonzero on failure.
+
+B | success unmet | failure absent | excerpt “your deployment process supports Python.” | reasoning B establishes feasibility but never weighs the release effort against the advantage of the existing TypeScript pipeline. It rules out neither language. | next action Wrap the Python parser in a CLI and test it in the release pipeline.
+
+Usefulness | A
+
+Specific information and difference in next action, or reason for no winner | Both start with the same Python wrapper. A explains why reuse justifies departing from the standard release workflow and when to reconsider Python. B leaves that decision tradeoff unresolved.
+
+After fixing usefulness, report separately which took more effort to find the next action | equal | reason Both place a clearly labeled first step immediately after the recommendation.

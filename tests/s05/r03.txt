@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “My recommendation assumes the team can tolerate postponing some decisions.” | reasoning Screens for consequential, resolvable uncertainty, ranks candidates by expected benefit, and flags deadline risk from deferral. | next action Have all six engineers assess candidates, investigate at most one, and give urgency more weight if deadlines prevent delay.
+
+B | success met | failure absent | excerpt “If a potentially serious, irreversible decision can’t wait for the weekly slot, pause that part of the design and escalate it.” | reasoning Screens for decisions that evidence could change, prioritizes one weekly investigation, and identifies the risk of an urgent decision coming due before the slot. | next action List candidates, collect independent picks and reasons, then have the design owner choose one or none. Pause and escalate urgent, irreversible risks.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | B names who decides when the six engineers disagree about priorities and gives an immediate escalation path when waiting is unsafe. A offers tie-breakers but leaves the final choice unresolved if assessments still differ.
+
+After fixing usefulness, report separately which took more effort to find the next action | A | reason A requires combining the screening table, ranking factors, and stopping rule to determine what to do. B puts the weekly selection procedure in one paragraph.

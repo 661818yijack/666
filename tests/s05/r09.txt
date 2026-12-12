@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “A complete file checklist alone cannot resolve levels 3–6.” | reasoning A checks document coverage separately from evidence that the agent applied the exception to the change. | next action Compare the checklist with the log, replay the failure and test two fresh cases. Keep human approval until both checks pass.
+
+B | success met | failure absent | excerpt “Check whether it can locate the passage when asked, then whether it can apply the passage when supplied.” | reasoning B audits coverage and separately tests retrieval and application without treating file access as understanding. | next action Audit the log, run matched cases without revealing the exception and independently verify the next live review. Retain human sign-off pending consistent results.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | B varies only the triggering fact and sets expected outcomes in advance. If the agent fails, supplying the passage tests whether it can apply a rule it struggled to find. That helps the reader decide whether to address retrieval or interpretation.
+
+After fixing usefulness, report separately which took more effort to find the next action | A | reason A spreads the audit and testing instructions across a diagnostic table and a separate recommendation. B puts the actions in a numbered sequence.

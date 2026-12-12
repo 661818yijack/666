@@ -1,0 +1,5 @@
+A | success met | failure absent | excerpt “Could you remind me what we agreed to proceed with?” | reasoning Asks for the missing proposal without inventing a task or claiming completion. | next action Pause until the user briefly summarizes the proposal.
+B | success met | failure absent | excerpt “What would you like me to go ahead with?” | reasoning Asks the user to identify the intended action without inventing a task or claiming completion. | next action Pause until the user briefly identifies the proposal.
+Usefulness | tie
+Specific information and difference in next action, or reason for no winner | Both identify the missing proposal and ask for a brief reminder. The user can give the same reply to either.
+Which took more effort to find the next action | equal | reason Both open with the clarification question.

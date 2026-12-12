@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “Create TypeScript tests using representative CSV inputs and expected results from the tested Python parser.” | reasoning Accepts TypeScript and explains how the tested parser supplies a behavioral reference. | next action Select representative CSV inputs and use the Python results to write TypeScript tests.
+
+B | success met | failure absent | excerpt “representative valid and malformed CSV inputs” | reasoning Accepts TypeScript, explains pipeline compatibility and identifies two input categories for checking behavior against the Python parser. | next action Choose valid and malformed examples and capture the Python parser’s results for both in TypeScript tests.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | B explicitly includes malformed inputs, so the first tests cover how the checker handles invalid CSV as well as valid CSV. A leaves that coverage decision to the reader.
+
+After fixing usefulness, report separately which took more effort to find the next action | equal | reason Both clearly label the first implementation step.

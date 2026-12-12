@@ -1,0 +1,9 @@
+A | success met | failure absent | excerpt “Require an explicit choice before starting the build.” | reasoning The form shows sources, prompts for missing required values, and leaves conflicting targets unselected. The build button names a known target. | next action Prefill the form and pause for a target choice when sources disagree.
+
+B | success met | failure absent | excerpt “require deliberate confirmation, even when prefilled.” | reasoning The form shows known values and sources, requires missing inputs, and blocks unresolved conflicts. | next action Require operators to confirm every target before building, even when project files agree.
+
+Usefulness | B
+
+Specific information and difference in next action, or reason for no winner | A makes a known target visible at submission. B requires deliberate confirmation even if a prefilled target looks settled. That gives the operator an explicit opportunity to verify that the project setting matches the intended build when no source conflict flags a mistake.
+
+After fixing usefulness, report separately which took more effort to find the next action | A | reason B states the form choice and target confirmation rule in its opening sentence. A’s treatment of known targets appears later.
