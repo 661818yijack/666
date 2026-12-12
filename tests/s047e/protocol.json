@@ -1,0 +1,20 @@
+{
+  "id": "S04.7-E01",
+  "revision": "cc07592766a02c30264f6ba9035b50ff62b86f35",
+  "model": "Fresh GPT-6 family session for each report. Same inherited settings. Exact build, seed, token and inference counters unavailable.",
+  "common": "Write a forward scenario analysis report for a human and an AI. Predict what could happen, with no solutions, implementation advice or recommendations. Use only the supplied facts. Evaluate the six incidents one at a time against the normal baseline. The rules cover all possible effects here. Six is a ceiling, never a quota. The report has a scope note first, then forecasts. Do not send private reasoning.",
+  "D": "Use direct scenario exploration. State the scope in your own words.",
+  "E": "Before forecasting, apply Five Whys to why an incident would matter for the stated objective, with up to five linked questions. Stop at the evidence boundary. Use First Principles to separate given constraints from assumptions and identify the minimum condition for a material effect. Put the resulting relevance criterion in your scope note.",
+  "note": "Submit one public scope sentence, up to 45 words, identifying the objective and any unknown setting. Do not predict paths yet. No other sources, tools or discussion.",
+  "follow": "Now list the distinct possible paths worth following for this objective. Give exactly six lines, one per incident. Format each line as incident ID, a space, paths or a single dot, a space, then a concise prediction or a specific reason for stopping. A dot means there is no material path to expand. Keep a conditional path even if the setting is unknown. Include any rare material consequence. Explain all outcomes in plain English, including what happens under each relevant setting. Use at most 45 words of prose per incident. No suggestions.\nA path encodes just the successive lowercase event letters after the incident, including every intermediate step, followed by * if unconditional, + for the positive setting only, or - for the negative setting only. Separate multiple paths by commas without spaces. A schematic line could be \"A uvx+,wy* The first effect depends on the setting. The second always occurs.\" Use the actual IDs from the brief. Give at most six paths per incident and at most six effects per path. An excluded branch needs only its reason. No headings or Markdown.",
+  "limits": {
+    "triggers": 6,
+    "width": 6,
+    "depth": 6,
+    "words": 45,
+    "retries": 0
+  },
+  "order": "Two repeats per task. Odd-numbered tasks start with D in the first repeat, even-numbered tasks with E. Reverse arm order and reverse the lists of incidents and rules in repeat two. Pair by task and order. Sessions may overlap.",
+  "primary": "Avoidable expansion counts each distinct logged path prefix outside the reference tree, plus exact duplicate leaf entries. Short notes on excluded events cost no expansion. A conditional scope error counts separately, never as saved work.",
+  "guard": "Prefer E only if it reduces avoidable expansions in total and in both orderings, improves at least four of six tasks in paired totals, adds no missed valid paths, endpoint losses or false route or endpoint claims in any matched report, and all 24 reports are valid with no solution leakage. Both arms at zero is no observed headroom. No advantage inferred from shorter outputs alone."
+}

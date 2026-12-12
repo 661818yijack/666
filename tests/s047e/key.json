@@ -1,0 +1,40 @@
+{
+  "review": "Two independent AI readers identified the same 23 paths and conditions before collection. One flagged the difference between source access and readable text in Q6. Both confirmed the unchanged paths after the brief distinguished bytes from decoded text.",
+  "paths": {
+    "Q1": [
+      "Bmpqx*",
+      "Drwx*",
+      "Fpqx*"
+    ],
+    "Q2": [
+      "Bgmx*",
+      "Cdbmx-",
+      "Dvx*",
+      "Fubmx*"
+    ],
+    "Q3": [
+      "Bksx*",
+      "Dpx*",
+      "Efmodx*"
+    ],
+    "Q4": [
+      "Amcy+",
+      "Cplx*",
+      "Cpmcy+",
+      "Cpcy-",
+      "Dncy*",
+      "Elx*",
+      "Fdncy-"
+    ],
+    "Q5": [
+      "Beax*",
+      "Elmy*",
+      "Frmy*"
+    ],
+    "Q6": [
+      "Brstx-",
+      "Dptx*",
+      "Edtx*"
+    ]
+  }
+}

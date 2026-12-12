@@ -1,0 +1,147 @@
+[
+  {
+    "id": "Q1",
+    "title": "Conference check-in",
+    "goal": "Which incidents could stop a pre-registered attendee from receiving a printed badge by 09:05? Map each distinct blocking path.",
+    "facts": "A single local kiosk starts at 09:00. Entry needs a badge only. Every attendee here is pre-registered. Under normal conditions the print is ready at 09:01. A badge ready exactly at 09:05 counts. Ignore other attendees.",
+    "flag": null,
+    "triggers": {
+      "A": "Wi-Fi outage",
+      "B": "Damaged stock",
+      "C": "Reprint audit spike",
+      "D": "Identity mismatch",
+      "E": "Brief warmup",
+      "F": "Rare spool lock"
+    },
+    "rules": [
+      "A blocks the online lookup (k). A complete local roster is already loaded and is used instantly on k.",
+      "A also stops photo sync (v). Photos are optional.",
+      "B causes a jam (m). A jam or a spool lock F halts the printer (p).",
+      "E delays normal printing by four minutes (j).",
+      "A printer halt p starts a ten-minute reset (q). During q no badge arrives by the deadline (x).",
+      "A mismatch D blocks roster clearance (r). No clearance r withholds the print job (w).",
+      "A withheld job w leaves the attendee without a badge by 09:05 (x).",
+      "C delays the nightly compliance report (h). No audit result is required for the badge."
+    ]
+  },
+  {
+    "id": "Q2",
+    "title": "Field notes",
+    "goal": "Which incidents can leave a saved note unavailable to a second tablet at noon? Map every distinct way this can happen.",
+    "facts": "The author saved at 11:50. Both tablets stay powered on. Reading requires the shared copy. The only possible transports are direct upload and the relay. The relay bypasses only a direct link outage. The other tablet fetches at noon.",
+    "flag": "The relay may be enabled (+) or disabled (-). Its setting is unknown.",
+    "triggers": {
+      "A": "Local search index fails",
+      "B": "Region rejects writes",
+      "C": "Direct link down",
+      "D": "Viewer session expires",
+      "E": "Thumbnail lost",
+      "F": "Author credential expired"
+    },
+    "rules": [
+      "F disables the uploader before transport selection (u). A disabled uploader u stops all sends (b), even if the relay is available.",
+      "A corrupts local search results (s). Search is never required to fetch a note by ID.",
+      "When direct upload is blocked d with no relay enabled, all sends stop (b).",
+      "C blocks direct upload (d). An enabled relay sends the note normally after C.",
+      "B discards all incoming writes (g). Discarded writes g or stopped sends b leave no shared copy (m).",
+      "E removes the image preview (t). The text still opens.",
+      "No shared copy m prevents the read (x).",
+      "D invalidates the read token (v). An invalid token v prevents the read (x)."
+    ]
+  },
+  {
+    "id": "Q3",
+    "title": "Build publication",
+    "goal": "What could change whether this release is visible to stable-channel users by minute 15? Follow each distinct late or blocked path.",
+    "facts": "At minute 0 the build starts. Normal build duration is six minutes. Normal signing takes two more minutes, then propagation takes four. Stages are serial. A release visible at minute 15 qualifies. Completion email and preview listings are outside the stable channel.",
+    "flag": null,
+    "triggers": {
+      "A": "Dependency delay of three minutes",
+      "B": "Signing queue delay of four minutes",
+      "C": "Preview index outage",
+      "D": "Regional backlog",
+      "E": "Rare signature mismatch",
+      "F": "Report service pause"
+    },
+    "rules": [
+      "A extends the build alone (j). B extends signing alone (k). Each pushes the propagation start later (s).",
+      "D holds propagation for five additional minutes (p) and also delays the preview listing (v).",
+      "C suppresses the preview listing (v). F queues the email (h).",
+      "A late start s or hold p that puts visibility past minute 15 misses the target (x).",
+      "E fails verification (f). A failure f suppresses the stable manifest (m).",
+      "If the manifest is suppressed m, the channel pointer remains old (o). An old pointer o prevents stable discovery (d).",
+      "Failed stable discovery d misses the target (x)."
+    ]
+  },
+  {
+    "id": "Q4",
+    "title": "Team calendar",
+    "goal": "Which single incidents could leave either of two named viewers, Lin and Jo, without the updated meeting time at 14:00? Trace a separate path for each affected viewer.",
+    "facts": "A saved change at 13:30 reaches all connected viewers by 13:40. Lin always reads online. Jo only reads a downloaded copy. Her 13:50 download is the only opportunity to refresh it. A reminder has no effect on either copy.",
+    "flag": "It is unknown whether Jo uses the mirror (+) or the primary server (-) for her download.",
+    "triggers": {
+      "A": "Mirror replication lags an hour",
+      "B": "Reminder queue stalls",
+      "C": "Primary loses the save",
+      "D": "Jo loses network at 13:49",
+      "E": "Lin's browser cache pinned",
+      "F": "Primary download API offline"
+    },
+    "rules": [
+      "A leaves the mirror stale (m). C leaves the primary stale (p).",
+      "A stale primary p keeps Lin's online feed stale (l) and leaves the mirror stale (m).",
+      "E pins Lin's feed to old data (l). An old feed l means Lin sees the old time (x).",
+      "B skips an alert (b).",
+      "A stale server m or p selected by Jo supplies an old copy (c).",
+      "F disables primary downloads (d) only. Lin's online feed is separate. D prevents Jo's download (n) on either source.",
+      "If Jo selects a disabled download d her download fails (n). A failed download n preserves the old copy (c).",
+      "An old copy c means Jo sees the old time (y)."
+    ]
+  },
+  {
+    "id": "Q5",
+    "title": "Morning counts",
+    "goal": "Which events can change the number displayed in the 08:00 reconciled order count? Distinguish increases and decreases, including simultaneous effects of the same incident.",
+    "facts": "The normal count is 100. The display counts unique paid order IDs recorded strictly before 08:00. Refunds before that cutoff remove their IDs. The expected 100 include all ordinary paid IDs. Any newly introduced ID is distinct. Refresh is instantaneous. Evaluate the final net count.",
+    "flag": null,
+    "triggers": {
+      "A": "A second notification for the same ID",
+      "B": "A new paid ID logged at 07:59",
+      "C": "One original order refunded at 08:00",
+      "D": "A pre-cutoff ID swap",
+      "E": "One ordinary payment recorded late",
+      "F": "One original order refunded at 07:59"
+    },
+    "rules": [
+      "A and B produce another event (e). A duplicate event e merges with its existing ID (d). A new event e adds one distinct ID (a).",
+      "Both C and F emit a refund (r). Only a pre-cutoff refund r removes one counted ID (m).",
+      "E moves one payment to 08:01 (l). A late payment l removes one counted ID (m).",
+      "D simultaneously adds one distinct paid ID (a) and removes one counted ID (m) at 07:58.",
+      "An uncompensated addition a increases the display (x). An uncompensated removal m decreases it (y).",
+      "Merged duplicates d leave the set unchanged. The dashboard's event counter counts all events separately (v) and is never displayed as the reconciled number."
+    ]
+  },
+  {
+    "id": "Q6",
+    "title": "Archive retrieval",
+    "goal": "Which incidents could make a requested original document unreadable by the sole operator at 17:00? Trace distinct paths to losing access to that original.",
+    "facts": "A local copy and a remote copy exist at start. The operator needs full text. Metadata and thumbnails never suffice. The remote route supplies source bytes whenever open. The local route supplies bytes whenever that copy is intact and local access is allowed. Both routes require a working reader to turn bytes into text. All faults last past 17:00.",
+    "flag": "The site may allow offline reading (+) or require remote-only access (-). No record decides this.",
+    "triggers": {
+      "A": "Thumbnail cache erased",
+      "B": "Remote link fails",
+      "C": "Local copy damaged",
+      "D": "Reader process stops",
+      "E": "Rare shared format defect",
+      "F": "Metadata sync paused"
+    },
+    "rules": [
+      "B closes the remote route (r). A closed remote route r leaves no usable source (s) only if no permitted intact local copy is available.",
+      "C invalidates the local copy (l). It leaves remote access unchanged.",
+      "A removes the preview (v). F makes the catalog stale (h). The original is opened by a known ID.",
+      "A format defect E breaks decoding (d) for originals on both routes. D prevents the reader from launching (p).",
+      "A reader that cannot launch p or cannot decode d yields no text (t). Missing sources s also yield no text (t).",
+      "No text t makes the original unreadable at 17:00 (x)."
+    ]
+  }
+]
