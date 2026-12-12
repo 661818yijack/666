@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- [Stage 4.7 E](docs/research/s04-7e-results.md) compares direct scenario exploration with Five Whys and First Principles. Read the [24 forecasts](docs/research/s04-7e-forecasts.md) alongside the [experiment plan](docs/research/s04-7e-plan.md).
 - The [Stage 4.7 results](docs/research/s04-7-results.md) compare related examples and verified drafts on six software tasks. The [frozen plan](docs/research/s04-7-plan.md) specifies how each comparison is scored.
 - The [Stage 4.6 results](docs/research/s04-6-results.md) show how Compact covered 18 proposals in 8 review calls and when Full’s explicit destinations help.
 - The [Stage 4.6 plan](docs/research/s04-6-plan.md) keeps both algorithms and separates the effect of batching from how each version handles a proposal.
@@ -51,6 +52,8 @@ From the repository root, run the following command with Node.js 22 or later.
 ```sh
 node --test tests/*.test.mjs
 ```
+
+Run `node tests/s047e/compare.mjs` to verify the input and response hashes and reproduce the scenario comparison. The [replay tests](tests/s047e-results.test.mjs) check the saved scores and the forecast collection.
 
 Run `node tests/s047/score.mjs` to replay the 24 Stage 4.7 sessions. The [coverage check](tests/s047/coverage.mjs) probes untested transitions. Run `python3 -B tests/s047/crosscheck.py` with Python 3.10 or later for an independent score.
 

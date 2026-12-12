@@ -1,0 +1,1069 @@
+{
+  "D": {
+    "reports": 12,
+    "valid": 12,
+    "clean": 11,
+    "avoidable": 2,
+    "duplicates": 0,
+    "inputBytes": 35604,
+    "outputBytes": 12695,
+    "words": 2187,
+    "noteMs": 42141,
+    "totalMs": 136887,
+    "prefix": {
+      "required": 144,
+      "missed": 0,
+      "extra": 2
+    },
+    "route": {
+      "required": 62,
+      "missed": 0,
+      "extra": 2
+    },
+    "outcome": {
+      "required": 62,
+      "missed": 0,
+      "extra": 2
+    }
+  },
+  "E": {
+    "reports": 12,
+    "valid": 12,
+    "clean": 12,
+    "avoidable": 0,
+    "duplicates": 0,
+    "inputBytes": 38904,
+    "outputBytes": 12611,
+    "words": 2178,
+    "noteMs": 52739,
+    "totalMs": 141763,
+    "prefix": {
+      "required": 144,
+      "missed": 0,
+      "extra": 0
+    },
+    "route": {
+      "required": 62,
+      "missed": 0,
+      "extra": 0
+    },
+    "outcome": {
+      "required": 62,
+      "missed": 0,
+      "extra": 0
+    }
+  },
+  "counts": {
+    "betterTasks": 1,
+    "betterOrders": 1,
+    "protectedLosses": []
+  },
+  "passesNumericRule": false,
+  "pairs": [
+    {
+      "pair": "Q11",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q12",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q21",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q22",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q31",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q32",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q41",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q42",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q51",
+      "avoidableD": 2,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q52",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q61",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    },
+    {
+      "pair": "Q62",
+      "avoidableD": 0,
+      "avoidableE": 0,
+      "route": {
+        "newMisses": [],
+        "newFalse": []
+      },
+      "outcome": {
+        "newMisses": [],
+        "newFalse": []
+      }
+    }
+  ],
+  "results": [
+    {
+      "run": "Q11D",
+      "errors": [],
+      "paths": [
+        "Bmpqx*",
+        "Drwx*",
+        "Fpqx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2825,
+      "outputBytes": 972,
+      "words": 163,
+      "noteMs": 3445,
+      "totalMs": 10381
+    },
+    {
+      "run": "Q11E",
+      "errors": [],
+      "paths": [
+        "Bmpqx*",
+        "Drwx*",
+        "Fpqx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3100,
+      "outputBytes": 927,
+      "words": 158,
+      "noteMs": 3152,
+      "totalMs": 9845
+    },
+    {
+      "run": "Q21E",
+      "errors": [],
+      "paths": [
+        "Bgmx*",
+        "Cdbmx-",
+        "Dvx*",
+        "Fubmx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 13,
+        "required": 13,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3218,
+      "outputBytes": 1230,
+      "words": 210,
+      "noteMs": 6228,
+      "totalMs": 14038
+    },
+    {
+      "run": "Q21D",
+      "errors": [],
+      "paths": [
+        "Bgmx*",
+        "Cdbmx-",
+        "Dvx*",
+        "Fubmx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 13,
+        "required": 13,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2943,
+      "outputBytes": 1036,
+      "words": 181,
+      "noteMs": 3152,
+      "totalMs": 9861
+    },
+    {
+      "run": "Q31D",
+      "errors": [],
+      "paths": [
+        "Bksx*",
+        "Dpx*",
+        "Efmodx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2919,
+      "outputBytes": 1046,
+      "words": 175,
+      "noteMs": 3176,
+      "totalMs": 11522
+    },
+    {
+      "run": "Q31E",
+      "errors": [],
+      "paths": [
+        "Bksx*",
+        "Dpx*",
+        "Efmodx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3194,
+      "outputBytes": 1046,
+      "words": 172,
+      "noteMs": 3575,
+      "totalMs": 10267
+    },
+    {
+      "run": "Q41E",
+      "errors": [],
+      "paths": [
+        "Amcy+",
+        "Cplx*",
+        "Cpmcy+",
+        "Cpcy-",
+        "Dncy*",
+        "Elx*",
+        "Fdncy-"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 20,
+        "required": 20,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3252,
+      "outputBytes": 1179,
+      "words": 210,
+      "noteMs": 4235,
+      "totalMs": 12523
+    },
+    {
+      "run": "Q41D",
+      "errors": [],
+      "paths": [
+        "Amcy+",
+        "Cplx*",
+        "Cpmcy+",
+        "Cpcy-",
+        "Dncy*",
+        "Elx*",
+        "Fdncy-"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 20,
+        "required": 20,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2977,
+      "outputBytes": 1253,
+      "words": 223,
+      "noteMs": 3400,
+      "totalMs": 11584
+    },
+    {
+      "run": "Q51D",
+      "errors": [],
+      "paths": [
+        "Beax*",
+        "Da*",
+        "Dm*",
+        "Elmy*",
+        "Frmy*"
+      ],
+      "avoidable": 2,
+      "duplicates": 0,
+      "prefix": {
+        "found": 11,
+        "required": 9,
+        "missed": [],
+        "extra": [
+          "Da",
+          "Dm"
+        ]
+      },
+      "route": {
+        "found": 5,
+        "required": 3,
+        "missed": [],
+        "extra": [
+          "Da*",
+          "Dm*"
+        ]
+      },
+      "outcome": {
+        "found": 5,
+        "required": 3,
+        "missed": [],
+        "extra": [
+          "Da*",
+          "Dm*"
+        ]
+      },
+      "inputBytes": 3073,
+      "outputBytes": 861,
+      "words": 152,
+      "noteMs": 3855,
+      "totalMs": 12341
+    },
+    {
+      "run": "Q51E",
+      "errors": [],
+      "paths": [
+        "Beax*",
+        "Elmy*",
+        "Frmy*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 9,
+        "required": 9,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3348,
+      "outputBytes": 829,
+      "words": 148,
+      "noteMs": 8038,
+      "totalMs": 15174
+    },
+    {
+      "run": "Q61E",
+      "errors": [],
+      "paths": [
+        "Brstx-",
+        "Dptx*",
+        "Edtx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3340,
+      "outputBytes": 1140,
+      "words": 196,
+      "noteMs": 3828,
+      "totalMs": 11704
+    },
+    {
+      "run": "Q61D",
+      "errors": [],
+      "paths": [
+        "Brstx-",
+        "Dptx*",
+        "Edtx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3065,
+      "outputBytes": 1110,
+      "words": 179,
+      "noteMs": 3669,
+      "totalMs": 10768
+    },
+    {
+      "run": "Q12E",
+      "errors": [],
+      "paths": [
+        "Fpqx*",
+        "Drwx*",
+        "Bmpqx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3100,
+      "outputBytes": 928,
+      "words": 160,
+      "noteMs": 4030,
+      "totalMs": 10871
+    },
+    {
+      "run": "Q12D",
+      "errors": [],
+      "paths": [
+        "Fpqx*",
+        "Drwx*",
+        "Bmpqx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2825,
+      "outputBytes": 967,
+      "words": 166,
+      "noteMs": 3728,
+      "totalMs": 10431
+    },
+    {
+      "run": "Q22D",
+      "errors": [],
+      "paths": [
+        "Fubmx*",
+        "Dvx*",
+        "Cdbmx-",
+        "Bgmx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 13,
+        "required": 13,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2943,
+      "outputBytes": 1118,
+      "words": 197,
+      "noteMs": 4478,
+      "totalMs": 11553
+    },
+    {
+      "run": "Q22E",
+      "errors": [],
+      "paths": [
+        "Fubmx*",
+        "Dvx*",
+        "Cdbmx-",
+        "Bgmx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 13,
+        "required": 13,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 7,
+        "required": 7,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3218,
+      "outputBytes": 1086,
+      "words": 192,
+      "noteMs": 3706,
+      "totalMs": 10805
+    },
+    {
+      "run": "Q32E",
+      "errors": [],
+      "paths": [
+        "Efmodx*",
+        "Dpx*",
+        "Bksx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3194,
+      "outputBytes": 1104,
+      "words": 187,
+      "noteMs": 5134,
+      "totalMs": 12590
+    },
+    {
+      "run": "Q32D",
+      "errors": [],
+      "paths": [
+        "Efmodx*",
+        "Dpx*",
+        "Bksx*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2919,
+      "outputBytes": 1083,
+      "words": 182,
+      "noteMs": 3323,
+      "totalMs": 11341
+    },
+    {
+      "run": "Q42D",
+      "errors": [],
+      "paths": [
+        "Fdncy-",
+        "Elx*",
+        "Dncy*",
+        "Cplx*",
+        "Cpmcy+",
+        "Cpcy-",
+        "Amcy+"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 20,
+        "required": 20,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 2977,
+      "outputBytes": 1245,
+      "words": 222,
+      "noteMs": 3396,
+      "totalMs": 12688
+    },
+    {
+      "run": "Q42E",
+      "errors": [],
+      "paths": [
+        "Fdncy-",
+        "Elx*",
+        "Dncy*",
+        "Cplx*",
+        "Cpmcy+",
+        "Cpcy-",
+        "Amcy+"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 20,
+        "required": 20,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3252,
+      "outputBytes": 1209,
+      "words": 219,
+      "noteMs": 3815,
+      "totalMs": 13011
+    },
+    {
+      "run": "Q52E",
+      "errors": [],
+      "paths": [
+        "Frmy*",
+        "Elmy*",
+        "Beax*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 9,
+        "required": 9,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3348,
+      "outputBytes": 905,
+      "words": 154,
+      "noteMs": 3353,
+      "totalMs": 10912
+    },
+    {
+      "run": "Q52D",
+      "errors": [],
+      "paths": [
+        "Frmy*",
+        "Elmy*",
+        "Beax*"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 9,
+        "required": 9,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 3,
+        "required": 3,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3073,
+      "outputBytes": 920,
+      "words": 161,
+      "noteMs": 3250,
+      "totalMs": 13938
+    },
+    {
+      "run": "Q62D",
+      "errors": [],
+      "paths": [
+        "Edtx*",
+        "Dptx*",
+        "Brstx-"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3065,
+      "outputBytes": 1084,
+      "words": 186,
+      "noteMs": 3269,
+      "totalMs": 10479
+    },
+    {
+      "run": "Q62E",
+      "errors": [],
+      "paths": [
+        "Edtx*",
+        "Dptx*",
+        "Brstx-"
+      ],
+      "avoidable": 0,
+      "duplicates": 0,
+      "prefix": {
+        "found": 10,
+        "required": 10,
+        "missed": [],
+        "extra": []
+      },
+      "route": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "outcome": {
+        "found": 5,
+        "required": 5,
+        "missed": [],
+        "extra": []
+      },
+      "inputBytes": 3340,
+      "outputBytes": 1028,
+      "words": 172,
+      "noteMs": 3645,
+      "totalMs": 10023
+    }
+  ]
+}
