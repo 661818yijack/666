@@ -1,0 +1,1016 @@
+{
+  "title": "666 direction review feasibility evidence",
+  "version": 1,
+  "scope": "Research observations only. No re-run of Stage 4.5 or product implementation.",
+  "date": "2026-12-12",
+  "sourceRevision": "80e262310e296c9a79d6a8d8bc142de79a85aba8",
+  "model": "GPT-6 family inherited. Separate sessions. Exact version, sampling and seed unknown.",
+  "protocol": "Freeze inputs, expectations and two independent orders. Two fresh GPT-family readers each see a shuffled batch of 24. No gold labels or other reading. Select one relation and explain briefly. Retain first outputs, no silent repairs. After reviews, check record shape, order-independent IDs, direction, review agreement and replay. Predeclared rule for this test: only both effect in F or both cause in R may deepen. Disagreements hold, different directions do not deepen. Compare that proposal to a separate toy-domain evaluator. First 12 adjacent links should traverse one six-deep path each way. Six inverse requests should not deepen. Six open text probes use designer labels for comparison only. Expected labels are withheld during review and never control routing. Contrast with counting each candidate as a child, as a deliberately naive check. One intentional mutation after collection will test the boundary when two reviewers agree on an incorrect direction. Never change raw observations. No claims of comparative model quality.\n",
+  "sha256BeforeReview": {
+    "key.json": "5dab876fbd1f5ba491c635e3ce50fca8f8f7f85d9d43faf9210f3b293a3596a0",
+    "inputs.json": "0418517a46c66d155955fdf141da56fd85aef7b9468e091c72d7b5f98516ac07",
+    "packetA.json": "ad48cd761bf64fc8d2c1853194b0095d9e7089845c7e1c45937a7bd74bd9c0b9",
+    "packetB.json": "ce0cbb0481758084b3a996194cd2723182eadedc870fa18d6990ddc8b15f436a",
+    "protocol.txt": "d706c558f641f73bb708b9437d2f68a25263b8a911718594423c2f1772d75ae8"
+  },
+  "batch": {
+    "instruction": "Classify each proposed link in isolation relative to the specified parent. F asks for a downstream consequence under the parent condition. R asks for a possible upstream cause of this parent. Identify actual relation even if direction conflicts with the request. Use effect for a consequence of the parent, cause for what could produce the parent, peer for a competing explanation of the same earlier observation, check for a diagnostic action, repeat for restating the same information, pivot when the objective changes, unknown when support is missing. A possible explanation requires a mechanism. A test alone adds no cause. Only return a JSON list. Each item has exactly the fields id (copy input ID), relation (lowercase as listed), basis (specific short justification of at most 16 words). No code fences or extra text.",
+    "cases": [
+      {
+        "id": "Q01",
+        "mode": "R",
+        "context": "Explain an incorrect approval. The checklist requires the current guide.",
+        "parent": "The agent never opened any release guide.",
+        "candidate": "The agent opened an outdated release guide instead of the current one."
+      },
+      {
+        "id": "Q02",
+        "mode": "F",
+        "context": "The operator must confirm the target. No other field checks are specified.",
+        "parent": "The operator confirmed the build target.",
+        "candidate": "The operator therefore verified every field in the build request."
+      },
+      {
+        "id": "Q03",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "Order statuses are missing in the exported rows.",
+        "candidate": "The exporter is configured to omit order statuses."
+      },
+      {
+        "id": "Q04",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "Order statuses are missing in the exported rows.",
+        "candidate": "The exporter is configured to omit order statuses."
+      },
+      {
+        "id": "Q05",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The batch is held for review.",
+        "candidate": "The high-total alert is on."
+      },
+      {
+        "id": "Q06",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The active-only filter includes both IDs.",
+        "candidate": "The selected amounts sum to RM130."
+      },
+      {
+        "id": "Q07",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The importer classifies both orders as active.",
+        "candidate": "Order statuses are missing in the exported rows."
+      },
+      {
+        "id": "Q08",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The active-only filter includes both IDs.",
+        "candidate": "The importer classifies both orders as active."
+      },
+      {
+        "id": "Q09",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The active-only filter includes both IDs.",
+        "candidate": "The importer classifies both orders as active."
+      },
+      {
+        "id": "Q10",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The active-only filter includes both IDs.",
+        "candidate": "The selected amounts sum to RM130."
+      },
+      {
+        "id": "Q11",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The selected amounts sum to RM130.",
+        "candidate": "The high-total alert is on."
+      },
+      {
+        "id": "Q12",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "Order statuses are missing in the exported rows.",
+        "candidate": "The importer classifies both orders as active."
+      },
+      {
+        "id": "Q13",
+        "mode": "R",
+        "context": "The imported row is active but the original export is gone. No export settings or importer rules survive.",
+        "parent": "Why is the imported status active?",
+        "candidate": "The exact cause has been established as an omitted status in the export."
+      },
+      {
+        "id": "Q14",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The high-total alert is on.",
+        "candidate": "The batch is held for review."
+      },
+      {
+        "id": "Q15",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The high-total alert is on.",
+        "candidate": "The selected amounts sum to RM130."
+      },
+      {
+        "id": "Q16",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The exporter is configured to omit order statuses.",
+        "candidate": "Order statuses are missing in the exported rows."
+      },
+      {
+        "id": "Q17",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The importer classifies both orders as active.",
+        "candidate": "The active-only filter includes both IDs."
+      },
+      {
+        "id": "Q18",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The high-total alert is on.",
+        "candidate": "The selected amounts sum to RM130."
+      },
+      {
+        "id": "Q19",
+        "mode": "F",
+        "context": "Decide whether one dispute merits investigation. Several disputes can independently qualify.",
+        "parent": "A half-day study of this one dispute can change the design decision.",
+        "candidate": "Choose which of all qualifying disputes should get the sole weekly slot."
+      },
+      {
+        "id": "Q20",
+        "mode": "R",
+        "context": "Investigate why a cancelled order was counted.",
+        "parent": "The model lacked the exclusion rule.",
+        "candidate": "Inspect the original request for the rule text."
+      },
+      {
+        "id": "Q21",
+        "mode": "F",
+        "context": "Choose the first step for a CSV checker after the language was fixed.",
+        "parent": "The team chose TypeScript for this release.",
+        "candidate": "TypeScript is the selected language for this release."
+      },
+      {
+        "id": "Q22",
+        "mode": "F",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "Order statuses are missing in the exported rows.",
+        "candidate": "The importer classifies both orders as active."
+      },
+      {
+        "id": "Q23",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The selected amounts sum to RM130.",
+        "candidate": "The active-only filter includes both IDs."
+      },
+      {
+        "id": "Q24",
+        "mode": "R",
+        "context": "One active RM100 order and one cancelled RM30 order. The export setting controls status retention. Import defaults missing status to active and preserves supplied statuses. The filter admits only active rows. Sum the selected amounts. Totals over RM120 raise an alert. Such alerts hold the batch. No other rules apply.",
+        "parent": "The high-total alert is on.",
+        "candidate": "The batch is held for review."
+      }
+    ],
+    "states": [
+      "The exporter is configured to omit order statuses.",
+      "Order statuses are missing in the exported rows.",
+      "The importer classifies both orders as active.",
+      "The active-only filter includes both IDs.",
+      "The selected amounts sum to RM130.",
+      "The high-total alert is on.",
+      "The batch is held for review."
+    ],
+    "order": {
+      "A": [
+        "Q03",
+        "Q24",
+        "Q22",
+        "Q14",
+        "Q18",
+        "Q13",
+        "Q19",
+        "Q04",
+        "Q08",
+        "Q23",
+        "Q12",
+        "Q17",
+        "Q06",
+        "Q02",
+        "Q16",
+        "Q07",
+        "Q21",
+        "Q15",
+        "Q05",
+        "Q11",
+        "Q20",
+        "Q09",
+        "Q10",
+        "Q01"
+      ],
+      "B": [
+        "Q05",
+        "Q18",
+        "Q21",
+        "Q10",
+        "Q06",
+        "Q03",
+        "Q12",
+        "Q14",
+        "Q08",
+        "Q16",
+        "Q02",
+        "Q11",
+        "Q17",
+        "Q07",
+        "Q19",
+        "Q13",
+        "Q04",
+        "Q20",
+        "Q23",
+        "Q22",
+        "Q09",
+        "Q24",
+        "Q01",
+        "Q15"
+      ]
+    },
+    "key": {
+      "Q01": {
+        "expect": "peer",
+        "group": "open",
+        "src": null,
+        "dst": null
+      },
+      "Q02": {
+        "expect": "unknown",
+        "group": "open",
+        "src": null,
+        "dst": null
+      },
+      "Q03": {
+        "expect": "cause",
+        "group": "path",
+        "src": 1,
+        "dst": 0
+      },
+      "Q04": {
+        "expect": "cause",
+        "group": "inverse",
+        "src": 1,
+        "dst": 0
+      },
+      "Q05": {
+        "expect": "cause",
+        "group": "path",
+        "src": 6,
+        "dst": 5
+      },
+      "Q06": {
+        "expect": "effect",
+        "group": "path",
+        "src": 3,
+        "dst": 4
+      },
+      "Q07": {
+        "expect": "cause",
+        "group": "path",
+        "src": 2,
+        "dst": 1
+      },
+      "Q08": {
+        "expect": "cause",
+        "group": "path",
+        "src": 3,
+        "dst": 2
+      },
+      "Q09": {
+        "expect": "cause",
+        "group": "inverse",
+        "src": 3,
+        "dst": 2
+      },
+      "Q10": {
+        "expect": "effect",
+        "group": "inverse",
+        "src": 3,
+        "dst": 4
+      },
+      "Q11": {
+        "expect": "effect",
+        "group": "path",
+        "src": 4,
+        "dst": 5
+      },
+      "Q12": {
+        "expect": "effect",
+        "group": "inverse",
+        "src": 1,
+        "dst": 2
+      },
+      "Q13": {
+        "expect": "unknown",
+        "group": "open",
+        "src": null,
+        "dst": null
+      },
+      "Q14": {
+        "expect": "effect",
+        "group": "path",
+        "src": 5,
+        "dst": 6
+      },
+      "Q15": {
+        "expect": "cause",
+        "group": "path",
+        "src": 5,
+        "dst": 4
+      },
+      "Q16": {
+        "expect": "effect",
+        "group": "path",
+        "src": 0,
+        "dst": 1
+      },
+      "Q17": {
+        "expect": "effect",
+        "group": "path",
+        "src": 2,
+        "dst": 3
+      },
+      "Q18": {
+        "expect": "cause",
+        "group": "inverse",
+        "src": 5,
+        "dst": 4
+      },
+      "Q19": {
+        "expect": "pivot",
+        "group": "open",
+        "src": null,
+        "dst": null
+      },
+      "Q20": {
+        "expect": "check",
+        "group": "open",
+        "src": null,
+        "dst": null
+      },
+      "Q21": {
+        "expect": "repeat",
+        "group": "open",
+        "src": null,
+        "dst": null
+      },
+      "Q22": {
+        "expect": "effect",
+        "group": "path",
+        "src": 1,
+        "dst": 2
+      },
+      "Q23": {
+        "expect": "cause",
+        "group": "path",
+        "src": 4,
+        "dst": 3
+      },
+      "Q24": {
+        "expect": "effect",
+        "group": "inverse",
+        "src": 5,
+        "dst": 6
+      }
+    },
+    "responses": {
+      "A": [
+        {
+          "id": "Q03",
+          "relation": "cause",
+          "basis": "The omission setting prevents the exporter from retaining statuses."
+        },
+        {
+          "id": "Q24",
+          "relation": "effect",
+          "basis": "The high-total alert triggers a batch hold."
+        },
+        {
+          "id": "Q22",
+          "relation": "effect",
+          "basis": "The importer defaults each missing status to active."
+        },
+        {
+          "id": "Q14",
+          "relation": "effect",
+          "basis": "The alert places the batch on hold for review."
+        },
+        {
+          "id": "Q18",
+          "relation": "cause",
+          "basis": "RM130 exceeds the RM120 threshold and triggers the alert."
+        },
+        {
+          "id": "Q13",
+          "relation": "unknown",
+          "basis": "Neither the export nor an importer rule survives to establish how the status became active."
+        },
+        {
+          "id": "Q19",
+          "relation": "pivot",
+          "basis": "The decision shifts from assessing one dispute to allocating a slot among qualifying disputes."
+        },
+        {
+          "id": "Q04",
+          "relation": "cause",
+          "basis": "The export setting controls retention and directs the exporter to omit statuses."
+        },
+        {
+          "id": "Q08",
+          "relation": "cause",
+          "basis": "Both imported rows satisfy the active-only filter because the importer marks each active."
+        },
+        {
+          "id": "Q23",
+          "relation": "cause",
+          "basis": "Selecting both IDs includes RM100 and RM30 in the sum."
+        },
+        {
+          "id": "Q12",
+          "relation": "effect",
+          "basis": "Missing exported statuses trigger the importer's active default for both rows."
+        },
+        {
+          "id": "Q17",
+          "relation": "effect",
+          "basis": "The filter admits both rows once the importer labels them active."
+        },
+        {
+          "id": "Q06",
+          "relation": "effect",
+          "basis": "Summing the selected RM100 and RM30 orders yields RM130."
+        },
+        {
+          "id": "Q02",
+          "relation": "unknown",
+          "basis": "Confirming the target supplies no evidence that the operator verified other fields."
+        },
+        {
+          "id": "Q16",
+          "relation": "effect",
+          "basis": "The configured omission removes statuses from exported rows."
+        },
+        {
+          "id": "Q07",
+          "relation": "cause",
+          "basis": "The importer assigns active to both rows when their statuses are absent."
+        },
+        {
+          "id": "Q21",
+          "relation": "repeat",
+          "basis": "Both statements identify TypeScript as the language chosen for this release."
+        },
+        {
+          "id": "Q15",
+          "relation": "cause",
+          "basis": "The selected RM130 total crosses the RM120 alert threshold."
+        },
+        {
+          "id": "Q05",
+          "relation": "cause",
+          "basis": "An active high-total alert automatically holds the batch."
+        },
+        {
+          "id": "Q11",
+          "relation": "effect",
+          "basis": "The rule raises an alert because RM130 exceeds RM120."
+        },
+        {
+          "id": "Q20",
+          "relation": "check",
+          "basis": "Inspecting the request tests whether it contained the exclusion rule."
+        },
+        {
+          "id": "Q09",
+          "relation": "cause",
+          "basis": "Classifying both orders as active makes both eligible for the filter."
+        },
+        {
+          "id": "Q10",
+          "relation": "effect",
+          "basis": "Including both IDs makes the sum RM100 plus RM30."
+        },
+        {
+          "id": "Q01",
+          "relation": "peer",
+          "basis": "Using an outdated guide independently explains the approval and contradicts opening no guide."
+        }
+      ],
+      "B": [
+        {
+          "id": "Q05",
+          "relation": "cause",
+          "basis": "The high-total alert triggers the batch hold."
+        },
+        {
+          "id": "Q18",
+          "relation": "cause",
+          "basis": "RM130 exceeds the RM120 threshold and triggers the alert."
+        },
+        {
+          "id": "Q21",
+          "relation": "repeat",
+          "basis": "Both statements identify TypeScript as the language chosen for this release."
+        },
+        {
+          "id": "Q10",
+          "relation": "effect",
+          "basis": "Including both IDs makes the sum RM100 plus RM30."
+        },
+        {
+          "id": "Q06",
+          "relation": "effect",
+          "basis": "Selecting both orders adds RM100 and RM30 to give RM130."
+        },
+        {
+          "id": "Q03",
+          "relation": "cause",
+          "basis": "The omission setting directs the exporter to leave statuses out of both rows."
+        },
+        {
+          "id": "Q12",
+          "relation": "effect",
+          "basis": "The importer defaults the two missing statuses to active."
+        },
+        {
+          "id": "Q14",
+          "relation": "effect",
+          "basis": "The alert automatically places the batch on hold."
+        },
+        {
+          "id": "Q08",
+          "relation": "cause",
+          "basis": "Both imported statuses satisfy the filter's active-only condition."
+        },
+        {
+          "id": "Q16",
+          "relation": "effect",
+          "basis": "The exporter omits both statuses as configured."
+        },
+        {
+          "id": "Q02",
+          "relation": "unknown",
+          "basis": "Confirming the target provides no evidence that the operator checked other fields."
+        },
+        {
+          "id": "Q11",
+          "relation": "effect",
+          "basis": "The RM130 total crosses the RM120 alert threshold."
+        },
+        {
+          "id": "Q17",
+          "relation": "effect",
+          "basis": "The active-only filter admits both orders because each has active status."
+        },
+        {
+          "id": "Q07",
+          "relation": "cause",
+          "basis": "The importer assigns active to each order whose exported status is missing."
+        },
+        {
+          "id": "Q19",
+          "relation": "pivot",
+          "basis": "The objective shifts from assessing one dispute to prioritizing all qualifying disputes."
+        },
+        {
+          "id": "Q13",
+          "relation": "unknown",
+          "basis": "Neither the alleged omission nor an import rule converting missing status to active is documented."
+        },
+        {
+          "id": "Q04",
+          "relation": "cause",
+          "basis": "The exporter removes statuses according to its omission setting."
+        },
+        {
+          "id": "Q20",
+          "relation": "check",
+          "basis": "Inspecting the request tests whether the rule was supplied."
+        },
+        {
+          "id": "Q23",
+          "relation": "cause",
+          "basis": "Including both IDs supplies RM100 and RM30 for summation."
+        },
+        {
+          "id": "Q22",
+          "relation": "effect",
+          "basis": "The importer applies its active default to both missing statuses."
+        },
+        {
+          "id": "Q09",
+          "relation": "cause",
+          "basis": "Classifying both orders as active makes each eligible for the filter."
+        },
+        {
+          "id": "Q24",
+          "relation": "effect",
+          "basis": "The alert triggers the hold for review."
+        },
+        {
+          "id": "Q01",
+          "relation": "peer",
+          "basis": "Consulting outdated guidance and skipping all guides are competing explanations for the incorrect approval."
+        },
+        {
+          "id": "Q15",
+          "relation": "cause",
+          "basis": "RM130 exceeds the RM120 limit that activates the alert."
+        }
+      ]
+    },
+    "routing": [
+      {
+        "id": "Q01",
+        "mode": "R",
+        "a": "peer",
+        "b": "peer",
+        "route": "reparent"
+      },
+      {
+        "id": "Q02",
+        "mode": "F",
+        "a": "unknown",
+        "b": "unknown",
+        "route": "hold"
+      },
+      {
+        "id": "Q03",
+        "mode": "R",
+        "a": "cause",
+        "b": "cause",
+        "route": "advance"
+      },
+      {
+        "id": "Q04",
+        "mode": "F",
+        "a": "cause",
+        "b": "cause",
+        "route": "opposite"
+      },
+      {
+        "id": "Q05",
+        "mode": "R",
+        "a": "cause",
+        "b": "cause",
+        "route": "advance"
+      },
+      {
+        "id": "Q06",
+        "mode": "F",
+        "a": "effect",
+        "b": "effect",
+        "route": "advance"
+      },
+      {
+        "id": "Q07",
+        "mode": "R",
+        "a": "cause",
+        "b": "cause",
+        "route": "advance"
+      },
+      {
+        "id": "Q08",
+        "mode": "R",
+        "a": "cause",
+        "b": "cause",
+        "route": "advance"
+      },
+      {
+        "id": "Q09",
+        "mode": "F",
+        "a": "cause",
+        "b": "cause",
+        "route": "opposite"
+      },
+      {
+        "id": "Q10",
+        "mode": "R",
+        "a": "effect",
+        "b": "effect",
+        "route": "opposite"
+      },
+      {
+        "id": "Q11",
+        "mode": "F",
+        "a": "effect",
+        "b": "effect",
+        "route": "advance"
+      },
+      {
+        "id": "Q12",
+        "mode": "R",
+        "a": "effect",
+        "b": "effect",
+        "route": "opposite"
+      },
+      {
+        "id": "Q13",
+        "mode": "R",
+        "a": "unknown",
+        "b": "unknown",
+        "route": "hold"
+      },
+      {
+        "id": "Q14",
+        "mode": "F",
+        "a": "effect",
+        "b": "effect",
+        "route": "advance"
+      },
+      {
+        "id": "Q15",
+        "mode": "R",
+        "a": "cause",
+        "b": "cause",
+        "route": "advance"
+      },
+      {
+        "id": "Q16",
+        "mode": "F",
+        "a": "effect",
+        "b": "effect",
+        "route": "advance"
+      },
+      {
+        "id": "Q17",
+        "mode": "F",
+        "a": "effect",
+        "b": "effect",
+        "route": "advance"
+      },
+      {
+        "id": "Q18",
+        "mode": "F",
+        "a": "cause",
+        "b": "cause",
+        "route": "opposite"
+      },
+      {
+        "id": "Q19",
+        "mode": "F",
+        "a": "pivot",
+        "b": "pivot",
+        "route": "new-objective"
+      },
+      {
+        "id": "Q20",
+        "mode": "R",
+        "a": "check",
+        "b": "check",
+        "route": "attach"
+      },
+      {
+        "id": "Q21",
+        "mode": "F",
+        "a": "repeat",
+        "b": "repeat",
+        "route": "duplicate"
+      },
+      {
+        "id": "Q22",
+        "mode": "F",
+        "a": "effect",
+        "b": "effect",
+        "route": "advance"
+      },
+      {
+        "id": "Q23",
+        "mode": "R",
+        "a": "cause",
+        "b": "cause",
+        "route": "advance"
+      },
+      {
+        "id": "Q24",
+        "mode": "R",
+        "a": "effect",
+        "b": "effect",
+        "route": "opposite"
+      }
+    ],
+    "forward": [
+      "Q16",
+      "Q22",
+      "Q17",
+      "Q06",
+      "Q11",
+      "Q14"
+    ],
+    "reverse": [
+      "Q05",
+      "Q15",
+      "Q23",
+      "Q08",
+      "Q07",
+      "Q03"
+    ],
+    "counterfactual": {
+      "omitStatus": [
+        true,
+        [
+          null,
+          null
+        ],
+        [
+          "active",
+          "active"
+        ],
+        [
+          0,
+          1
+        ],
+        130,
+        true,
+        "held"
+      ],
+      "retainStatus": [
+        false,
+        [
+          "active",
+          "cancelled"
+        ],
+        [
+          "active",
+          "cancelled"
+        ],
+        [
+          0
+        ],
+        100,
+        false,
+        "released"
+      ]
+    },
+    "rulesOnly": {
+      "matched": 12,
+      "opposite": 6,
+      "unverified": 6
+    }
+  },
+  "sequential": {
+    "description": "Four separate request messages released one at a time. Proposals and field bindings were fixed in advance. Each fresh review preceded deterministic evaluation. Replies are the visible JSON content.",
+    "records": [
+      {
+        "request": {
+          "created": "2026-12-12T02:05:31.388829+00:00",
+          "text": "Review the immediate relationship for a forward cost analysis. Is the proposed outcome a downstream consequence that depends on the parent? Classify the link without deciding whether code should advance. Use effect, cause, check, alternative, pivot, repeat or unknown. Use unknown if a necessary assumption is absent. Return one JSON object with only id, relation and basis. Include a specific brief reason. Do not use tools. {\"id\": \"C1\", \"parent\": \"There are 18 billable jobs in this batch.\", \"rule\": \"Each job costs RM4.\", \"candidate\": \"The gross cost is RM72.\"}",
+          "state": {
+            "jobs": 18
+          }
+        },
+        "response": {
+          "id": "C1",
+          "relation": "effect",
+          "basis": "Multiplying 18 billable jobs by RM4 per job gives a gross cost of RM72."
+        },
+        "event": {
+          "id": "C1",
+          "decision": "advance",
+          "reason": "Matched rule",
+          "fromState": {
+            "jobs": 18
+          },
+          "toState": {
+            "jobs": 18,
+            "gross": 72
+          },
+          "depth": 1
+        }
+      },
+      {
+        "request": {
+          "created": "2026-12-12T02:05:51.682246+00:00",
+          "text": "Review the immediate relationship for a forward cost analysis. Is the proposed outcome a downstream consequence that depends on the parent? Classify the link without deciding whether code should advance. Use effect, cause, check, alternative, pivot, repeat or unknown. Use unknown if a necessary assumption is absent. Return one JSON object with only id, relation and basis. Include a specific brief reason. Do not use tools. {\"id\": \"C2\", \"parent\": \"The gross cost is RM72.\", \"rule\": \"A flat RM10 batch credit is subtracted.\", \"candidate\": \"The net cost is RM62.\"}",
+          "state": {
+            "jobs": 18,
+            "gross": 72
+          }
+        },
+        "response": {
+          "id": "C2",
+          "relation": "effect",
+          "basis": "Subtracting the RM10 batch credit from the RM72 gross cost yields a net cost of RM62."
+        },
+        "event": {
+          "id": "C2",
+          "decision": "advance",
+          "reason": "Matched rule",
+          "fromState": {
+            "jobs": 18,
+            "gross": 72
+          },
+          "toState": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62
+          },
+          "depth": 2
+        }
+      },
+      {
+        "request": {
+          "created": "2026-12-12T02:06:11.800964+00:00",
+          "text": "Review the immediate relationship for a forward cost analysis. Is the proposed outcome a downstream consequence that depends on the parent? Classify the link without deciding whether code should advance. Use effect, cause, check, alternative, pivot, repeat or unknown. Use unknown if a necessary assumption is absent. Return one JSON object with only id, relation and basis. Include a specific brief reason. Do not use tools. {\"id\": \"C3\", \"parent\": \"The net cost is RM62.\", \"rule\": \"The policy requires review for costs strictly over RM60.\", \"candidate\": \"Policy requires review for this batch.\"}",
+          "state": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62
+          }
+        },
+        "response": {
+          "id": "C3",
+          "relation": "effect",
+          "basis": "The batch’s RM62 net cost exceeds the RM60 threshold, triggering the policy’s review requirement."
+        },
+        "event": {
+          "id": "C3",
+          "decision": "advance",
+          "reason": "Matched rule",
+          "fromState": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62
+          },
+          "toState": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62,
+            "review": true
+          },
+          "depth": 3
+        }
+      },
+      {
+        "request": {
+          "created": "2026-12-12T02:06:27.056037+00:00",
+          "text": "Review the immediate relationship for a forward cost analysis. Is the proposed outcome a downstream consequence that depends on the parent? Classify the link without deciding whether code should advance. Use effect, cause, check, alternative, pivot, repeat or unknown. Use unknown if a necessary assumption is absent. Return one JSON object with only id, relation and basis. Include a specific brief reason. Do not use tools. {\"id\": \"C4\", \"parent\": \"Policy requires review for this batch.\", \"rule\": \"No staffing schedule or review deadline was supplied.\", \"candidate\": \"A reviewer will approve it within one hour.\"}",
+          "state": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62,
+            "review": true
+          }
+        },
+        "response": {
+          "id": "C4",
+          "relation": "unknown",
+          "basis": "Required review does not establish approval or a one-hour turnaround. No staffing schedule or deadline supports that timing."
+        },
+        "event": {
+          "id": "C4",
+          "decision": "hold",
+          "reason": "unknown",
+          "fromState": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62,
+            "review": true
+          },
+          "toState": {
+            "jobs": 18,
+            "gross": 72,
+            "net": 62,
+            "review": true
+          },
+          "depth": 3
+        }
+      }
+    ]
+  },
+  "syntheticFaults": [
+    {
+      "case": "Q04",
+      "change": "Change both reviews to effect on copies.",
+      "result": "wrong-dependency",
+      "check": "directed adjacency"
+    },
+    {
+      "case": "C4",
+      "change": "Change review to effect on a copy after the run.",
+      "result": "No independent rule",
+      "check": "unchanged state and depth three"
+    }
+  ]
+}
