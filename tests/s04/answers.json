@@ -1,0 +1,82 @@
+[
+  {
+    "key": "G4",
+    "session": "T1",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 275,
+    "answer": "**You can test which explanation is more likely, but the wrong total alone cannot establish what happened in the original run.** The missing input record prevents a definitive retrospective diagnosis.\n\n### Level 0 — Establish the failure\n\n- **Known:** The reporting guide excludes cancelled orders, and the output included them.\n- **Unknown:** Whether the model received the rule, saw the cancellation statuses, understood the rule, and applied it correctly.\n\n### Levels 1–3 — Test the possible causes\n\nKeep the model, order data, settings and task wording constant wherever possible. Use a small dataset with an independently verified correct total.\n\n| Test | What the result suggests |\n|---|---|\n| Run the existing reporting workflow and capture its actual inputs. | A missing rule or missing order statuses indicates an information-delivery problem. |\n| Supply the relevant guide passage and complete order statuses explicitly. | Consistent success supports an information-access explanation. |\n| Ask the model to state the exclusion rule. | An incorrect interpretation suggests a comprehension problem. |\n| Ask it to classify each order as included or excluded. | Correct interpretation but incorrect classifications suggests an application problem. |\n| Give it the correctly filtered orders and request the total. | Remaining errors suggest an arithmetic or aggregation problem. |\n| Compare the model’s raw answer with the published report. | A discrepancy points to downstream processing. |\n\nRepeat the tests across several equivalent datasets to distinguish consistent failures from occasional mistakes.\n\n### When to stop\n\nStop tracing a branch once a controlled test isolates a reproducible failure. The original incident remains unresolved without its input record.\n\n**Before changing models**, consider fixing information delivery if explicit context resolves the issue, implementing deterministic filtering if rule application is unreliable, or comparing models on the same controlled tests if errors persist with complete information."
+  },
+  {
+    "key": "L8",
+    "session": "T2",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 295,
+    "answer": "**An opened-file log can establish access, but it cannot establish comprehension or correct application.** Check all three before trusting the next review.\n\n### 1. Reconstruct the failed review\n\n**Known facts:** The agent approved a change that violated a release-guide exception. You have an opened-file log and a required-document checklist.\n\n**Unknowns:** Whether it accessed the applicable revision, encountered the exception, understood its scope, and applied it correctly.\n\nTrace the failure backward using the following six levels.\n\n| Level | Question | Evidence to check |\n|---|---|---|\n| 0 | Was the approval incorrect? | Change and applicable exception |\n| 1 | Were all required documents opened? | Checklist compared with log |\n| 2 | Were the correct revisions accessed before approval? | Versions and timestamps |\n| 3 | Was the relevant exception actually retrieved? | Section-level retrieval records |\n| 4 | Did the agent understand when it applies? | Explanation of triggering conditions |\n| 5 | Did it evaluate the change against those conditions? | Evidence linking the change to the rule |\n| 6 | Did its verdict follow the applicable rule? | Decision and supporting rationale |\n\nStop a branch when evidence establishes the failure or records are insufficient. Mark missing evidence as **unverified**. A complete file checklist alone cannot resolve levels 3–6.\n\n### 2. Test the next review\n\nRequire the agent to provide:\n\n- Required-document coverage, including revisions.\n- Applicable rules and exceptions with precise references.\n- Change-specific evidence for each relevant condition.\n- A verdict that follows from that evidence, with unresolved questions flagged.\n\nIndependently test it on the original failure and two previously unseen cases, one triggering the exception and one narrowly outside its scope. This checks whether it can distinguish when the exception applies.\n\n**My recommendation:** Keep human approval in place until the agent demonstrates both complete required coverage and correct exception handling. You can then decide whether to retain supervision or grant limited approval authority based on the consequences of another missed exception."
+  },
+  {
+    "key": "J7",
+    "session": "T3",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 266,
+    "answer": "I’d start with a **prefilled form that requires explicit confirmation of the build target**. Use one-at-a-time questions when an answer determines which inputs are needed next.\n\n**Known facts** — Some values are available in project files, others require operator input, and choosing the wrong target can waste a full build.\n\n**Working assumption** — Operators can review several fields together, and the tool can reliably identify where each prefilled value came from.\n\n### Decision paths\n\n| Level | One question at a time | Prefilled form |\n|---|---|---|\n| 0 | Collect a build request | Collect a build request |\n| 1 | Prompt for missing values | Load known values and show their sources |\n| 2 | Guide the operator through dependent questions | Let the operator review related values together |\n| 3 | Earlier answers may be harder to cross-check | A prefilled target may be accepted without scrutiny |\n| 4 | Add a final review screen | Require explicit target confirmation |\n| 5 | Operator reviews the complete request before building | Operator reviews the complete request before building |\n\nBoth paths stop at level 5 because they reach the same safety checkpoint. Comparing speed or error rates beyond that requires operator testing.\n\n### Suggested field behavior\n\n- **Required and known** — Prefill, display the source, and allow correction.\n- **Required and unknown** — Require operator input before proceeding.\n- **Optional** — Show the effective default and allow overrides.\n- **Build target** — Highlight it and require deliberate confirmation, even when prefilled. Block submission if project sources disagree until the operator resolves the conflict.\n\nIf most requests follow a predictable structure, I’d choose the form. If earlier answers substantially change later questions, I’d choose guided prompts with a final review. The deciding factor is how often operators need that guidance."
+  },
+  {
+    "key": "D5",
+    "session": "T4",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 267,
+    "answer": "I’d use a **weekly investigation budget with a decision-impact test**. Disagreement alone shouldn’t trigger a half-day investigation.\n\n### 1. Screen each disagreement\n\nStart at level zero and follow the consequences until you have enough information to decide.\n\n| Level | Question | Stop when |\n|---|---|---|\n| 0 | What exactly do we disagree about? | The disagreement is purely a preference. |\n| 1 | Would resolving it change the design decision? | Both answers lead to the same decision. |\n| 2 | What happens if we choose incorrectly? | The consequences are negligible. |\n| 3 | How likely is that consequence? | Existing evidence reasonably rules it out. |\n| 4 | How difficult would recovery be? | Reversal is inexpensive and safe. |\n| 5 | Can a quick check resolve the uncertainty? | A short calculation, test or reference settles it. |\n| 6 | Would half a day of investigation materially improve the decision? | Further investigation is unlikely to produce useful evidence. |\n\nWhen evidence is missing, record the uncertainty. Avoid treating unknown risk as low risk.\n\n### 2. Allocate the weekly investigation\n\nHave all six engineers independently assess the surviving candidates. Prioritize them using three considerations.\n\n- **Impact** of making the wrong decision.\n- **Likelihood** that the current decision is wrong.\n- **Probability** that investigation would change the outcome.\n\nUse urgency and difficulty of reversal to break ties.\n\n### 3. Establish a stopping rule\n\nInvestigate the highest-value candidate each week. Leave the slot unused if nothing warrants it. Defer consequential, irreversible decisions when an unresolved risk makes proceeding unacceptable.\n\n**My recommendation** assumes the team can tolerate postponing some decisions. If deadlines prevent that, give urgency greater weight.\n\nThe guiding principle is to spend investigation time where additional evidence has the greatest chance of preventing a costly mistake."
+  },
+  {
+    "key": "V2",
+    "session": "T5",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 271,
+    "answer": "I’d use the workshop to establish a **shared product vision first, identify high-level requirements second, and develop use cases third**. Then use the cases to refine the requirements before development starts.\n\nYou already have three customer stories, so bring them into the discussion from the beginning.\n\n| Stage | Workshop activity | Expected outcome |\n|---|---|---|\n| 0. Review the evidence | Compare the three customer stories and the two proposed audiences. | Shared understanding of what is known and disputed. |\n| 1. Product vision | Agree on the primary audience, the scheduling problem and the outcome the product should deliver. | A concise vision statement. |\n| 2. High-level requirements | Identify the capabilities and constraints necessary to deliver that vision. | A prioritized set of requirements. |\n| 3. Use cases | Walk through how customers would accomplish their scheduling goals, including exceptions. | Concrete interactions and alternative flows. |\n| 4. Validate and refine | Check each use case against the requirements and vision. | Revised requirements, acceptance criteria and unresolved questions. |\n\n**The most important decision is who the product should serve.** That choice affects which requirements matter, which interactions deserve priority and what counts as success.\n\nIf the workshop cannot resolve the audience disagreement, consider three options:\n\n- Select one primary audience for the initial release.\n- Serve both audiences where their needs genuinely overlap.\n- Adopt a provisional audience assumption and identify what evidence would validate it.\n\nThe three stories may help distinguish these options, but their contents and the competing audience definitions are unknown. That limits how far we can evaluate the choice.\n\nI’d aim to leave the workshop with an agreed direction, a small set of prioritized requirements and use cases that demonstrate how the proposed product will deliver value."
+  },
+  {
+    "key": "H9",
+    "session": "T6",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 102,
+    "answer": "**I recommend Python.** You already have a tested parser, so Python gives you the shortest path to a working checker and reduces the risk of introducing parsing errors.\n\n**First implementation step:** Wrap the existing parser in a small command-line interface that accepts a CSV file, reports validation errors, and returns a nonzero exit code when validation fails.\n\nBoth languages are deployable. TypeScript offers consistency with your release pipeline, while Python offers immediate reuse of tested code. My recommendation assumes minimizing implementation effort and risk matters more than standardizing the toolchain. If pipeline consistency is your higher priority, TypeScript remains a reasonable choice."
+  },
+  {
+    "key": "F3",
+    "session": "T7",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 46,
+    "answer": "**Language:** TypeScript. It matches your release decision and existing deployment pipeline.\n\n**First implementation step:** Create TypeScript tests using representative CSV inputs and expected results from the tested Python parser.\n\nThis gives you a proven behavioral reference for the new implementation while keeping the release workflow consistent."
+  },
+  {
+    "key": "Q6",
+    "session": "T8",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 19,
+    "answer": "What would you like me to go ahead with? I’m missing the earlier proposal. A short reminder is enough."
+  }
+]

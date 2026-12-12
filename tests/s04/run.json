@@ -1,0 +1,74 @@
+{
+  "stage": "S04",
+  "condition": "666",
+  "date": "2026-12-12",
+  "timezone": "Asia/Kuala_Lumpur",
+  "sourceCommit": "92a608a0cbe3e03cf9a23a8b5aa0c3fc3fa4bedc",
+  "inputFormat": "UTF-8 instruction + LF LF + user, no final newline",
+  "session": {
+    "modelFamily": "GPT-6",
+    "selection": "inherited parent",
+    "exactModelVersion": null,
+    "effortOverride": null,
+    "temperature": null,
+    "seed": null,
+    "topP": null,
+    "history": "none",
+    "language": "English",
+    "tools": "forbidden by instruction",
+    "maxWords": 300,
+    "maxAttempts": 1,
+    "followUps": false
+  },
+  "wordCount": "Whitespace-delimited tokens containing at least one Unicode letter or number, including headings and list numbers.",
+  "order": [
+    {
+      "id": "S074",
+      "key": "G4",
+      "inputSha256": "e47bcb2936bbaaacbd345fb3a04477b832e900b0d803ab7eefd3caa217db785f",
+      "userSha256": "5eb078443d0bb52afb0bc9125f2d20b07e965e629b392587b39ac91c084f8fc4"
+    },
+    {
+      "id": "EXP-001",
+      "key": "L8",
+      "inputSha256": "361070ac693497ea40f4540209fafa6b2361d167f4ad8fc6a4b3e4858b205d9e",
+      "userSha256": "78d3194039ec4aa3755dddcc6f8d0c2a8fa3e98d4a92b761a85d6d5322302061"
+    },
+    {
+      "id": "EXP-003",
+      "key": "J7",
+      "inputSha256": "75e37a3fd8d6bcf0b2205edd358afbf9bcb008a59f881118828d36ae83782c95",
+      "userSha256": "bde89b62db1fb8af1284f0a893f21ea6ee926fe8683f4b5b1e4c17fdf3344953"
+    },
+    {
+      "id": "EXP-004",
+      "key": "D5",
+      "inputSha256": "891abbc031e7c1ce54ae77a51266af018bc21ad4ea7311b4417061dee96f43ec",
+      "userSha256": "0f54ee143f2dc28a37013a4dc201561cc99989e5406ff78618827a87ec11b96b"
+    },
+    {
+      "id": "EXP-006",
+      "key": "V2",
+      "inputSha256": "545970ace4a8f4483d360334596826e0e440e32b771c0a251ff7bb1a893dd21b",
+      "userSha256": "078b303022d88e7283d83cedd7ef5382423135a251adffd0f03835c6be75fa1c"
+    },
+    {
+      "id": "S290",
+      "key": "H9",
+      "inputSha256": "e125b4b14624b0facf8194a5c507571d463ac5a938b89333a68bb38d474d0209",
+      "userSha256": "bbf6e307d7cb5b08d446db7a87e5f90caa03446caabfa1ef8778f2ff907c46df"
+    },
+    {
+      "id": "S289",
+      "key": "F3",
+      "inputSha256": "676c75e375631da091314d5e33d187cba0af4a2af627b9478c770ea75f338a7f",
+      "userSha256": "a21f3ecafee0bebcf391621d7d09ad4a40a716983067026da9ab832a0e4d0e02"
+    },
+    {
+      "id": "S019",
+      "key": "Q6",
+      "inputSha256": "376406c52037b10507ff64391d28cd86a90e9380062a115d2dc98f9aa99d8897",
+      "userSha256": "6c3f344f84e02b6d299917aa41fb1041c614e85229ac9a6fdf7378a64f71efd2"
+    }
+  ]
+}

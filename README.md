@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [S04 report](docs/research/s04-results.md) includes all eight 666 responses and the word counts for both runs.
 - The [S03 baseline report](docs/research/s03-results.md) pairs each of the eight trial requests with its first answer and records the limits of the comparison.
 - [S02 experiment results](docs/research/s02-results.md) show how six open questions and two controls passed the [trial preparation plan](docs/research/s02-plan.md).
 - [S01 experiment results](docs/research/s01-discovery.md) explain which requests to explore with 666, based on 300 prompts across 50 categories.
@@ -43,4 +44,4 @@ From the repository root, run the following command with Node.js 22 or later.
 node --test tests/*.test.mjs
 ```
 
-The [input checks](tests/s02.test.mjs) verify the frozen requests, reader assignments and recorded classifications. The [baseline checks](tests/s03.test.mjs) verify the ordinary response records. The [prototype checks](tests/views.test.mjs) exercise the interaction logic in the exported prototype. For a visual check, repeat the example above on a phone and a desktop. Confirm that the controls stay visible and the same assumptions follow you across views.
+The [input checks](tests/s02.test.mjs) verify the frozen requests, reader assignments and recorded classifications. The [baseline checks](tests/s03.test.mjs) verify the ordinary responses. The [Stage 4 checks](tests/s04.test.mjs) verify the 666 responses and the matching inputs across both runs. The [prototype checks](tests/views.test.mjs) exercise the interaction logic in the exported prototype. For a visual check, repeat the example above on a phone and a desktop. Confirm that the controls stay visible and the same assumptions follow you across views.
