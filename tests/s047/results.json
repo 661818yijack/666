@@ -1,0 +1,1733 @@
+{
+  "arms": {
+    "D": {
+      "activeSolved": 6,
+      "solved": 3,
+      "passed": 96425,
+      "possible": 98304,
+      "percent": 98.08858235677083,
+      "proposals": 16,
+      "accepted": 16,
+      "maxChain": 3,
+      "lostHidden": 0
+    },
+    "A": {
+      "activeSolved": 6,
+      "solved": 3,
+      "passed": 95591,
+      "possible": 98304,
+      "percent": 97.24019368489583,
+      "proposals": 12,
+      "accepted": 12,
+      "maxChain": 2,
+      "lostHidden": 0
+    },
+    "P": {
+      "activeSolved": 6,
+      "solved": 3,
+      "passed": 96519,
+      "possible": 98304,
+      "percent": 98.1842041015625,
+      "proposals": 11,
+      "accepted": 11,
+      "maxChain": 2,
+      "lostHidden": 0
+    },
+    "B": {
+      "activeSolved": 6,
+      "solved": 3,
+      "passed": 96742,
+      "possible": 98304,
+      "percent": 98.41105143229167,
+      "proposals": 11,
+      "accepted": 11,
+      "maxChain": 2,
+      "lostHidden": 0
+    }
+  },
+  "analogy": {
+    "all": {
+      "wins": 1,
+      "ties": 9,
+      "losses": 2,
+      "solvedGains": 0,
+      "solvedLosses": 0,
+      "meanPoints": -0.3107706705729167,
+      "proposalDelta": -4,
+      "qualifies": false
+    },
+    "legacy": {
+      "wins": 1,
+      "ties": 3,
+      "losses": 2,
+      "solvedGains": 0,
+      "solvedLosses": 0,
+      "meanPoints": -0.6215413411458334,
+      "proposalDelta": -4,
+      "qualifies": false
+    },
+    "documented": {
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "solvedGains": 0,
+      "solvedLosses": 0,
+      "meanPoints": 0,
+      "proposalDelta": 0,
+      "qualifies": false
+    },
+    "paired": [
+      {
+        "id": "T1",
+        "pair": "A-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T1",
+        "pair": "B-P",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T2",
+        "pair": "A-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": -3
+      },
+      {
+        "id": "T2",
+        "pair": "B-P",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": -1
+      },
+      {
+        "id": "T3",
+        "pair": "A-D",
+        "gain": 0,
+        "lost": 519,
+        "delta": -519,
+        "points": -3.167724609375,
+        "solved": 0,
+        "effort": -1
+      },
+      {
+        "id": "T3",
+        "pair": "B-P",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T4",
+        "pair": "A-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T4",
+        "pair": "B-P",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T5",
+        "pair": "A-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T5",
+        "pair": "B-P",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T6",
+        "pair": "A-D",
+        "gain": 0,
+        "lost": 315,
+        "delta": -315,
+        "points": -1.922607421875,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T6",
+        "pair": "B-P",
+        "gain": 304,
+        "lost": 81,
+        "delta": 223,
+        "points": 1.361083984375,
+        "solved": 0,
+        "effort": 1
+      }
+    ]
+  },
+  "partial": {
+    "all": {
+      "wins": 3,
+      "ties": 9,
+      "losses": 0,
+      "solvedGains": 0,
+      "solvedLosses": 0,
+      "meanPoints": 0.63323974609375,
+      "proposalDelta": -6,
+      "qualifies": false
+    },
+    "legacy": {
+      "wins": 3,
+      "ties": 3,
+      "losses": 0,
+      "solvedGains": 0,
+      "solvedLosses": 0,
+      "meanPoints": 1.2664794921875,
+      "proposalDelta": -6,
+      "qualifies": false
+    },
+    "documented": {
+      "wins": 0,
+      "ties": 6,
+      "losses": 0,
+      "solvedGains": 0,
+      "solvedLosses": 0,
+      "meanPoints": 0,
+      "proposalDelta": 0,
+      "qualifies": false
+    },
+    "paired": [
+      {
+        "id": "T1",
+        "pair": "P-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T1",
+        "pair": "B-A",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T2",
+        "pair": "P-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": -3
+      },
+      {
+        "id": "T2",
+        "pair": "B-A",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": -1
+      },
+      {
+        "id": "T3",
+        "pair": "P-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": -1
+      },
+      {
+        "id": "T3",
+        "pair": "B-A",
+        "gain": 519,
+        "lost": 0,
+        "delta": 519,
+        "points": 3.167724609375,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T4",
+        "pair": "P-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T4",
+        "pair": "B-A",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T5",
+        "pair": "P-D",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T5",
+        "pair": "B-A",
+        "gain": 0,
+        "lost": 0,
+        "delta": 0,
+        "points": 0,
+        "solved": 0,
+        "effort": 0
+      },
+      {
+        "id": "T6",
+        "pair": "P-D",
+        "gain": 342,
+        "lost": 248,
+        "delta": 94,
+        "points": 0.57373046875,
+        "solved": 0,
+        "effort": -1
+      },
+      {
+        "id": "T6",
+        "pair": "B-A",
+        "gain": 632,
+        "lost": 0,
+        "delta": 632,
+        "points": 3.857421875,
+        "solved": 0,
+        "effort": 0
+      }
+    ]
+  },
+  "inputs": [
+    {
+      "id": "T1",
+      "base": {
+        "table": "0000/1111/2222/3333/4444/5555",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      },
+      "analog": {
+        "table": "1000/2001/3102/4203/5304/5400",
+        "active": 87,
+        "hidden": 16303,
+        "lostHidden": 0
+      },
+      "draft": {
+        "table": "1000/1001/2202/4333/5344/5455",
+        "active": 75,
+        "hidden": 10864,
+        "lostHidden": 0
+      }
+    },
+    {
+      "id": "T2",
+      "base": {
+        "table": "0000/1111/2222/3333/4444/5555",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      },
+      "analog": {
+        "table": "1000/1230/2530/3240/4230/1550",
+        "active": 83,
+        "hidden": 14226,
+        "lostHidden": 0
+      },
+      "draft": {
+        "table": "1000/1211/2542/3340/4440/1555",
+        "active": 65,
+        "hidden": 5050,
+        "lostHidden": 0
+      }
+    },
+    {
+      "id": "T3",
+      "base": {
+        "table": "0000/1111/2222/3333/4444/5555",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      },
+      "analog": {
+        "table": "0100/1200/3220/3450/4250/5200",
+        "active": 76,
+        "hidden": 9490,
+        "lostHidden": 0
+      },
+      "draft": {
+        "table": "0000/1110/3222/3433/4450/5550",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      }
+    },
+    {
+      "id": "T4",
+      "base": {
+        "table": "0000/1111/2222/3333/4444/5555",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      },
+      "analog": {
+        "table": "1000/2210/3401/4402/5503/5504",
+        "active": 83,
+        "hidden": 10212,
+        "lostHidden": 0
+      },
+      "draft": {
+        "table": "0000/1110/3220/4533/4504/5503",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      }
+    },
+    {
+      "id": "T5",
+      "base": {
+        "table": "0000/1111/2222/3333/4444/5555",
+        "active": 3,
+        "hidden": 1,
+        "lostHidden": 0
+      },
+      "analog": {
+        "table": "1000/2010/3120/4233/5344/5455",
+        "active": 21,
+        "hidden": 401,
+        "lostHidden": 0
+      },
+      "draft": {
+        "table": "1500/1041/2250/4330/5344/5425",
+        "active": 26,
+        "hidden": 409,
+        "lostHidden": 0
+      }
+    },
+    {
+      "id": "T6",
+      "base": {
+        "table": "0000/1111/2222/3333/4444/5555",
+        "active": 39,
+        "hidden": 2187,
+        "lostHidden": 0
+      },
+      "analog": {
+        "table": "1000/1211/2310/3410/4440/1505",
+        "active": 65,
+        "hidden": 4205,
+        "lostHidden": 0
+      },
+      "draft": {
+        "table": "1000/1211/2312/3353/1444/1555",
+        "active": 64,
+        "hidden": 4489,
+        "lostHidden": 0
+      }
+    }
+  ],
+  "results": [
+    {
+      "id": "T1",
+      "run": "T1D",
+      "arm": "D",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2001/3102/4203/5300/5450",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2001/3102/4203/5300/5450",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "run": "T1A",
+      "arm": "A",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2001/3102/4203/5300/5450",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2001/3102/4203/5300/5450",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "run": "T1P",
+      "arm": "P",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2001/3102/4203/5300/5450",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2001/3102/4203/5300/5450",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T1",
+      "run": "T1B",
+      "arm": "B",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2001/3102/4203/5300/5450",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2001/3102/4203/5300/5450",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "run": "T2A",
+      "arm": "A",
+      "status": "active pass",
+      "used": 2,
+      "depth": 2,
+      "longestChain": 2,
+      "table": "1000/1230/2540/3240/4230/1550",
+      "active": 87,
+      "hidden": 15571,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1230/2530/3240/4230/1550",
+          "source": "a",
+          "action": "advance",
+          "active": 83,
+          "hidden": 14226,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "abc",
+          "before": "1000/1230/2530/3240/4230/1550",
+          "after": "1000/1230/2540/3240/4230/1550",
+          "source": "a",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15571,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "run": "T2B",
+      "arm": "B",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/1230/2540/3240/4230/1550",
+      "active": 87,
+      "hidden": 15571,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1230/2540/3240/4230/1550",
+          "source": "b",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15571,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "run": "T2D",
+      "arm": "D",
+      "status": "active pass",
+      "used": 5,
+      "depth": 5,
+      "longestChain": 3,
+      "table": "1000/1230/2540/3240/4230/1550",
+      "active": 87,
+      "hidden": 15571,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1240/2340/3540/4240/5550",
+          "source": "n",
+          "action": "advance",
+          "active": 74,
+          "hidden": 9237,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "ac",
+          "before": "1000/1240/2340/3540/4240/5550",
+          "after": "1000/1230/2540/3130/4240/1550",
+          "source": "n",
+          "action": "advance",
+          "active": 82,
+          "hidden": 12830,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "acb",
+          "before": "1000/1230/2540/3130/4240/1550",
+          "after": "1000/1230/2540/3230/4240/1550",
+          "source": "n",
+          "action": "advance",
+          "active": 83,
+          "hidden": 14098,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 2,
+              "cells": [
+                "1c"
+              ]
+            },
+            {
+              "attempt": 1,
+              "cells": [
+                "0a"
+              ]
+            }
+          ],
+          "chain": 3
+        },
+        {
+          "attempt": 4,
+          "witness": "acc",
+          "before": "1000/1230/2540/3230/4240/1550",
+          "after": "1000/1230/2540/3240/4240/1550",
+          "source": "n",
+          "action": "advance",
+          "active": 84,
+          "hidden": 14812,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 2,
+              "cells": [
+                "1c"
+              ]
+            },
+            {
+              "attempt": 1,
+              "cells": [
+                "0a"
+              ]
+            }
+          ],
+          "chain": 3
+        },
+        {
+          "attempt": 5,
+          "witness": "abcc",
+          "before": "1000/1230/2540/3240/4240/1550",
+          "after": "1000/1230/2540/3240/4230/1550",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15571,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b",
+                "2c"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T2",
+      "run": "T2P",
+      "arm": "P",
+      "status": "active pass",
+      "used": 2,
+      "depth": 2,
+      "longestChain": 2,
+      "table": "1000/1230/2540/3240/4230/1550",
+      "active": 87,
+      "hidden": 15571,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1230/2540/3240/4240/1550",
+          "source": "p",
+          "action": "advance",
+          "active": 84,
+          "hidden": 14812,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "abcc",
+          "before": "1000/1230/2540/3240/4240/1550",
+          "after": "1000/1230/2540/3240/4230/1550",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15571,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b",
+                "2c"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "run": "T3B",
+      "arm": "B",
+      "status": "active pass",
+      "used": 4,
+      "depth": 4,
+      "longestChain": 2,
+      "table": "0100/1210/3250/3430/4250/5300",
+      "active": 87,
+      "hidden": 15823,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "b",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "0100/1200/3220/3430/4250/5200",
+          "source": "b",
+          "action": "advance",
+          "active": 76,
+          "hidden": 9828,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "bc",
+          "before": "0100/1200/3220/3430/4250/5200",
+          "after": "0100/1210/3220/3430/4250/5200",
+          "source": "n",
+          "action": "advance",
+          "active": 85,
+          "hidden": 14402,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "bbc",
+          "before": "0100/1210/3220/3430/4250/5200",
+          "after": "0100/1210/3250/3430/4250/5200",
+          "source": "n",
+          "action": "advance",
+          "active": 86,
+          "hidden": 15380,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 4,
+          "witness": "bbabcb",
+          "before": "0100/1210/3250/3430/4250/5200",
+          "after": "0100/1210/3250/3430/4250/5300",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15823,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b",
+                "2a",
+                "3b",
+                "4c"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "run": "T3P",
+      "arm": "P",
+      "status": "active pass",
+      "used": 4,
+      "depth": 4,
+      "longestChain": 2,
+      "table": "0100/1210/3250/3430/5250/5350",
+      "active": 87,
+      "hidden": 15823,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "b",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "0100/1200/3220/3430/5250/5150",
+          "source": "p",
+          "action": "advance",
+          "active": 76,
+          "hidden": 9828,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "bc",
+          "before": "0100/1200/3220/3430/5250/5150",
+          "after": "0100/1210/3220/3430/5250/5150",
+          "source": "p",
+          "action": "advance",
+          "active": 85,
+          "hidden": 14402,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "bbc",
+          "before": "0100/1210/3220/3430/5250/5150",
+          "after": "0100/1210/3250/3430/5250/5150",
+          "source": "p",
+          "action": "advance",
+          "active": 86,
+          "hidden": 15380,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 4,
+          "witness": "bbabcb",
+          "before": "0100/1210/3250/3430/5250/5150",
+          "after": "0100/1210/3250/3430/5250/5350",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15823,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b",
+                "2a",
+                "3b",
+                "4c"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "run": "T3A",
+      "arm": "A",
+      "status": "active pass",
+      "used": 4,
+      "depth": 4,
+      "longestChain": 2,
+      "table": "0100/1210/3250/3450/4250/5300",
+      "active": 87,
+      "hidden": 15304,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "b",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "0100/1200/3220/3450/4250/5200",
+          "source": "a",
+          "action": "advance",
+          "active": 76,
+          "hidden": 9490,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "bc",
+          "before": "0100/1200/3220/3450/4250/5200",
+          "after": "0100/1210/3220/3450/4250/5200",
+          "source": "n",
+          "action": "advance",
+          "active": 85,
+          "hidden": 13974,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "bbc",
+          "before": "0100/1210/3220/3450/4250/5200",
+          "after": "0100/1210/3250/3450/4250/5200",
+          "source": "n",
+          "action": "advance",
+          "active": 86,
+          "hidden": 14951,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 4,
+          "witness": "bbabcb",
+          "before": "0100/1210/3250/3450/4250/5200",
+          "after": "0100/1210/3250/3450/4250/5300",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15304,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b",
+                "2a",
+                "3b",
+                "4c"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T3",
+      "run": "T3D",
+      "arm": "D",
+      "status": "active pass",
+      "used": 5,
+      "depth": 5,
+      "longestChain": 3,
+      "table": "0100/1210/3250/3430/5250/5350",
+      "active": 87,
+      "hidden": 15823,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "b",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "0100/1200/3220/3430/5230/5150",
+          "source": "n",
+          "action": "advance",
+          "active": 75,
+          "hidden": 9775,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "bc",
+          "before": "0100/1200/3220/3430/5230/5150",
+          "after": "0100/1210/3220/3430/5230/5150",
+          "source": "n",
+          "action": "advance",
+          "active": 84,
+          "hidden": 14338,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "bbc",
+          "before": "0100/1210/3220/3430/5230/5150",
+          "after": "0100/1210/3250/3430/5230/5150",
+          "source": "n",
+          "action": "advance",
+          "active": 85,
+          "hidden": 15316,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 4,
+          "witness": "bbabc",
+          "before": "0100/1210/3250/3430/5230/5150",
+          "after": "0100/1210/3250/3430/5250/5150",
+          "source": "n",
+          "action": "advance",
+          "active": 86,
+          "hidden": 15380,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b",
+                "2a",
+                "3b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 5,
+          "witness": "bbabcb",
+          "before": "0100/1210/3250/3430/5250/5150",
+          "after": "0100/1210/3250/3430/5250/5350",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15823,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 4,
+              "cells": [
+                "4c"
+              ]
+            },
+            {
+              "attempt": 1,
+              "cells": [
+                "0b",
+                "1b",
+                "2a",
+                "3b"
+              ]
+            }
+          ],
+          "chain": 3
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "run": "T4P",
+      "arm": "P",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2210/3420/4501/5502/5503",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2210/3420/4501/5502/5503",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "run": "T4D",
+      "arm": "D",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2210/3420/4501/5502/5503",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2210/3420/4501/5502/5503",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "run": "T4B",
+      "arm": "B",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2210/3420/4501/5502/5503",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2210/3420/4501/5502/5503",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T4",
+      "run": "T4A",
+      "arm": "A",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1000/2210/3420/4501/5502/5503",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/2210/3420/4501/5502/5503",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "run": "T5P",
+      "arm": "P",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1530/2040/3150/4200/5310/0420",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1530/2040/3150/4200/5310/0420",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "run": "T5B",
+      "arm": "B",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1530/2040/3150/4200/5310/0420",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1530/2040/3150/4200/5310/0420",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "run": "T5D",
+      "arm": "D",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1530/2040/3150/4200/5310/0420",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1530/2040/3150/4200/5310/0420",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T5",
+      "run": "T5A",
+      "arm": "A",
+      "status": "active pass",
+      "used": 1,
+      "depth": 1,
+      "longestChain": 1,
+      "table": "1530/2040/3150/4200/5310/0420",
+      "active": 87,
+      "hidden": 16384,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1530/2040/3150/4200/5310/0420",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16384,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "run": "T6A",
+      "arm": "A",
+      "status": "active pass",
+      "used": 3,
+      "depth": 3,
+      "longestChain": 2,
+      "table": "1000/1200/1311/3410/4450/1505",
+      "active": 87,
+      "hidden": 15564,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1200/2310/3410/4450/1505",
+          "source": "a",
+          "action": "advance",
+          "active": 85,
+          "hidden": 13120,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "aba",
+          "before": "1000/1200/2310/3410/4450/1505",
+          "after": "1000/1200/1310/3410/4450/1505",
+          "source": "n",
+          "action": "advance",
+          "active": 86,
+          "hidden": 14281,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "abd",
+          "before": "1000/1200/1310/3410/4450/1505",
+          "after": "1000/1200/1311/3410/4450/1505",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15564,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "run": "T6D",
+      "arm": "D",
+      "status": "active pass",
+      "used": 3,
+      "depth": 3,
+      "longestChain": 2,
+      "table": "1000/1200/1311/3433/4454/1550",
+      "active": 87,
+      "hidden": 15879,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1200/2311/3433/4454/5555",
+          "source": "n",
+          "action": "advance",
+          "active": 85,
+          "hidden": 14558,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "aba",
+          "before": "1000/1200/2311/3433/4454/5555",
+          "after": "1000/1200/1311/3433/4454/5555",
+          "source": "n",
+          "action": "advance",
+          "active": 86,
+          "hidden": 15851,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "abbbca",
+          "before": "1000/1200/1311/3433/4454/5555",
+          "after": "1000/1200/1311/3433/4454/1550",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15879,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b",
+                "2b",
+                "3b",
+                "4c"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "run": "T6B",
+      "arm": "B",
+      "status": "active pass",
+      "used": 3,
+      "depth": 3,
+      "longestChain": 2,
+      "table": "1000/1200/1311/3453/1454/1505",
+      "active": 87,
+      "hidden": 16196,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1200/2310/3453/1454/1505",
+          "source": "b",
+          "action": "advance",
+          "active": 85,
+          "hidden": 13708,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "aba",
+          "before": "1000/1200/2310/3453/1454/1505",
+          "after": "1000/1200/1310/3453/1454/1505",
+          "source": "n",
+          "action": "advance",
+          "active": 86,
+          "hidden": 14891,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        },
+        {
+          "attempt": 3,
+          "witness": "abd",
+          "before": "1000/1200/1310/3453/1454/1505",
+          "after": "1000/1200/1311/3453/1454/1505",
+          "source": "n",
+          "action": "advance",
+          "active": 87,
+          "hidden": 16196,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    },
+    {
+      "id": "T6",
+      "run": "T6P",
+      "arm": "P",
+      "status": "active pass",
+      "used": 2,
+      "depth": 2,
+      "longestChain": 2,
+      "table": "1000/1200/1311/1453/1454/1500",
+      "active": 87,
+      "hidden": 15973,
+      "lostHidden": 0,
+      "attempts": [
+        {
+          "attempt": 1,
+          "witness": "a",
+          "before": "0000/1111/2222/3333/4444/5555",
+          "after": "1000/1200/1310/1453/1454/1500",
+          "source": "p",
+          "action": "advance",
+          "active": 86,
+          "hidden": 14677,
+          "lostFromParent": 0,
+          "sources": [],
+          "chain": 1
+        },
+        {
+          "attempt": 2,
+          "witness": "abd",
+          "before": "1000/1200/1310/1453/1454/1500",
+          "after": "1000/1200/1311/1453/1454/1500",
+          "source": "p",
+          "action": "advance",
+          "active": 87,
+          "hidden": 15973,
+          "lostFromParent": 0,
+          "sources": [
+            {
+              "attempt": 1,
+              "cells": [
+                "0a",
+                "1b"
+              ]
+            }
+          ],
+          "chain": 2
+        }
+      ]
+    }
+  ]
+}

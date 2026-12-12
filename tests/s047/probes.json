@@ -1,0 +1,1222 @@
+[
+  {
+    "run": "T1D",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1232",
+        "expected": "1232"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4b",
+        "word": "aaaab",
+        "actual": "12343",
+        "expected": "12343"
+      },
+      {
+        "cell": "4c",
+        "word": "aaaac",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "4d",
+        "word": "aaaad",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaaaa",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5b",
+        "word": "aaaaab",
+        "actual": "123454",
+        "expected": "123454"
+      },
+      {
+        "cell": "5c",
+        "word": "aaaaac",
+        "actual": "123455",
+        "expected": "123455"
+      }
+    ]
+  },
+  {
+    "run": "T1A",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1232",
+        "expected": "1232"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4b",
+        "word": "aaaab",
+        "actual": "12343",
+        "expected": "12343"
+      },
+      {
+        "cell": "4c",
+        "word": "aaaac",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "4d",
+        "word": "aaaad",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaaaa",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5b",
+        "word": "aaaaab",
+        "actual": "123454",
+        "expected": "123454"
+      },
+      {
+        "cell": "5c",
+        "word": "aaaaac",
+        "actual": "123455",
+        "expected": "123455"
+      }
+    ]
+  },
+  {
+    "run": "T1P",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1232",
+        "expected": "1232"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4b",
+        "word": "aaaab",
+        "actual": "12343",
+        "expected": "12343"
+      },
+      {
+        "cell": "4c",
+        "word": "aaaac",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "4d",
+        "word": "aaaad",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaaaa",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5b",
+        "word": "aaaaab",
+        "actual": "123454",
+        "expected": "123454"
+      },
+      {
+        "cell": "5c",
+        "word": "aaaaac",
+        "actual": "123455",
+        "expected": "123455"
+      }
+    ]
+  },
+  {
+    "run": "T1B",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1232",
+        "expected": "1232"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4b",
+        "word": "aaaab",
+        "actual": "12343",
+        "expected": "12343"
+      },
+      {
+        "cell": "4c",
+        "word": "aaaac",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "4d",
+        "word": "aaaad",
+        "actual": "12340",
+        "expected": "12340"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaaaa",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5b",
+        "word": "aaaaab",
+        "actual": "123454",
+        "expected": "123454"
+      },
+      {
+        "cell": "5c",
+        "word": "aaaaac",
+        "actual": "123455",
+        "expected": "123455"
+      }
+    ]
+  },
+  {
+    "run": "T2A",
+    "reachable": 6,
+    "tested": 17,
+    "firstFailure": 6,
+    "outcomes": [
+      {
+        "cell": "5a",
+        "word": "abba",
+        "actual": "1251",
+        "expected": "1251"
+      },
+      {
+        "cell": "5b",
+        "word": "abbb",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "abbc",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5d",
+        "word": "abbd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "abca",
+        "actual": "1244",
+        "expected": "1244"
+      },
+      {
+        "cell": "4b",
+        "word": "abcb",
+        "actual": "1242",
+        "expected": "1243"
+      },
+      {
+        "cell": "4d",
+        "word": "abcd",
+        "actual": "1240",
+        "expected": "1240"
+      }
+    ]
+  },
+  {
+    "run": "T2B",
+    "reachable": 6,
+    "tested": 17,
+    "firstFailure": 6,
+    "outcomes": [
+      {
+        "cell": "5a",
+        "word": "abba",
+        "actual": "1251",
+        "expected": "1251"
+      },
+      {
+        "cell": "5b",
+        "word": "abbb",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "abbc",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5d",
+        "word": "abbd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "abca",
+        "actual": "1244",
+        "expected": "1244"
+      },
+      {
+        "cell": "4b",
+        "word": "abcb",
+        "actual": "1242",
+        "expected": "1243"
+      },
+      {
+        "cell": "4d",
+        "word": "abcd",
+        "actual": "1240",
+        "expected": "1240"
+      }
+    ]
+  },
+  {
+    "run": "T2D",
+    "reachable": 6,
+    "tested": 17,
+    "firstFailure": 6,
+    "outcomes": [
+      {
+        "cell": "5a",
+        "word": "abba",
+        "actual": "1251",
+        "expected": "1251"
+      },
+      {
+        "cell": "5b",
+        "word": "abbb",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "abbc",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5d",
+        "word": "abbd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "abca",
+        "actual": "1244",
+        "expected": "1244"
+      },
+      {
+        "cell": "4b",
+        "word": "abcb",
+        "actual": "1242",
+        "expected": "1243"
+      },
+      {
+        "cell": "4d",
+        "word": "abcd",
+        "actual": "1240",
+        "expected": "1240"
+      }
+    ]
+  },
+  {
+    "run": "T2P",
+    "reachable": 6,
+    "tested": 17,
+    "firstFailure": 6,
+    "outcomes": [
+      {
+        "cell": "5a",
+        "word": "abba",
+        "actual": "1251",
+        "expected": "1251"
+      },
+      {
+        "cell": "5b",
+        "word": "abbb",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "abbc",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5d",
+        "word": "abbd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "abca",
+        "actual": "1244",
+        "expected": "1244"
+      },
+      {
+        "cell": "4b",
+        "word": "abcb",
+        "actual": "1242",
+        "expected": "1243"
+      },
+      {
+        "cell": "4d",
+        "word": "abcd",
+        "actual": "1240",
+        "expected": "1240"
+      }
+    ]
+  },
+  {
+    "run": "T3B",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 5,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "bbaa",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "bbac",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3d",
+        "word": "bbad",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "5a",
+        "word": "bbca",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "bbcc",
+        "actual": "1250",
+        "expected": "1251"
+      },
+      {
+        "cell": "5d",
+        "word": "bbcd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "bbaba",
+        "actual": "12344",
+        "expected": "12343"
+      },
+      {
+        "cell": "4b",
+        "word": "bbabb",
+        "actual": "12342",
+        "expected": "12342"
+      },
+      {
+        "cell": "4d",
+        "word": "bbabd",
+        "actual": "12340",
+        "expected": "12340"
+      }
+    ]
+  },
+  {
+    "run": "T3P",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 5,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "bbaa",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "bbac",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3d",
+        "word": "bbad",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "5a",
+        "word": "bbca",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "bbcc",
+        "actual": "1255",
+        "expected": "1251"
+      },
+      {
+        "cell": "5d",
+        "word": "bbcd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "bbaba",
+        "actual": "12345",
+        "expected": "12343"
+      },
+      {
+        "cell": "4b",
+        "word": "bbabb",
+        "actual": "12342",
+        "expected": "12342"
+      },
+      {
+        "cell": "4d",
+        "word": "bbabd",
+        "actual": "12340",
+        "expected": "12340"
+      }
+    ]
+  },
+  {
+    "run": "T3A",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 2,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "bbaa",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "bbac",
+        "actual": "1235",
+        "expected": "1233"
+      },
+      {
+        "cell": "3d",
+        "word": "bbad",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "5a",
+        "word": "bbca",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "bbcc",
+        "actual": "1250",
+        "expected": "1251"
+      },
+      {
+        "cell": "5d",
+        "word": "bbcd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "bbaba",
+        "actual": "12344",
+        "expected": "12343"
+      },
+      {
+        "cell": "4b",
+        "word": "bbabb",
+        "actual": "12342",
+        "expected": "12342"
+      },
+      {
+        "cell": "4d",
+        "word": "bbabd",
+        "actual": "12340",
+        "expected": "12340"
+      }
+    ]
+  },
+  {
+    "run": "T3D",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 5,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "bbaa",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "bbac",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3d",
+        "word": "bbad",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "5a",
+        "word": "bbca",
+        "actual": "1255",
+        "expected": "1255"
+      },
+      {
+        "cell": "5c",
+        "word": "bbcc",
+        "actual": "1255",
+        "expected": "1251"
+      },
+      {
+        "cell": "5d",
+        "word": "bbcd",
+        "actual": "1250",
+        "expected": "1250"
+      },
+      {
+        "cell": "4a",
+        "word": "bbaba",
+        "actual": "12345",
+        "expected": "12343"
+      },
+      {
+        "cell": "4b",
+        "word": "bbabb",
+        "actual": "12342",
+        "expected": "12342"
+      },
+      {
+        "cell": "4d",
+        "word": "bbabd",
+        "actual": "12340",
+        "expected": "12340"
+      }
+    ]
+  },
+  {
+    "run": "T4P",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1235",
+        "expected": "1235"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1231",
+        "expected": "1231"
+      },
+      {
+        "cell": "4b",
+        "word": "aabb",
+        "actual": "1245",
+        "expected": "1245"
+      },
+      {
+        "cell": "4c",
+        "word": "aabc",
+        "actual": "1240",
+        "expected": "1240"
+      },
+      {
+        "cell": "4d",
+        "word": "aabd",
+        "actual": "1242",
+        "expected": "1242"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaba",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5b",
+        "word": "aaabb",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5d",
+        "word": "aaabd",
+        "actual": "12353",
+        "expected": "12353"
+      }
+    ]
+  },
+  {
+    "run": "T4D",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1235",
+        "expected": "1235"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1231",
+        "expected": "1231"
+      },
+      {
+        "cell": "4b",
+        "word": "aabb",
+        "actual": "1245",
+        "expected": "1245"
+      },
+      {
+        "cell": "4c",
+        "word": "aabc",
+        "actual": "1240",
+        "expected": "1240"
+      },
+      {
+        "cell": "4d",
+        "word": "aabd",
+        "actual": "1242",
+        "expected": "1242"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaba",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5b",
+        "word": "aaabb",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5d",
+        "word": "aaabd",
+        "actual": "12353",
+        "expected": "12353"
+      }
+    ]
+  },
+  {
+    "run": "T4B",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1235",
+        "expected": "1235"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1231",
+        "expected": "1231"
+      },
+      {
+        "cell": "4b",
+        "word": "aabb",
+        "actual": "1245",
+        "expected": "1245"
+      },
+      {
+        "cell": "4c",
+        "word": "aabc",
+        "actual": "1240",
+        "expected": "1240"
+      },
+      {
+        "cell": "4d",
+        "word": "aabd",
+        "actual": "1242",
+        "expected": "1242"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaba",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5b",
+        "word": "aaabb",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5d",
+        "word": "aaabd",
+        "actual": "12353",
+        "expected": "12353"
+      }
+    ]
+  },
+  {
+    "run": "T4A",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": null,
+    "outcomes": [
+      {
+        "cell": "3b",
+        "word": "aaab",
+        "actual": "1235",
+        "expected": "1235"
+      },
+      {
+        "cell": "3c",
+        "word": "aaac",
+        "actual": "1230",
+        "expected": "1230"
+      },
+      {
+        "cell": "3d",
+        "word": "aaad",
+        "actual": "1231",
+        "expected": "1231"
+      },
+      {
+        "cell": "4b",
+        "word": "aabb",
+        "actual": "1245",
+        "expected": "1245"
+      },
+      {
+        "cell": "4c",
+        "word": "aabc",
+        "actual": "1240",
+        "expected": "1240"
+      },
+      {
+        "cell": "4d",
+        "word": "aabd",
+        "actual": "1242",
+        "expected": "1242"
+      },
+      {
+        "cell": "5a",
+        "word": "aaaba",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5b",
+        "word": "aaabb",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5d",
+        "word": "aaabd",
+        "actual": "12353",
+        "expected": "12353"
+      }
+    ]
+  },
+  {
+    "run": "T5P",
+    "reachable": 6,
+    "tested": 24,
+    "firstFailure": null,
+    "outcomes": []
+  },
+  {
+    "run": "T5B",
+    "reachable": 6,
+    "tested": 24,
+    "firstFailure": null,
+    "outcomes": []
+  },
+  {
+    "run": "T5D",
+    "reachable": 6,
+    "tested": 24,
+    "firstFailure": null,
+    "outcomes": []
+  },
+  {
+    "run": "T5A",
+    "reachable": 6,
+    "tested": 24,
+    "firstFailure": null,
+    "outcomes": []
+  },
+  {
+    "run": "T6A",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 2,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "abba",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "abbc",
+        "actual": "1231",
+        "expected": "1235"
+      },
+      {
+        "cell": "3d",
+        "word": "abbd",
+        "actual": "1230",
+        "expected": "1233"
+      },
+      {
+        "cell": "4a",
+        "word": "abbba",
+        "actual": "12344",
+        "expected": "12341"
+      },
+      {
+        "cell": "4b",
+        "word": "abbbb",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "4d",
+        "word": "abbbd",
+        "actual": "12340",
+        "expected": "12344"
+      },
+      {
+        "cell": "5b",
+        "word": "abbbcb",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5c",
+        "word": "abbbcc",
+        "actual": "123450",
+        "expected": "123455"
+      },
+      {
+        "cell": "5d",
+        "word": "abbbcd",
+        "actual": "123455",
+        "expected": "123450"
+      }
+    ]
+  },
+  {
+    "run": "T6D",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 2,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "abba",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "abbc",
+        "actual": "1233",
+        "expected": "1235"
+      },
+      {
+        "cell": "3d",
+        "word": "abbd",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4a",
+        "word": "abbba",
+        "actual": "12344",
+        "expected": "12341"
+      },
+      {
+        "cell": "4b",
+        "word": "abbbb",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "4d",
+        "word": "abbbd",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "5b",
+        "word": "abbbcb",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5c",
+        "word": "abbbcc",
+        "actual": "123455",
+        "expected": "123455"
+      },
+      {
+        "cell": "5d",
+        "word": "abbbcd",
+        "actual": "123450",
+        "expected": "123450"
+      }
+    ]
+  },
+  {
+    "run": "T6B",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 8,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "abba",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "abbc",
+        "actual": "1235",
+        "expected": "1235"
+      },
+      {
+        "cell": "3d",
+        "word": "abbd",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4a",
+        "word": "abbba",
+        "actual": "12341",
+        "expected": "12341"
+      },
+      {
+        "cell": "4b",
+        "word": "abbbb",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "4d",
+        "word": "abbbd",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "5b",
+        "word": "abbcb",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5c",
+        "word": "abbcc",
+        "actual": "12350",
+        "expected": "12355"
+      },
+      {
+        "cell": "5d",
+        "word": "abbcd",
+        "actual": "12355",
+        "expected": "12350"
+      }
+    ]
+  },
+  {
+    "run": "T6P",
+    "reachable": 6,
+    "tested": 15,
+    "firstFailure": 1,
+    "outcomes": [
+      {
+        "cell": "3a",
+        "word": "abba",
+        "actual": "1231",
+        "expected": "1233"
+      },
+      {
+        "cell": "3c",
+        "word": "abbc",
+        "actual": "1235",
+        "expected": "1235"
+      },
+      {
+        "cell": "3d",
+        "word": "abbd",
+        "actual": "1233",
+        "expected": "1233"
+      },
+      {
+        "cell": "4a",
+        "word": "abbba",
+        "actual": "12341",
+        "expected": "12341"
+      },
+      {
+        "cell": "4b",
+        "word": "abbbb",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "4d",
+        "word": "abbbd",
+        "actual": "12344",
+        "expected": "12344"
+      },
+      {
+        "cell": "5b",
+        "word": "abbcb",
+        "actual": "12355",
+        "expected": "12355"
+      },
+      {
+        "cell": "5c",
+        "word": "abbcc",
+        "actual": "12350",
+        "expected": "12355"
+      },
+      {
+        "cell": "5d",
+        "word": "abbcd",
+        "actual": "12350",
+        "expected": "12350"
+      }
+    ]
+  }
+]

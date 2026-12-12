@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [Stage 4.7 results](docs/research/s04-7-results.md) compare related examples and verified drafts on six software tasks. The [frozen plan](docs/research/s04-7-plan.md) specifies how each comparison is scored.
 - The [Stage 4.6 results](docs/research/s04-6-results.md) show how Compact covered 18 proposals in 8 review calls and when Full’s explicit destinations help.
 - The [Stage 4.6 plan](docs/research/s04-6-plan.md) keeps both algorithms and separates the effect of batching from how each version handles a proposal.
 - The [compact 666 algorithm](docs/research/666-compact.md) uses three outcomes per proposal. Only an accepted change adds a level.
@@ -50,6 +51,8 @@ From the repository root, run the following command with Node.js 22 or later.
 ```sh
 node --test tests/*.test.mjs
 ```
+
+Run `node tests/s047/score.mjs` to replay the 24 Stage 4.7 sessions. The [coverage check](tests/s047/coverage.mjs) probes untested transitions. Run `python3 -B tests/s047/crosscheck.py` with Python 3.10 or later for an independent score.
 
 Run `node tests/s046/compare.mjs` to replay both routing policies on both sets of recorded reviews. The [Stage 4.6 checks](tests/s046-results.test.mjs) verify the traces and [saved comparison](tests/s046/results.json) without new model calls.
 
