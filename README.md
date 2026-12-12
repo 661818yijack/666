@@ -28,6 +28,8 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [Stage 4.5 plan](docs/research/s04-5-plan.md) proposes how to track changes and explain why each branch stops before the Stage 5 comparison.
+- The [Stages 1–4 review](docs/research/666-s01-s04-review.md) summarizes what the original eight answer pairs can show.
 - The [S04 report](docs/research/s04-results.md) includes all eight 666 responses and the word counts for both runs.
 - The [S03 baseline report](docs/research/s03-results.md) pairs each of the eight trial requests with its first answer and records the limits of the comparison.
 - [S02 experiment results](docs/research/s02-results.md) show how six open questions and two controls passed the [trial preparation plan](docs/research/s02-plan.md).
