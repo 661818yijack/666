@@ -1,0 +1,45 @@
+{
+  "study": "W01",
+  "base": "6911be790e172a937e8ae50d1b95a36558608933",
+  "repos": [
+    "rust-lang/rust",
+    "microsoft/vscode",
+    "kubernetes/kubernetes",
+    "python/cpython",
+    "golang/go",
+    "nodejs/node"
+  ],
+  "monthStart": "2024-04",
+  "monthEnd": "2025-12",
+  "scoreYear": 2025,
+  "query": "is:issue created:{first}..{last}",
+  "sort": "created",
+  "order": "asc",
+  "topn": 30,
+  "unit": "one issue as returned in a public repository, the timestamp fields are from the retrieval snapshot",
+  "row": [
+    "issue_number",
+    "created_at",
+    "closed_at"
+  ],
+  "horizons": [
+    1,
+    3,
+    7,
+    14,
+    30,
+    60
+  ],
+  "historyLag": 4,
+  "historyMonths": 6,
+  "recentMass": 0.5,
+  "reviewBudget": 2,
+  "event": "No recorded closure by the horizon, with a null timestamp or a recorded elapsed duration strictly greater than that horizon. Every opening is eligible at level one.",
+  "A": "Time, parent and local conditional weight per edge, raw frequency from the most recent eligible sample. Rank by 60-day probability from opening.",
+  "B": "Explicit counts by period, parent-conditional and from-opening probabilities. Blend the latest sample 50/50 with the five preceding samples pooled. Rank by 60-day probability from opening.",
+  "C": "Share one time grid, source, denominator and survivor vector per project-month. Derive A probabilities exactly and rank by latest sample mean recorded time capped at day 60. Preserve all six alternatives.",
+  "scoring": "Brier loss across all issues and six checkpoints from opening. Separately score conditional probabilities only for observed survivors to the previous checkpoint. Null is unscored. Compare on common support. Calibration uses ten equal bins with 1 in the final bin.",
+  "effectiveness": "Each test month highlight two of six equal-size project samples. Divide total observed days in highlighted samples by all observed days, each issue capped at 60. Compare rankings using same rule as controls. Round rank keys to twelve decimals then break ties in project order. Check top one and top three, and removal of each project.",
+  "decision": "Report absolute and relative paired differences. Call a direction consistent only with a favorable aggregate, at least eight strictly favorable months out of twelve and no sign reversal on excluding any single project. Treat ties as ties. Keep quality and selection separate. Compare serialized bytes without whitespace, counting shared metadata once per six-project forecast set.",
+  "limits": "Snapshot closure is not first closure, duration of work or human impact. No future title, state or label used as an input. No missing or malformed month gets silently replaced. Keep nonempty smaller samples by taking the first common count across all projects and months, or stop if none. No reported model token or wall-clock saving."
+}
