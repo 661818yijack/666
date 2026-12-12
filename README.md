@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [Stage 4.6 plan](docs/research/s04-6-plan.md) keeps both algorithms and separates the effect of batching from how each version handles a proposal.
 - The [compact 666 algorithm](docs/research/666-compact.md) uses three outcomes per proposal. Only an accepted change adds a level.
 - The [recursive algorithm study](docs/research/666-direction-review.md) tests model review before deterministic evaluation. It includes [24 examples and a step-by-step trial](tests/research/direction-review.json).
 - The [Stage 4.5 results](docs/research/s04-5-results.md) cover the 16 saved answers and four rejected pilot replies. The report explains why a Stage 4.6 trial is recommended.
