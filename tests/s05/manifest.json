@@ -1,0 +1,9 @@
+{
+  "tests/s02/requests.json": "eb59e814f9bf84adaf60b15681aab06cd612209f5bca3bfcb6d427338a8ec10a",
+  "tests/s02/key.json": "d63a203edc76daa87d8142e77d856b823af07de3025feb9682f3011f99e3a758",
+  "tests/s02/protocol.json": "c80d9dbe9d19ebe6375bb0b83d814b6a40d97365a8df86bba5e70d9150ba7252",
+  "tests/s03/answers.json": "67f567541efae8bea50b30b558ccf98d8610209a95822474ff134b0c653e080d",
+  "tests/s03/run.json": "9a6c3a7bf77255670007d3dd1ca9705a44bb5e33b83003c560a42efac128ff76",
+  "tests/s04/answers.json": "7cccf1ac1bebf8209ee735ca1c99650a2218d17e7d7cda633f44856e3f293472",
+  "tests/s04/run.json": "faa4ec2a4e24a68ffaacec35cd3b3a33bbcf8212620c4e1d008be6720456b3a4"
+}

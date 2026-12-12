@@ -1,0 +1,3 @@
+# EJ approval · 12 December 2026
+
+EJ explicitly approved 6944bc07532fcbcffef8ecf16b233814b0d5f8f1 and amended sections 3, 4 and 7 before execution. Use two fresh sessions per case in opposite orders, 16 planned. Use fork_turns=none and default model settings without overrides. Give only the supplied evaluation material. Prohibit tools, workspace files, GitHub searches and consultation with other agents. Withhold method mapping, project history and previous judgments. EJ accepts that tools and workspace isolation cannot be technically enforced. Record observable violations and invalidate affected readings. Report the limitation. No merge.
