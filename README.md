@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [S03 baseline report](docs/research/s03-results.md) pairs each of the eight trial requests with its first answer and records the limits of the comparison.
 - [S02 experiment results](docs/research/s02-results.md) show how six open questions and two controls passed the [trial preparation plan](docs/research/s02-plan.md).
 - [S01 experiment results](docs/research/s01-discovery.md) explain which requests to explore with 666, based on 300 prompts across 50 categories.
 - [Current EJJ-MD draft, v0.2](docs/666-project-v0.2.md) covers the objectives, ten requirements and the decision to retain all six views.
@@ -42,4 +43,4 @@ From the repository root, run the following command with Node.js 22 or later.
 node --test tests/*.test.mjs
 ```
 
-The [experiment checks](tests/s02.test.mjs) verify the frozen requests, reader assignments and recorded classifications. The [prototype checks](tests/views.test.mjs) exercise the interaction logic in the exported prototype. For a visual check, repeat the example above on a phone and a desktop. Confirm that the controls stay visible and the same assumptions follow you across views.
+The [input checks](tests/s02.test.mjs) verify the frozen requests, reader assignments and recorded classifications. The [baseline checks](tests/s03.test.mjs) verify the ordinary response records. The [prototype checks](tests/views.test.mjs) exercise the interaction logic in the exported prototype. For a visual check, repeat the example above on a phone and a desktop. Confirm that the controls stay visible and the same assumptions follow you across views.

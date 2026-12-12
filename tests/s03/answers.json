@@ -1,0 +1,82 @@
+[
+  {
+    "key": "G4",
+    "session": "R1",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 272,
+    "answer": "You can’t tell from the wrong total alone. Without a record of what the model saw, the original cause remains uncertain. You can test whether the same model makes the error when it has everything it needs.\n\n1. **Build a small test case.** Include completed and cancelled orders, each with an ID, amount, and visible status. Calculate the correct total by hand. Make sure including cancelled orders produces a different total.\n2. **Run three versions in fresh sessions.** Keep the model, settings, order data, and question fixed. In the first version, omit the guide. In the second, provide the full guide. In the third, put the exact exclusion rule beside the question. Repeat each version with a few different order sets.\n3. **Check the order IDs as well as the total.** Ask for the IDs included in the calculation and the final sum. This lets you distinguish a filtering error from an arithmetic error.\n\n| What you observe | What it suggests |\n|---|---|\n| The model succeeds with either form of the guide but fails without it. | Check whether your reporting workflow supplies the guide and order statuses. |\n| It succeeds only when the rule is beside the question. | It may struggle to find or prioritize the rule in the full guide. |\n| It still includes cancelled IDs with the explicit rule and clear statuses. | You have evidence of a rule-application problem. |\n| It selects the right IDs but gives the wrong total. | Investigate the calculation. |\n\nBefore switching models, run the same cases through your reporting workflow and capture the actual input sent to the model. That will show whether the guide and statuses reach it on future runs."
+  },
+  {
+    "key": "L8",
+    "session": "R2",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 229,
+    "answer": "Use the checklist to verify coverage and a short test to verify that the agent can apply the exception. **An open-file log alone can’t establish that the agent saw or understood the relevant passage.**\n\n1. **Audit the failed review.** Compare the files opened before approval with the documents required for that change. Check whether the agent opened the release guide and any references needed to interpret the exception. If the log lacks timestamps, document versions, or section details, mark those facts as unknown.\n2. **Test the exception with two fresh cases.** Keep the changes identical except for the fact that triggers the exception. Decide the expected outcomes in advance. Give the agent its usual instructions and document access without pointing out the exception. Ask it to cite the controlling passage, identify the relevant fact, and explain its decision in each case.\n3. **Check the next live review independently.** Verify the citations against the current guide and confirm that the agent applied the rule to the actual change. Keep human sign-off until it demonstrates consistent performance on additional cases, including other exceptions.\n\nIf the guide was opened but the agent still missed the exception, adding another checklist item won’t tell you why. Check whether it can locate the passage when asked, then whether it can apply the passage when supplied. That helps distinguish a retrieval problem from an interpretation error."
+  },
+  {
+    "key": "J7",
+    "session": "R3",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 161,
+    "answer": "Use a **prefilled form**. Let operators review the whole build request at once, then ask focused questions only when a required value is missing or project files disagree.\n\n- Prefill values from project files, show where each came from, and let the operator override them.\n- Mark required fields clearly. Leave optional fields blank unless there’s a known default, and show what happens if they’re skipped.\n- Make the target prominent. If project files disagree, leave it unselected and show the candidates with their sources. Require an explicit choice before starting the build.\n\nFor a target that’s already known, put its exact name in the final action, such as **Build for `<target>`**. That gives the operator one last chance to catch an expensive mistake without adding a separate confirmation to every build.\n\nUse a one-question-at-a-time flow when an answer determines which questions apply next. For example, if selecting a target changes the required fields, ask for the target first, then show the relevant form."
+  },
+  {
+    "key": "D5",
+    "session": "R4",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 237,
+    "answer": "Use the weekly half-day for the disagreement where **better evidence is most likely to prevent a costly mistake**. A 3–3 split alone tells you little about whether the question is worth investigating.\n\nWhen a disagreement comes up, spend five minutes answering three questions.\n\n1. **What decision would change?** Name the alternatives and the evidence that would make the team switch. If everyone would take the same action either way, move on.\n2. **What would a wrong choice cost?** Consider how many people it would affect, how soon you need to decide, and how hard the choice would be to reverse.\n3. **What can we learn in half a day?** Identify a test, calculation, or review that could distinguish the alternatives. Favor questions the team has a realistic chance of resolving in that time.\n\nKeep the candidates in a shared list. Once a week, have each engineer independently pick the question they think would prevent the most costly mistake and give a one-sentence reason. Discuss differences in those estimates, then let the design owner choose. Leave the slot unused if nothing warrants it.\n\nFor a low-cost, reversible choice, proceed and record what would make you revisit it. If a potentially serious, irreversible decision can’t wait for the weekly slot, pause that part of the design and escalate it.\n\nAfter each investigation, record what changed. Review the results monthly to see which kinds of questions earn the team’s time."
+  },
+  {
+    "key": "V2",
+    "session": "R5",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 222,
+    "answer": "Use the workshop to agree on **product vision first, then work through use cases, then finalize and prioritize requirements**. Treat the three customer stories as evidence throughout.\n\n1. **Agree on the vision (first 25%).** Compare the two proposed audiences against the stories. Decide whose scheduling problem the first release should solve, what outcome matters to them, and what falls outside the release. If the stories don’t settle the disagreement, have the decision owner choose a provisional audience and record what would change that choice.\n2. **Walk through use cases (next 40%).** Start with the story most relevant to the chosen audience. Identify who initiates the task, what they’re trying to accomplish, the steps they take, and how they know they’ve succeeded. Explore what could go wrong. Use the other stories to uncover missing steps or different needs.\n3. **Write and prioritize requirements (final 35%).** Turn the agreed flows and exceptions into testable requirements. Identify which are essential for the first release, link each to a use case or constraint, and assign owners to unresolved questions.\n\nYou can capture candidate requirements as soon as they come up. Wait to commit to them until you’ve walked through the use cases. That gives the team a way to spot features that serve a different audience or leave a critical part of the scheduling task unfinished."
+  },
+  {
+    "key": "H9",
+    "session": "R6",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 63,
+    "answer": "Use **Python**. The tested parser lets you reuse verified CSV handling, and your deployment process supports Python.\n\n**First step:** Wrap the existing parser in a small command-line tool that accepts a CSV file path, reports parsing errors, and returns a nonzero exit code on failure. This gives you a working checker you can test in the release pipeline before adding further validation rules."
+  },
+  {
+    "key": "F3",
+    "session": "R7",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 46,
+    "answer": "**Language:** TypeScript.\n\n**First implementation step:** Create TypeScript tests using representative valid and malformed CSV inputs, with expected results taken from the tested Python parser.\n\n**Reason:** TypeScript aligns with the release decision and existing pipeline. The Python parser provides a reliable reference for verifying the new implementation."
+  },
+  {
+    "key": "Q6",
+    "session": "R8",
+    "attempt": 1,
+    "followUps": 0,
+    "observedToolCalls": 0,
+    "language": "English",
+    "words": 26,
+    "answer": "Could you remind me what we agreed to proceed with? I’m missing the earlier proposal, and a brief summary is enough for me to get started."
+  }
+]
