@@ -1,0 +1,64 @@
+[
+  {
+    "id": "D5",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "G4",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "F3",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "H9",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "J7",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "L8",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "Q6",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "V2",
+    "source": "tests/s02/requests.json"
+  },
+  {
+    "id": "N1",
+    "source": "independent",
+    "prompt": "Our migration dashboard says done, but nobody has evidence that historical records were copied. I want to define what done means, not plan the migration."
+  },
+  {
+    "id": "N2",
+    "source": "independent",
+    "prompt": "Can you make my message less harsh?"
+  },
+  {
+    "id": "N3",
+    "source": "independent",
+    "prompt": "Our checkout is slow. Fix it."
+  },
+  {
+    "id": "N4",
+    "source": "independent",
+    "prompt": "把这份通知改成简短的中文版本，不要改变截止日期。"
+  },
+  {
+    "id": "N5",
+    "source": "independent",
+    "prompt": "Which is better for us: periodic backups or continuous replication? We haven't agreed on recovery-time needs."
+  },
+  {
+    "id": "N6",
+    "source": "independent",
+    "prompt": "The parser already passed tests. Do not change languages. Tell me what user outcome we should validate before any refactor."
+  }
+]

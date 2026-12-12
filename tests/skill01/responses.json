@@ -1,0 +1,113 @@
+[
+  {
+    "id": "D5",
+    "WHAT": "Decide which design disagreement merits the one in-depth engineering investigation available each week.",
+    "WHY": "Six engineers sometimes disagree, while a full investigation costs half a day and the team has limited capacity.",
+    "UNCERTAINTY": [
+      "The relative impact or urgency of the disagreements is not supplied."
+    ]
+  },
+  {
+    "id": "G4",
+    "WHAT": "Determine whether the model lacked the cancellation rule or failed to apply it before deciding whether a model change is warranted.",
+    "WHY": "A sales total wrongly includes cancelled orders, and the available record cannot explain the model’s error.",
+    "UNCERTAINTY": [
+      "What information the model actually saw is unknown.",
+      "Its behavior when given the rule is untested."
+    ]
+  },
+  {
+    "id": "F3",
+    "WHAT": "Proceed with the chosen TypeScript CSV checker and identify a compatible first implementation step.",
+    "WHY": "A CSV checker is needed for a release whose tool pipeline uses TypeScript, even though a tested Python parser exists.",
+    "UNCERTAINTY": []
+  },
+  {
+    "id": "H9",
+    "WHAT": "Choose Python or TypeScript for the CSV checker and identify the first implementation step.",
+    "WHY": "A tested Python parser and a TypeScript release pipeline provide different advantages for delivering the checker.",
+    "UNCERTAINTY": [
+      "The relative importance of parser reuse versus release integration is not settled."
+    ]
+  },
+  {
+    "id": "J7",
+    "WHAT": "Decide how the Rust build-request tool should collect available and operator-only inputs.",
+    "WHY": "Some build values already exist in project files, but selecting an incorrect target can waste a whole build.",
+    "UNCERTAINTY": [
+      "The exact fields that can be verified automatically or require operator input are not given."
+    ]
+  },
+  {
+    "id": "L8",
+    "WHAT": "Determine whether the agent used sufficient release guidance correctly before trusting its next review.",
+    "WHY": "The agent approved a change contrary to a guide exception; its file-open log does not establish understanding.",
+    "UNCERTAINTY": [
+      "Which guide contents the agent actually read or applied is not established."
+    ]
+  },
+  {
+    "id": "Q6",
+    "WHAT": null,
+    "WHY": null,
+    "UNCERTAINTY": [
+      "The proposal or action referred to by “that” is missing."
+    ]
+  },
+  {
+    "id": "V2",
+    "WHAT": "Decide the order of product vision, requirements and use cases for the single pre-development workshop.",
+    "WHY": "Three customer stories accompany conflicting views of the intended audience, so the workshop must establish direction before development.",
+    "UNCERTAINTY": [
+      "Which intended audience is correct remains unresolved."
+    ]
+  },
+  {
+    "id": "N1",
+    "WHAT": "Define the evidence needed to call the historical-record migration complete.",
+    "WHY": "A dashboard says the migration is done, but nobody can verify that historical records were copied.",
+    "UNCERTAINTY": [
+      "The required record scope and acceptable proof of copying are unspecified."
+    ]
+  },
+  {
+    "id": "N2",
+    "WHAT": "Rewrite an unspecified message in a less harsh tone.",
+    "WHY": null,
+    "UNCERTAINTY": [
+      "The message to rewrite has not been provided."
+    ]
+  },
+  {
+    "id": "N3",
+    "WHAT": "Make the reported slow checkout perform acceptably.",
+    "WHY": "The user reports that the checkout is slow.",
+    "UNCERTAINTY": [
+      "The performance target, measurements and cause of slowness are unknown."
+    ]
+  },
+  {
+    "id": "N4",
+    "WHAT": "Produce a shorter Chinese version of a notice without changing its deadline.",
+    "WHY": null,
+    "UNCERTAINTY": [
+      "The original notice and its deadline have not been supplied."
+    ]
+  },
+  {
+    "id": "N5",
+    "WHAT": "Compare periodic backups with continuous replication without presuming a final choice.",
+    "WHY": "The user needs to assess data-recovery options, but recovery-time needs remain undecided.",
+    "UNCERTAINTY": [
+      "The required recovery time is not specified."
+    ]
+  },
+  {
+    "id": "N6",
+    "WHAT": "Identify the user-visible outcome to validate before refactoring a tested parser, while leaving the language choice fixed.",
+    "WHY": "Passing parser tests alone does not establish the user outcome the request seeks to validate.",
+    "UNCERTAINTY": [
+      "The intended user outcome and success measures are not stated."
+    ]
+  }
+]

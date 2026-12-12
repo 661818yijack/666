@@ -115,14 +115,14 @@ A candidate rule for 666 follows from this example. At the six-item limit, recor
 
 ## 6. Reproduce and interpret
 
-The [input manifest](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/lock.json), [task definitions](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/tasks.json) and [protocol](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/protocol.json) were committed before collection. The [session helper](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/session.mjs) recorded each proposal before evaluating it. The [replay](https://github.com/661818yijack/666/blob/main/tests/s047/score.mjs) checks the manifest and raw log hashes, recomputes every transition and calculates the paired results. The [independent implementation](https://github.com/661818yijack/666/blob/main/tests/s047/independent.py) scores each word by the transitions it visits in the target. It matched the direct simulation on all 50 revisions and 18 starting tables.
+The [input manifest](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/lock.json), [task definitions](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/tasks.json) and [protocol](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/protocol.json) were committed before collection. The [session helper](https://github.com/661818yijack/666/blob/108abe0690adabdae6a716d54609ed6c97c8fdbd/tests/s047/session.mjs) recorded each proposal before evaluating it. The [replay](https://github.com/661818yijack/666/blob/main/tests/s047/score.mjs) checks the manifest and raw log hashes, recomputes every transition and calculates the paired results. The [independent implementation](https://github.com/661818yijack/666/blob/main/tests/s047/independent.mjs) scores each word by the transitions it visits in the target. It matched the direct simulation on all 50 revisions and 18 starting tables.
 
-Run from the repository root with Node.js 22 or later and Python 3.10 or later.
+Run from the repository root with Node.js 22 or later after running `npm ci --ignore-scripts`.
 
 ```sh
 node tests/s047/score.mjs
 node tests/s047/coverage.mjs
-python3 -B tests/s047/crosscheck.py
+node tests/s047/crosscheck.mjs
 node --test tests/*.test.mjs
 ```
 
