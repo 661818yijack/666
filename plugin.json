@@ -1,0 +1,26 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "author": {
+    "email": "hojipago@gmail.com",
+    "name": "yijack yau"
+  },
+  "description": "Skill 01 for recovering the fundamental intent of a prompt without solving it.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Interactive"
+        ],
+        "category": "Productivity",
+        "defaultPrompt": "Apply 666 Skill 01 to the prompt I provide. Return only WHAT, WHY, and material UNCERTAINTY.",
+        "developerName": "yijack yau",
+        "displayName": "666",
+        "longDescription": "Identify the result a prompt seeks, the supported reason, and material unknowns before any decomposition or scenario exploration.",
+        "shortDescription": "Understand intent first"
+      }
+    }
+  },
+  "name": "six-six-six",
+  "repository": "https://github.com/661818yijack/666",
+  "version": "0.1.0"
+}
