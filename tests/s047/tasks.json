@@ -1,0 +1,188 @@
+[
+  {
+    "id": "T1",
+    "title": "Build pipeline",
+    "spec": "documented",
+    "brief": "States 0..5 are idle, compile, test, package, staged and released. Event a advances one phase up to released. Event b goes back one phase, floored at idle. Event c cancels to idle except released ignores it. Event d resets only staged or released to idle. Everything else stays put.",
+    "probe": "aaaaad",
+    "gold": [
+      "1000",
+      "2001",
+      "3102",
+      "4203",
+      "5300",
+      "5450"
+    ],
+    "analog": [
+      "1000",
+      "2001",
+      "3102",
+      "4203",
+      "5304",
+      "5400"
+    ],
+    "partial": [
+      "10??",
+      "?00?",
+      "??02",
+      "4??3",
+      "53??",
+      "?45?"
+    ]
+  },
+  {
+    "id": "T2",
+    "title": "Delivery queue",
+    "spec": "legacy",
+    "brief": "States 0..5 are empty, queued, running, waiting, paused and delivered. Events a enqueue, b worker tick, c interrupt, d clear. Clear always empties the queue. Other behavior depends on the current state. Recover the undocumented legacy behavior from tests.",
+    "probe": "abccbd",
+    "gold": [
+      "1000",
+      "1230",
+      "2540",
+      "3240",
+      "4330",
+      "1550"
+    ],
+    "analog": [
+      "1000",
+      "1230",
+      "2530",
+      "3240",
+      "4230",
+      "1550"
+    ],
+    "partial": [
+      "1??0",
+      "12??",
+      "?54?",
+      "??40",
+      "4??0",
+      "15??"
+    ]
+  },
+  {
+    "id": "T3",
+    "title": "Replica sync",
+    "spec": "legacy",
+    "brief": "States 0..5 are cold, loading, live, dirty, saving and conflict. Events a edit, b sync, c timeout, d discard. Discard always returns to cold. Recover undocumented handling of edits, syncing and timeouts from tests.",
+    "probe": "bbabcb",
+    "gold": [
+      "0100",
+      "1210",
+      "3250",
+      "3430",
+      "3250",
+      "5310"
+    ],
+    "analog": [
+      "0100",
+      "1200",
+      "3220",
+      "3450",
+      "4250",
+      "5200"
+    ],
+    "partial": [
+      "??00",
+      "1??0",
+      "32??",
+      "?43?",
+      "??50",
+      "5??0"
+    ]
+  },
+  {
+    "id": "T4",
+    "title": "Batch counter",
+    "spec": "documented",
+    "brief": "States 0..5 represent the count. Event a adds one. Event b doubles the count. Both saturate at five. Event c flushes to zero only when count is at least three. Event d subtracts two with a floor of zero.",
+    "probe": "aaaaac",
+    "gold": [
+      "1000",
+      "2210",
+      "3420",
+      "4501",
+      "5502",
+      "5503"
+    ],
+    "analog": [
+      "1000",
+      "2210",
+      "3401",
+      "4402",
+      "5503",
+      "5504"
+    ],
+    "partial": [
+      "?00?",
+      "??10",
+      "3??0",
+      "45??",
+      "?50?",
+      "??03"
+    ]
+  },
+  {
+    "id": "T5",
+    "title": "Circular buffer",
+    "spec": "documented",
+    "brief": "States 0..5 are slot indices. Event a moves forward one, b moves back one, c moves forward three, and d returns to slot zero. All moves wrap modulo six.",
+    "probe": "aaaaac",
+    "gold": [
+      "1530",
+      "2040",
+      "3150",
+      "4200",
+      "5310",
+      "0420"
+    ],
+    "analog": [
+      "1000",
+      "2010",
+      "3120",
+      "4233",
+      "5344",
+      "5455"
+    ],
+    "partial": [
+      "15??",
+      "?04?",
+      "??50",
+      "4??0",
+      "53??",
+      "?42?"
+    ]
+  },
+  {
+    "id": "T6",
+    "title": "Checkout workflow",
+    "spec": "legacy",
+    "brief": "States 0..5 are empty, cart, reserved, paid, dispatched and returned. Events a add item, b confirm, c undo, d expire. Undo removes a reservation before payment, and can start a return after dispatch. Recover other undocumented behavior from tests.",
+    "probe": "abbbca",
+    "gold": [
+      "1000",
+      "1200",
+      "1311",
+      "3453",
+      "1454",
+      "1550"
+    ],
+    "analog": [
+      "1000",
+      "1211",
+      "2310",
+      "3410",
+      "4440",
+      "1505"
+    ],
+    "partial": [
+      "1??0",
+      "12??",
+      "?31?",
+      "??53",
+      "1??4",
+      "15??"
+    ]
+  }
+]

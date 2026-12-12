@@ -1,0 +1,25 @@
+{
+  "id": "S04.7-P01",
+  "parent": "84e2c0c7628c36feaa26874da404dad4ba6d365f",
+  "date": "2026-12-12",
+  "arms": {
+    "D": "task only",
+    "A": "related example",
+    "P": "unfinished target",
+    "B": "both"
+  },
+  "order": [
+    "DAPB",
+    "ABDP",
+    "BPAD",
+    "PDBA",
+    "PBDA",
+    "ADBP"
+  ],
+  "budget": 6,
+  "model": "Fresh GPT-6 family session per task per condition. Same inherited configuration. Exact build, seed and sampling settings unavailable.",
+  "instruction": "Recover a software state machine. Start in state 0. Rows 0..5 are four digits each, giving the next state on events a,b,c,d in that order. The target is exact behavior on any event sequence. A test passes only if every intermediate state matches. The current table initially ignores every event. You can replace any number of cells at once. Solve as fully as the specification permits, including cases beyond feedback. A supplied related example is a different machine and may be misleading. A supplied incomplete draft is for the current machine; ? denotes unknown. Both are optional. Invent your own candidates. Use only this packet and subsequent feedback.\nReview direction BEFORE each submission. Give a short public prediction naming the change from current, why it addresses the failure and one risk. Use effect for a proposed repair, check for a diagnostic only, unknown for insufficient support. Predict the correct final digit of the displayed failing sequence. A repair must pass that whole sequence and add passing tests without losing any prior pass. The controller retains its best table. Continue from feedback until a terminal status. At most six submissions, including failures. You may stop early with a concrete reason. Submit one complete table per turn, six rows joined by /. Mark resources used for that proposal as n (neither), a (related), p (draft) or b (both).",
+  "tests": "All 84 words of length 1 through 3 in length then lexicographic order, then prefixes of the task probe of lengths 4,5,6. Sealed set of all 16384 length-seven words scored after collection. Compare the full state trace.",
+  "stop": "First active pass, solver stop, invalid input, interruption or sixth proposal. Preserve all submitted proposals. No restarts.",
+  "decision": "Primary all-pass on sealed words. Matched contrasts A-D, B-P for analogy and P-D, B-A for draft. Provisional default only if at least one additional all-pass, none lost, positive mean difference of at least 5 percentage points and more wins than losses in exact per-task scores across the 12 matched contrasts. Otherwise optional or inconclusive. Inspect by specification and degree of mismatch. No statistical population claim."
+}
