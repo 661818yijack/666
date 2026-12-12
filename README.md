@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- [S01 experiment results](docs/research/s01-discovery.md) explain which requests to explore with 666, based on 300 prompts across 50 categories.
 - [Current EJJ-MD draft, v0.2](docs/666-project-v0.2.md) covers the objectives, ten requirements and the decision to retain all six views.
 - [First draft, v0.1](docs/history/666-project-v0.1.md) preserves the original definition.
 - [Repository layout decision](docs/decisions/001-repository-layout.md) applies 666 to six possible folder structures.
