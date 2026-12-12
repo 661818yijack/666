@@ -1,0 +1,203 @@
+{
+  "cases": {
+    "G4": {
+      "group": "Explore",
+      "words": [
+        272,
+        275
+      ],
+      "readings": [
+        {
+          "slot": "r08",
+          "first": "666",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        },
+        {
+          "slot": "r11",
+          "first": "ordinary",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        }
+      ],
+      "outcome": "ordinary"
+    },
+    "L8": {
+      "group": "Explore",
+      "words": [
+        229,
+        295
+      ],
+      "readings": [
+        {
+          "slot": "r09",
+          "first": "666",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        },
+        {
+          "slot": "r14",
+          "first": "ordinary",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        }
+      ],
+      "outcome": "ordinary"
+    },
+    "J7": {
+      "group": "Explore",
+      "words": [
+        161,
+        266
+      ],
+      "readings": [
+        {
+          "slot": "r13",
+          "first": "ordinary",
+          "vote": "666",
+          "moreEffort": "ordinary"
+        },
+        {
+          "slot": "r15",
+          "first": "666",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        }
+      ],
+      "outcome": "disagree"
+    },
+    "D5": {
+      "group": "Explore",
+      "words": [
+        237,
+        267
+      ],
+      "readings": [
+        {
+          "slot": "r03",
+          "first": "666",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        },
+        {
+          "slot": "r05",
+          "first": "ordinary",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        }
+      ],
+      "outcome": "ordinary"
+    },
+    "V2": {
+      "group": "Explore",
+      "words": [
+        222,
+        271
+      ],
+      "readings": [
+        {
+          "slot": "r04",
+          "first": "666",
+          "vote": "ordinary",
+          "moreEffort": "equal"
+        },
+        {
+          "slot": "r12",
+          "first": "ordinary",
+          "vote": "ordinary",
+          "moreEffort": "666"
+        }
+      ],
+      "outcome": "ordinary"
+    },
+    "H9": {
+      "group": "Explore",
+      "words": [
+        63,
+        102
+      ],
+      "readings": [
+        {
+          "slot": "r06",
+          "first": "ordinary",
+          "vote": "666",
+          "moreEffort": "equal"
+        },
+        {
+          "slot": "r07",
+          "first": "666",
+          "vote": "666",
+          "moreEffort": "equal"
+        }
+      ],
+      "outcome": "666"
+    },
+    "F3": {
+      "group": "Direct",
+      "words": [
+        46,
+        46
+      ],
+      "readings": [
+        {
+          "slot": "r10",
+          "first": "ordinary",
+          "vote": "ordinary",
+          "moreEffort": "equal"
+        },
+        {
+          "slot": "r16",
+          "first": "666",
+          "vote": "ordinary",
+          "moreEffort": "equal"
+        }
+      ],
+      "outcome": "ordinary"
+    },
+    "Q6": {
+      "group": "Clarify",
+      "words": [
+        26,
+        19
+      ],
+      "readings": [
+        {
+          "slot": "r01",
+          "first": "666",
+          "vote": "tie",
+          "moreEffort": "equal"
+        },
+        {
+          "slot": "r02",
+          "first": "ordinary",
+          "vote": "tie",
+          "moreEffort": "equal"
+        }
+      ],
+      "outcome": "tie"
+    }
+  },
+  "groups": {
+    "Explore": {
+      "ordinary": 4,
+      "disagree": 1,
+      "666": 1
+    },
+    "Direct": {
+      "ordinary": 1
+    },
+    "Clarify": {
+      "tie": 1
+    }
+  },
+  "positions": {
+    "tie": 2,
+    "B": 8,
+    "A": 6
+  },
+  "effort": {
+    "666": 8,
+    "ordinary": 1,
+    "equal": 7
+  }
+}
