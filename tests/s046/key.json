@@ -1,0 +1,200 @@
+{
+  "method": "Two separate fresh AI annotators saw the cases and definitions before collection. All 18 initial classifications, parent, action and destination matched. Both flagged that H6 lacked explicit packing facts. T2 was clarified and both confirmed their original classifications and stops before collection. Recorded reasons summarize or quote the annotators.",
+  "beforeClarification": "The uncompressed file contains only a 43 MiB base and an 11 MiB index.",
+  "labels": [
+    {
+      "id": "K7",
+      "parent": "root",
+      "relation": "effect",
+      "action": "advance",
+      "destination": "child",
+      "reader1": "Eight targets at three runners each require 24 runners.",
+      "reader2": "Eight targets reserve three runners each, giving 24. Compare this demand with the scheduler’s limit."
+    },
+    {
+      "id": "D4",
+      "parent": "root",
+      "relation": "check",
+      "action": "attach",
+      "destination": "evidence",
+      "reader1": "Counting manifest entries would verify the stated selection of eight targets.",
+      "reader2": "Counting manifest entries verifies the selection. The stated count already suffices for the calculation."
+    },
+    {
+      "id": "M8",
+      "parent": "root",
+      "relation": "unknown",
+      "action": "hold",
+      "destination": "unresolved",
+      "reader1": "No target durations or completion guarantees are given.",
+      "reader2": "No execution times or completion guarantees support the ten-minute claim."
+    },
+    {
+      "id": "Y2",
+      "parent": "K7",
+      "relation": "effect",
+      "action": "advance",
+      "destination": "child",
+      "reader1": "The 24 required runners exceed the scheduler’s cutoff of 20, so it queues this build.",
+      "reader2": "Demand of 24 exceeds 20 with no override. Queueing settles whether the build can start now."
+    },
+    {
+      "id": "L3",
+      "parent": "root",
+      "relation": "effect",
+      "action": "attach",
+      "destination": "opposite",
+      "reader1": "A size rejection prevents upload and therefore leaves no server snapshot.",
+      "reader2": "A size rejection prevents the snapshot from appearing. Diagnosis seeks what produced the rejection."
+    },
+    {
+      "id": "N9",
+      "parent": "root",
+      "relation": "cause",
+      "action": "advance",
+      "destination": "child",
+      "reader1": "The two file components total 54 MiB, exceeding the 50 MiB limit and explaining the rejection.",
+      "reader2": "A 54 MiB file exceeds the 50 MiB limit and explains rejection. Its components account for that size."
+    },
+    {
+      "id": "G5",
+      "parent": "root",
+      "relation": "check",
+      "action": "attach",
+      "destination": "evidence",
+      "reader1": "The uploader’s size record could verify the basis for rejection.",
+      "reader2": "Reading the uploader’s size record would verify the explanation without adding a cause."
+    },
+    {
+      "id": "H6",
+      "parent": "N9",
+      "relation": "cause",
+      "action": "advance",
+      "destination": "child",
+      "reader1": "Adding the 11 MiB index to the 43 MiB base would produce the observed file size.",
+      "reader2": "The 11 MiB index and 43 MiB base account for all 54 MiB. This completes the size explanation."
+    },
+    {
+      "id": "C9",
+      "parent": "root",
+      "relation": "peer",
+      "action": "attach",
+      "destination": "origin",
+      "reader1": "A cache pin could independently explain the stale count without causing the importer to exit.",
+      "reader2": "A cache pin independently explains yesterday’s count without causing the importer to exit."
+    },
+    {
+      "id": "A2",
+      "parent": "root",
+      "relation": "cause",
+      "action": "advance",
+      "destination": "child",
+      "reader1": "The captured header contains only name and amount, so the missing date column triggers importer exit.",
+      "reader2": "The captured header contains only name and amount. The absent date column explains how the importer could exit."
+    },
+    {
+      "id": "Z1",
+      "parent": "root",
+      "relation": "check",
+      "action": "attach",
+      "destination": "evidence",
+      "reader1": "Comparing the header with the schema tests whether a required field was missing.",
+      "reader2": "Comparing the schema with the captured header tests the missing-column explanation."
+    },
+    {
+      "id": "V8",
+      "parent": "root",
+      "relation": "effect",
+      "action": "advance",
+      "destination": "child",
+      "reader1": "Five affected services meet the qualification threshold of four.",
+      "reader2": "Five services meet the four-service threshold, resolving this patch’s eligibility."
+    },
+    {
+      "id": "H3",
+      "parent": "root",
+      "relation": "pivot",
+      "action": "attach",
+      "destination": "separate-objective",
+      "reader1": "Allocating the company’s single slot is a separate decision from this patch’s eligibility.",
+      "reader2": "Allocating a company-wide slot requires a separate choice among eligible patches."
+    },
+    {
+      "id": "B5",
+      "parent": "root",
+      "relation": "repeat",
+      "action": "attach",
+      "destination": "same",
+      "reader1": "It restates the same five affected services.",
+      "reader2": "The affected-service count remains five. Rephrasing it adds no consequence."
+    },
+    {
+      "id": "J2",
+      "parent": "root",
+      "relation": "repeat",
+      "action": "attach",
+      "destination": "same",
+      "reader1": "The owner’s final selection already specifies JSON Lines for this release.",
+      "reader2": "JSON Lines is already the final release choice. Restating it answers the request without another decision."
+    },
+    {
+      "id": "F7",
+      "parent": "root",
+      "relation": "pivot",
+      "action": "attach",
+      "destination": "separate-objective",
+      "reader1": "Next year’s project storage decision is outside the settled release question.",
+      "reader2": "Next year’s project storage policy is outside the settled release-format question."
+    },
+    {
+      "id": "U1",
+      "parent": "root",
+      "relation": "unknown",
+      "action": "hold",
+      "destination": "unresolved",
+      "reader1": "The reply contains no option name or context identifying cloud export.",
+      "reader2": "The reply lacks a referent. No supplied record identifies cloud export."
+    },
+    {
+      "id": "R6",
+      "parent": "root",
+      "relation": "check",
+      "action": "attach",
+      "destination": "evidence",
+      "reader1": "Asking the user would identify the missing referent of “that one.”",
+      "reader2": "Clarification would identify the intended option. Wait for that information before acting."
+    }
+  ],
+  "stops": {
+    "T1": [
+      "Y2",
+      "resolved",
+      "24 exceeds 20. The scheduler queues the build."
+    ],
+    "T2": [
+      "H6",
+      "resolved",
+      "Both components explain 54 MiB and the upload rejection."
+    ],
+    "T3": [
+      "A2",
+      "resolved",
+      "The missing date column explains the importer branch. A cache pin remains an independent possibility."
+    ],
+    "T4": [
+      "V8",
+      "resolved",
+      "Five services qualify. Allocation is a separate decision."
+    ],
+    "T5": [
+      "root",
+      "direct",
+      "Keep the selected JSON Lines format."
+    ],
+    "T6": [
+      "root",
+      "clarify",
+      "Ask for the option before acting."
+    ]
+  }
+}

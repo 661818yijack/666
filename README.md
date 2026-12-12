@@ -28,6 +28,7 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 
 ## Read the project documents
 
+- The [Stage 4.6 results](docs/research/s04-6-results.md) show how Compact covered 18 proposals in 8 review calls and when Full’s explicit destinations help.
 - The [Stage 4.6 plan](docs/research/s04-6-plan.md) keeps both algorithms and separates the effect of batching from how each version handles a proposal.
 - The [compact 666 algorithm](docs/research/666-compact.md) uses three outcomes per proposal. Only an accepted change adds a level.
 - The [recursive algorithm study](docs/research/666-direction-review.md) tests model review before deterministic evaluation. It includes [24 examples and a step-by-step trial](tests/research/direction-review.json).
@@ -49,6 +50,8 @@ From the repository root, run the following command with Node.js 22 or later.
 ```sh
 node --test tests/*.test.mjs
 ```
+
+Run `node tests/s046/compare.mjs` to replay both routing policies on both sets of recorded reviews. The [Stage 4.6 checks](tests/s046-results.test.mjs) verify the traces and [saved comparison](tests/s046/results.json) without new model calls.
 
 The [Stage 4.5 checks](tests/s045-results.test.mjs) verify the saved readings, pilot records and failure diagnosis. Run `node tests/s045/recorder.mjs check` to replay the recorded outcomes locally.
 

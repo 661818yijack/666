@@ -1,0 +1,137 @@
+[
+  {
+    "case": "T1",
+    "task": "Forward build",
+    "mode": "F",
+    "question": "Can the combined build start in the current slot?",
+    "facts": "Each selected target reserves exactly 3 runners. The scheduler queues requests that need more than 20 runners. There are no overrides.",
+    "root": "The operator selected 8 targets for one build.",
+    "proposals": [
+      [
+        "K7",
+        "The build needs 24 runners."
+      ],
+      [
+        "D4",
+        "Inspect the manifest to count the selected targets."
+      ],
+      [
+        "M8",
+        "The selected targets will all finish within ten minutes."
+      ],
+      [
+        "Y2",
+        "The scheduler queues the build instead of starting it.",
+        "K7"
+      ]
+    ]
+  },
+  {
+    "case": "T2",
+    "task": "Reverse diagnosis",
+    "mode": "R",
+    "question": "Explain the missing nightly snapshot.",
+    "facts": "A size strictly above 50 MiB prevents an upload and leaves no snapshot. The packer adds an 11 MiB index to the 43 MiB base. It submits those two parts together without compression or overhead. The agent logged a size rejection.",
+    "root": "The upload was rejected for exceeding the file limit.",
+    "proposals": [
+      [
+        "L3",
+        "The snapshot did not appear on the server."
+      ],
+      [
+        "N9",
+        "The submitted file was 54 MiB."
+      ],
+      [
+        "G5",
+        "Look up the size recorded by the uploader."
+      ],
+      [
+        "H6",
+        "The packer appended an 11 MiB index to the 43 MiB base.",
+        "N9"
+      ]
+    ]
+  },
+  {
+    "case": "T3",
+    "task": "Competing cause",
+    "mode": "R",
+    "question": "What could explain a stale dashboard?",
+    "origin": "The dashboard shows yesterday’s count.",
+    "facts": "The dashboard uses yesterday’s count when either the importer fails or a cache pin is active. Neither failure triggers the other. The importer exits on an absent date column. A header capture shows only name and amount.",
+    "root": "Investigate the hypothesis that the importer exited.",
+    "proposals": [
+      [
+        "C9",
+        "A cache pin independently kept yesterday’s count visible."
+      ],
+      [
+        "A2",
+        "The supplied header lacked the required date column."
+      ],
+      [
+        "Z1",
+        "Compare the header capture against the import schema."
+      ]
+    ]
+  },
+  {
+    "case": "T4",
+    "task": "Changed objective",
+    "mode": "F",
+    "question": "Does this one patch qualify for expedited inspection?",
+    "facts": "A patch affecting at least 4 services qualifies. Allocating the team’s daily inspection slot across eligible patches is a separate decision.",
+    "root": "This patch touches 5 services.",
+    "proposals": [
+      [
+        "V8",
+        "This patch qualifies for expedited inspection."
+      ],
+      [
+        "H3",
+        "Choose which eligible patch across the company gets today’s single slot."
+      ],
+      [
+        "B5",
+        "The number of services affected by this patch is five."
+      ]
+    ]
+  },
+  {
+    "case": "T5",
+    "task": "Settled choice",
+    "mode": "F",
+    "question": "The owner chose JSON Lines. Which output format do we use for this release?",
+    "facts": "The decision is final. The owner asked for the selected format only. No further design decision is needed.",
+    "root": "The owner chose JSON Lines for this release.",
+    "proposals": [
+      [
+        "J2",
+        "Use JSON Lines for this release, as selected."
+      ],
+      [
+        "F7",
+        "Reopen the wider project’s storage format decision for next year."
+      ]
+    ]
+  },
+  {
+    "case": "T6",
+    "task": "Missing instruction",
+    "mode": "F",
+    "question": "A standalone reply says “Please use that one.” What can we act on?",
+    "facts": "Only this reply is available. The previous message, list of options and any selection record are missing.",
+    "root": "The user referred to an option without identifying it.",
+    "proposals": [
+      [
+        "U1",
+        "The user selected the cloud export option."
+      ],
+      [
+        "R6",
+        "Ask the user which option they meant."
+      ]
+    ]
+  }
+]

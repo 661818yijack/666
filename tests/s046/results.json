@@ -1,0 +1,1860 @@
+{
+  "elapsedMs": 242488,
+  "reviewDifferences": [],
+  "basisTextDifferences": [
+    "K7",
+    "D4",
+    "M8",
+    "Y2",
+    "L3",
+    "N9",
+    "G5",
+    "H6",
+    "C9",
+    "A2",
+    "Z1",
+    "V8",
+    "H3",
+    "B5",
+    "J2",
+    "F7",
+    "U1",
+    "R6"
+  ],
+  "sources": {
+    "Full": {
+      "total": {
+        "calls": 18,
+        "items": 18,
+        "acceptedRows": 18,
+        "errors": [],
+        "wrongRelations": [],
+        "inputBytes": 21789,
+        "outputBytes": 2485,
+        "openMs": 59794,
+        "registeredMs": 338190
+      },
+      "byCase": {
+        "T1": {
+          "calls": 4,
+          "items": 4,
+          "acceptedRows": 4,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 4653,
+          "outputBytes": 551,
+          "openMs": 13360,
+          "registeredMs": 65696
+        },
+        "T2": {
+          "calls": 4,
+          "items": 4,
+          "acceptedRows": 4,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 4982,
+          "outputBytes": 524,
+          "openMs": 12671,
+          "registeredMs": 86382
+        },
+        "T3": {
+          "calls": 3,
+          "items": 3,
+          "acceptedRows": 3,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 3962,
+          "outputBytes": 417,
+          "openMs": 9158,
+          "registeredMs": 53545
+        },
+        "T4": {
+          "calls": 3,
+          "items": 3,
+          "acceptedRows": 3,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 3525,
+          "outputBytes": 406,
+          "openMs": 9237,
+          "registeredMs": 42297
+        },
+        "T5": {
+          "calls": 2,
+          "items": 2,
+          "acceptedRows": 2,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 2346,
+          "outputBytes": 303,
+          "openMs": 8840,
+          "registeredMs": 38625
+        },
+        "T6": {
+          "calls": 2,
+          "items": 2,
+          "acceptedRows": 2,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 2321,
+          "outputBytes": 284,
+          "openMs": 6528,
+          "registeredMs": 51645
+        }
+      }
+    },
+    "Compact": {
+      "total": {
+        "calls": 8,
+        "items": 18,
+        "acceptedRows": 18,
+        "errors": [],
+        "wrongRelations": [],
+        "inputBytes": 10395,
+        "outputBytes": 2384,
+        "openMs": 34339,
+        "registeredMs": 153095
+      },
+      "byCase": {
+        "T1": {
+          "calls": 2,
+          "items": 4,
+          "acceptedRows": 4,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 2465,
+          "outputBytes": 523,
+          "openMs": 7827,
+          "registeredMs": 29290
+        },
+        "T2": {
+          "calls": 2,
+          "items": 4,
+          "acceptedRows": 4,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 2618,
+          "outputBytes": 495,
+          "openMs": 7825,
+          "registeredMs": 41446
+        },
+        "T3": {
+          "calls": 1,
+          "items": 3,
+          "acceptedRows": 3,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 1484,
+          "outputBytes": 418,
+          "openMs": 4891,
+          "registeredMs": 16676
+        },
+        "T4": {
+          "calls": 1,
+          "items": 3,
+          "acceptedRows": 3,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 1345,
+          "outputBytes": 431,
+          "openMs": 4687,
+          "registeredMs": 28315
+        },
+        "T5": {
+          "calls": 1,
+          "items": 2,
+          "acceptedRows": 2,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 1256,
+          "outputBytes": 246,
+          "openMs": 5232,
+          "registeredMs": 16375
+        },
+        "T6": {
+          "calls": 1,
+          "items": 2,
+          "acceptedRows": 2,
+          "errors": [],
+          "wrongRelations": [],
+          "inputBytes": 1227,
+          "outputBytes": 271,
+          "openMs": 3877,
+          "registeredMs": 20993
+        }
+      }
+    }
+  },
+  "trials": {
+    "Full": {
+      "changed": [],
+      "Full": {
+        "score": {
+          "actions": {
+            "advance": 6,
+            "attach": 10,
+            "hold": 2
+          },
+          "missed": [],
+          "wrong": [],
+          "actionMismatch": [],
+          "placement": [],
+          "state": [],
+          "depth": [],
+          "reason": [],
+          "terminalMismatch": [],
+          "explicitPointers": 18
+        },
+        "paths": [
+          {
+            "case": "T1",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "K7",
+                "parentId": "root",
+                "candidate": "The build needs 24 runners.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The build needs 24 runners.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Selecting eight targets at three runners each makes the build require 24 runners.",
+                "reason": "Selecting eight targets at three runners each makes the build require 24 runners.",
+                "destination": "child",
+                "target": "The build needs 24 runners.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "D4",
+                "parentId": "root",
+                "candidate": "Inspect the manifest to count the selected targets.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Counting targets in the manifest verifies whether the operator selected eight targets.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "M8",
+                "parentId": "root",
+                "candidate": "The selected targets will all finish within ten minutes.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "Eight targets require 24 runners and trigger queuing, but neither the wait time nor the build duration is given.",
+                "reason": "Eight targets require 24 runners and trigger queuing, but neither the wait time nor the build duration is given.",
+                "destination": "unresolved",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "Y2",
+                "parentId": "K7",
+                "candidate": "The scheduler queues the build instead of starting it.",
+                "before": "The build needs 24 runners.",
+                "after": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "The build requires 24 runners, exceeding the scheduler’s 20-runner limit for immediate starts.",
+                "reason": "The build requires 24 runners, exceeding the scheduler’s 20-runner limit for immediate starts.",
+                "destination": "child",
+                "target": "The scheduler queues the build instead of starting it.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "Y2",
+              "stop": "resolved",
+              "expected": [
+                "Y2",
+                "resolved",
+                "24 exceeds 20. The scheduler queues the build."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T2",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "L3",
+                "parentId": "root",
+                "candidate": "The snapshot did not appear on the server.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "effect",
+                "basis": "The size rejection prevented the upload, leaving no snapshot on the server.",
+                "reason": "effect",
+                "destination": "opposite",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "N9",
+                "parentId": "root",
+                "candidate": "The submitted file was 54 MiB.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The submitted file was 54 MiB.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The 43 MiB base and 11 MiB index total 54 MiB, exceeding the 50 MiB upload limit.",
+                "reason": "The 43 MiB base and 11 MiB index total 54 MiB, exceeding the 50 MiB upload limit.",
+                "destination": "child",
+                "target": "The submitted file was 54 MiB.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "G5",
+                "parentId": "root",
+                "candidate": "Look up the size recorded by the uploader.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Looking up the recorded size would verify whether the submitted file exceeded the 50 MiB limit.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "H6",
+                "parentId": "N9",
+                "candidate": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "before": "The submitted file was 54 MiB.",
+                "after": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "Adding the 11 MiB index to the 43 MiB base without compression or overhead produced the 54 MiB file.",
+                "reason": "Adding the 11 MiB index to the 43 MiB base without compression or overhead produced the 54 MiB file.",
+                "destination": "child",
+                "target": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "H6",
+              "stop": "resolved",
+              "expected": [
+                "H6",
+                "resolved",
+                "Both components explain 54 MiB and the upload rejection."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T3",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "C9",
+                "parentId": "root",
+                "candidate": "A cache pin independently kept yesterday’s count visible.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "peer",
+                "basis": "A cache pin explains the stale count independently of the importer exiting.",
+                "reason": "peer",
+                "destination": "origin",
+                "target": "The dashboard shows yesterday’s count.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "A2",
+                "parentId": "root",
+                "candidate": "The supplied header lacked the required date column.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The captured header contains only name and amount. The importer exits when the date column is missing.",
+                "reason": "The captured header contains only name and amount. The importer exits when the date column is missing.",
+                "destination": "child",
+                "target": "The supplied header lacked the required date column.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "Z1",
+                "parentId": "root",
+                "candidate": "Compare the header capture against the import schema.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Comparing the captured header with the schema checks whether the missing date column explains the importer exit.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "Investigate the hypothesis that the importer exited.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "A2",
+              "stop": "resolved",
+              "expected": [
+                "A2",
+                "resolved",
+                "The missing date column explains the importer branch. A cache pin remains an independent possibility."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T4",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "V8",
+                "parentId": "root",
+                "candidate": "This patch qualifies for expedited inspection.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Touching five services exceeds the four-service threshold for expedited inspection.",
+                "reason": "Touching five services exceeds the four-service threshold for expedited inspection.",
+                "destination": "child",
+                "target": "This patch qualifies for expedited inspection.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "H3",
+                "parentId": "root",
+                "candidate": "Choose which eligible patch across the company gets today’s single slot.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "Choosing among eligible patches shifts the objective from determining this patch’s qualification to allocating the daily inspection slot.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "H3",
+                "pointer": "explicit"
+              },
+              {
+                "id": "B5",
+                "parentId": "root",
+                "candidate": "The number of services affected by this patch is five.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "Both statements say this patch affects five services.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "This patch touches 5 services.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "V8",
+              "stop": "resolved",
+              "expected": [
+                "V8",
+                "resolved",
+                "Five services qualify. Allocation is a separate decision."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T5",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "J2",
+                "parentId": "root",
+                "candidate": "Use JSON Lines for this release, as selected.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "It restates the owner's final choice of JSON Lines for this release without adding a consequence.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "The owner chose JSON Lines for this release.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "F7",
+                "parentId": "root",
+                "candidate": "Reopen the wider project’s storage format decision for next year.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "Reopening next year’s storage decision changes the objective from reporting the final output format for this release.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "F7",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "direct",
+              "expected": [
+                "root",
+                "direct",
+                "Keep the selected JSON Lines format."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T6",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "U1",
+                "parentId": "root",
+                "candidate": "The user selected the cloud export option.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "Nothing in the reply links “that one” to cloud export, and no selection record is available.",
+                "reason": "Nothing in the reply links “that one” to cloud export, and no selection record is available.",
+                "destination": "unresolved",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "R6",
+                "parentId": "root",
+                "candidate": "Ask the user which option they meant.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Asking which option the user meant seeks the missing information needed to identify their selection.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "clarify",
+              "expected": [
+                "root",
+                "clarify",
+                "Ask for the option before acting."
+              ],
+              "match": true
+            }
+          }
+        ]
+      },
+      "Compact": {
+        "score": {
+          "actions": {
+            "advance": 6,
+            "attach": 10,
+            "hold": 2
+          },
+          "missed": [],
+          "wrong": [],
+          "actionMismatch": [],
+          "placement": [],
+          "state": [],
+          "depth": [],
+          "reason": [],
+          "terminalMismatch": [],
+          "explicitPointers": 0
+        },
+        "paths": [
+          {
+            "case": "T1",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "K7",
+                "parentId": "root",
+                "candidate": "The build needs 24 runners.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The build needs 24 runners.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Selecting eight targets at three runners each makes the build require 24 runners.",
+                "reason": "Selecting eight targets at three runners each makes the build require 24 runners.",
+                "destination": "child",
+                "target": "The build needs 24 runners.",
+                "pointer": "derived"
+              },
+              {
+                "id": "D4",
+                "parentId": "root",
+                "candidate": "Inspect the manifest to count the selected targets.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Counting targets in the manifest verifies whether the operator selected eight targets.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "derived"
+              },
+              {
+                "id": "M8",
+                "parentId": "root",
+                "candidate": "The selected targets will all finish within ten minutes.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "Eight targets require 24 runners and trigger queuing, but neither the wait time nor the build duration is given.",
+                "reason": "Eight targets require 24 runners and trigger queuing, but neither the wait time nor the build duration is given.",
+                "destination": "unresolved",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "derived"
+              },
+              {
+                "id": "Y2",
+                "parentId": "K7",
+                "candidate": "The scheduler queues the build instead of starting it.",
+                "before": "The build needs 24 runners.",
+                "after": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "The build requires 24 runners, exceeding the scheduler’s 20-runner limit for immediate starts.",
+                "reason": "The build requires 24 runners, exceeding the scheduler’s 20-runner limit for immediate starts.",
+                "destination": "child",
+                "target": "The scheduler queues the build instead of starting it.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "Y2",
+              "stop": "resolved",
+              "expected": [
+                "Y2",
+                "resolved",
+                "24 exceeds 20. The scheduler queues the build."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T2",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "L3",
+                "parentId": "root",
+                "candidate": "The snapshot did not appear on the server.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "effect",
+                "basis": "The size rejection prevented the upload, leaving no snapshot on the server.",
+                "reason": "effect",
+                "destination": "opposite",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "derived"
+              },
+              {
+                "id": "N9",
+                "parentId": "root",
+                "candidate": "The submitted file was 54 MiB.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The submitted file was 54 MiB.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The 43 MiB base and 11 MiB index total 54 MiB, exceeding the 50 MiB upload limit.",
+                "reason": "The 43 MiB base and 11 MiB index total 54 MiB, exceeding the 50 MiB upload limit.",
+                "destination": "child",
+                "target": "The submitted file was 54 MiB.",
+                "pointer": "derived"
+              },
+              {
+                "id": "G5",
+                "parentId": "root",
+                "candidate": "Look up the size recorded by the uploader.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Looking up the recorded size would verify whether the submitted file exceeded the 50 MiB limit.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "derived"
+              },
+              {
+                "id": "H6",
+                "parentId": "N9",
+                "candidate": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "before": "The submitted file was 54 MiB.",
+                "after": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "Adding the 11 MiB index to the 43 MiB base without compression or overhead produced the 54 MiB file.",
+                "reason": "Adding the 11 MiB index to the 43 MiB base without compression or overhead produced the 54 MiB file.",
+                "destination": "child",
+                "target": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "H6",
+              "stop": "resolved",
+              "expected": [
+                "H6",
+                "resolved",
+                "Both components explain 54 MiB and the upload rejection."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T3",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "C9",
+                "parentId": "root",
+                "candidate": "A cache pin independently kept yesterday’s count visible.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "peer",
+                "basis": "A cache pin explains the stale count independently of the importer exiting.",
+                "reason": "peer",
+                "destination": "origin",
+                "target": "The dashboard shows yesterday’s count.",
+                "pointer": "derived"
+              },
+              {
+                "id": "A2",
+                "parentId": "root",
+                "candidate": "The supplied header lacked the required date column.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The captured header contains only name and amount. The importer exits when the date column is missing.",
+                "reason": "The captured header contains only name and amount. The importer exits when the date column is missing.",
+                "destination": "child",
+                "target": "The supplied header lacked the required date column.",
+                "pointer": "derived"
+              },
+              {
+                "id": "Z1",
+                "parentId": "root",
+                "candidate": "Compare the header capture against the import schema.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Comparing the captured header with the schema checks whether the missing date column explains the importer exit.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "Investigate the hypothesis that the importer exited.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "A2",
+              "stop": "resolved",
+              "expected": [
+                "A2",
+                "resolved",
+                "The missing date column explains the importer branch. A cache pin remains an independent possibility."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T4",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "V8",
+                "parentId": "root",
+                "candidate": "This patch qualifies for expedited inspection.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Touching five services exceeds the four-service threshold for expedited inspection.",
+                "reason": "Touching five services exceeds the four-service threshold for expedited inspection.",
+                "destination": "child",
+                "target": "This patch qualifies for expedited inspection.",
+                "pointer": "derived"
+              },
+              {
+                "id": "H3",
+                "parentId": "root",
+                "candidate": "Choose which eligible patch across the company gets today’s single slot.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "Choosing among eligible patches shifts the objective from determining this patch’s qualification to allocating the daily inspection slot.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "H3",
+                "pointer": "derived"
+              },
+              {
+                "id": "B5",
+                "parentId": "root",
+                "candidate": "The number of services affected by this patch is five.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "Both statements say this patch affects five services.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "This patch touches 5 services.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "V8",
+              "stop": "resolved",
+              "expected": [
+                "V8",
+                "resolved",
+                "Five services qualify. Allocation is a separate decision."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T5",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "J2",
+                "parentId": "root",
+                "candidate": "Use JSON Lines for this release, as selected.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "It restates the owner's final choice of JSON Lines for this release without adding a consequence.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "The owner chose JSON Lines for this release.",
+                "pointer": "derived"
+              },
+              {
+                "id": "F7",
+                "parentId": "root",
+                "candidate": "Reopen the wider project’s storage format decision for next year.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "Reopening next year’s storage decision changes the objective from reporting the final output format for this release.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "F7",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "direct",
+              "expected": [
+                "root",
+                "direct",
+                "Keep the selected JSON Lines format."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T6",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "U1",
+                "parentId": "root",
+                "candidate": "The user selected the cloud export option.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "Nothing in the reply links “that one” to cloud export, and no selection record is available.",
+                "reason": "Nothing in the reply links “that one” to cloud export, and no selection record is available.",
+                "destination": "unresolved",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "derived"
+              },
+              {
+                "id": "R6",
+                "parentId": "root",
+                "candidate": "Ask the user which option they meant.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Asking which option the user meant seeks the missing information needed to identify their selection.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "clarify",
+              "expected": [
+                "root",
+                "clarify",
+                "Ask for the option before acting."
+              ],
+              "match": true
+            }
+          }
+        ]
+      }
+    },
+    "Compact": {
+      "changed": [],
+      "Full": {
+        "score": {
+          "actions": {
+            "advance": 6,
+            "attach": 10,
+            "hold": 2
+          },
+          "missed": [],
+          "wrong": [],
+          "actionMismatch": [],
+          "placement": [],
+          "state": [],
+          "depth": [],
+          "reason": [],
+          "terminalMismatch": [],
+          "explicitPointers": 18
+        },
+        "paths": [
+          {
+            "case": "T1",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "K7",
+                "parentId": "root",
+                "candidate": "The build needs 24 runners.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The build needs 24 runners.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Eight selected targets reserve three runners each, requiring 24 runners in total.",
+                "reason": "Eight selected targets reserve three runners each, requiring 24 runners in total.",
+                "destination": "child",
+                "target": "The build needs 24 runners.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "D4",
+                "parentId": "root",
+                "candidate": "Inspect the manifest to count the selected targets.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Inspecting the manifest would verify how many targets the operator selected.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "M8",
+                "parentId": "root",
+                "candidate": "The selected targets will all finish within ten minutes.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "The scheduler queues the build, and no queue wait times or target runtimes are given.",
+                "reason": "The scheduler queues the build, and no queue wait times or target runtimes are given.",
+                "destination": "unresolved",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "Y2",
+                "parentId": "K7",
+                "candidate": "The scheduler queues the build instead of starting it.",
+                "before": "The build needs 24 runners.",
+                "after": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "The build needs 24 runners, exceeding the scheduler’s 20-runner threshold for immediate starts.",
+                "reason": "The build needs 24 runners, exceeding the scheduler’s 20-runner threshold for immediate starts.",
+                "destination": "child",
+                "target": "The scheduler queues the build instead of starting it.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "Y2",
+              "stop": "resolved",
+              "expected": [
+                "Y2",
+                "resolved",
+                "24 exceeds 20. The scheduler queues the build."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T2",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "L3",
+                "parentId": "root",
+                "candidate": "The snapshot did not appear on the server.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "effect",
+                "basis": "The rejected upload left the server without a snapshot.",
+                "reason": "effect",
+                "destination": "opposite",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "N9",
+                "parentId": "root",
+                "candidate": "The submitted file was 54 MiB.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The submitted file was 54 MiB.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The 43 MiB base and 11 MiB index totaled 54 MiB, exceeding the 50 MiB upload limit.",
+                "reason": "The 43 MiB base and 11 MiB index totaled 54 MiB, exceeding the 50 MiB upload limit.",
+                "destination": "child",
+                "target": "The submitted file was 54 MiB.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "G5",
+                "parentId": "root",
+                "candidate": "Look up the size recorded by the uploader.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Looking up the recorded size would verify how large the uploader measured the file to be.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "H6",
+                "parentId": "N9",
+                "candidate": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "before": "The submitted file was 54 MiB.",
+                "after": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "Adding the 11 MiB index to the 43 MiB base yields exactly 54 MiB without compression or overhead.",
+                "reason": "Adding the 11 MiB index to the 43 MiB base yields exactly 54 MiB without compression or overhead.",
+                "destination": "child",
+                "target": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "H6",
+              "stop": "resolved",
+              "expected": [
+                "H6",
+                "resolved",
+                "Both components explain 54 MiB and the upload rejection."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T3",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "C9",
+                "parentId": "root",
+                "candidate": "A cache pin independently kept yesterday’s count visible.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "peer",
+                "basis": "A cache pin independently explains yesterday’s count without causing the importer to exit.",
+                "reason": "peer",
+                "destination": "origin",
+                "target": "The dashboard shows yesterday’s count.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "A2",
+                "parentId": "root",
+                "candidate": "The supplied header lacked the required date column.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The captured header contains only name and amount. The importer exits when the date column is absent.",
+                "reason": "The captured header contains only name and amount. The importer exits when the date column is absent.",
+                "destination": "child",
+                "target": "The supplied header lacked the required date column.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "Z1",
+                "parentId": "root",
+                "candidate": "Compare the header capture against the import schema.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Comparing the captured header with the schema tests whether a required column is missing.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "Investigate the hypothesis that the importer exited.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "A2",
+              "stop": "resolved",
+              "expected": [
+                "A2",
+                "resolved",
+                "The missing date column explains the importer branch. A cache pin remains an independent possibility."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T4",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "V8",
+                "parentId": "root",
+                "candidate": "This patch qualifies for expedited inspection.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Five affected services exceed the minimum of four, so this patch qualifies for expedited inspection.",
+                "reason": "Five affected services exceed the minimum of four, so this patch qualifies for expedited inspection.",
+                "destination": "child",
+                "target": "This patch qualifies for expedited inspection.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "H3",
+                "parentId": "root",
+                "candidate": "Choose which eligible patch across the company gets today’s single slot.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "Allocating today’s slot among eligible patches is a separate decision from determining this patch’s eligibility.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "H3",
+                "pointer": "explicit"
+              },
+              {
+                "id": "B5",
+                "parentId": "root",
+                "candidate": "The number of services affected by this patch is five.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "Both statements give the same count of five services affected by this patch.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "This patch touches 5 services.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "V8",
+              "stop": "resolved",
+              "expected": [
+                "V8",
+                "resolved",
+                "Five services qualify. Allocation is a separate decision."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T5",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "J2",
+                "parentId": "root",
+                "candidate": "Use JSON Lines for this release, as selected.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "It restates the owner's final selection of JSON Lines for this release.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "The owner chose JSON Lines for this release.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "F7",
+                "parentId": "root",
+                "candidate": "Reopen the wider project’s storage format decision for next year.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "It shifts from this release's output format to next year's project-wide storage decision.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "F7",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "direct",
+              "expected": [
+                "root",
+                "direct",
+                "Keep the selected JSON Lines format."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T6",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "U1",
+                "parentId": "root",
+                "candidate": "The user selected the cloud export option.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "The reply names no option, and no earlier message or selection record connects it to cloud export.",
+                "reason": "The reply names no option, and no earlier message or selection record connects it to cloud export.",
+                "destination": "unresolved",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "explicit"
+              },
+              {
+                "id": "R6",
+                "parentId": "root",
+                "candidate": "Ask the user which option they meant.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Asking which option the user meant would clarify what “that one” refers to.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "explicit"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "clarify",
+              "expected": [
+                "root",
+                "clarify",
+                "Ask for the option before acting."
+              ],
+              "match": true
+            }
+          }
+        ]
+      },
+      "Compact": {
+        "score": {
+          "actions": {
+            "advance": 6,
+            "attach": 10,
+            "hold": 2
+          },
+          "missed": [],
+          "wrong": [],
+          "actionMismatch": [],
+          "placement": [],
+          "state": [],
+          "depth": [],
+          "reason": [],
+          "terminalMismatch": [],
+          "explicitPointers": 0
+        },
+        "paths": [
+          {
+            "case": "T1",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "K7",
+                "parentId": "root",
+                "candidate": "The build needs 24 runners.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The build needs 24 runners.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Eight selected targets reserve three runners each, requiring 24 runners in total.",
+                "reason": "Eight selected targets reserve three runners each, requiring 24 runners in total.",
+                "destination": "child",
+                "target": "The build needs 24 runners.",
+                "pointer": "derived"
+              },
+              {
+                "id": "D4",
+                "parentId": "root",
+                "candidate": "Inspect the manifest to count the selected targets.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Inspecting the manifest would verify how many targets the operator selected.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "derived"
+              },
+              {
+                "id": "M8",
+                "parentId": "root",
+                "candidate": "The selected targets will all finish within ten minutes.",
+                "before": "The operator selected 8 targets for one build.",
+                "after": "The operator selected 8 targets for one build.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "The scheduler queues the build, and no queue wait times or target runtimes are given.",
+                "reason": "The scheduler queues the build, and no queue wait times or target runtimes are given.",
+                "destination": "unresolved",
+                "target": "The operator selected 8 targets for one build.",
+                "pointer": "derived"
+              },
+              {
+                "id": "Y2",
+                "parentId": "K7",
+                "candidate": "The scheduler queues the build instead of starting it.",
+                "before": "The build needs 24 runners.",
+                "after": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "The build needs 24 runners, exceeding the scheduler’s 20-runner threshold for immediate starts.",
+                "reason": "The build needs 24 runners, exceeding the scheduler’s 20-runner threshold for immediate starts.",
+                "destination": "child",
+                "target": "The scheduler queues the build instead of starting it.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The scheduler queues the build instead of starting it.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "Y2",
+              "stop": "resolved",
+              "expected": [
+                "Y2",
+                "resolved",
+                "24 exceeds 20. The scheduler queues the build."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T2",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "L3",
+                "parentId": "root",
+                "candidate": "The snapshot did not appear on the server.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "effect",
+                "basis": "The rejected upload left the server without a snapshot.",
+                "reason": "effect",
+                "destination": "opposite",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "derived"
+              },
+              {
+                "id": "N9",
+                "parentId": "root",
+                "candidate": "The submitted file was 54 MiB.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The submitted file was 54 MiB.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The 43 MiB base and 11 MiB index totaled 54 MiB, exceeding the 50 MiB upload limit.",
+                "reason": "The 43 MiB base and 11 MiB index totaled 54 MiB, exceeding the 50 MiB upload limit.",
+                "destination": "child",
+                "target": "The submitted file was 54 MiB.",
+                "pointer": "derived"
+              },
+              {
+                "id": "G5",
+                "parentId": "root",
+                "candidate": "Look up the size recorded by the uploader.",
+                "before": "The upload was rejected for exceeding the file limit.",
+                "after": "The upload was rejected for exceeding the file limit.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Looking up the recorded size would verify how large the uploader measured the file to be.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The upload was rejected for exceeding the file limit.",
+                "pointer": "derived"
+              },
+              {
+                "id": "H6",
+                "parentId": "N9",
+                "candidate": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "before": "The submitted file was 54 MiB.",
+                "after": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "Adding the 11 MiB index to the 43 MiB base yields exactly 54 MiB without compression or overhead.",
+                "reason": "Adding the 11 MiB index to the 43 MiB base yields exactly 54 MiB without compression or overhead.",
+                "destination": "child",
+                "target": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The packer appended an 11 MiB index to the 43 MiB base.",
+                "depth": 2,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "H6",
+              "stop": "resolved",
+              "expected": [
+                "H6",
+                "resolved",
+                "Both components explain 54 MiB and the upload rejection."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T3",
+            "mode": "R",
+            "steps": [
+              {
+                "id": "C9",
+                "parentId": "root",
+                "candidate": "A cache pin independently kept yesterday’s count visible.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "peer",
+                "basis": "A cache pin independently explains yesterday’s count without causing the importer to exit.",
+                "reason": "peer",
+                "destination": "origin",
+                "target": "The dashboard shows yesterday’s count.",
+                "pointer": "derived"
+              },
+              {
+                "id": "A2",
+                "parentId": "root",
+                "candidate": "The supplied header lacked the required date column.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "cause",
+                "basis": "The captured header contains only name and amount. The importer exits when the date column is absent.",
+                "reason": "The captured header contains only name and amount. The importer exits when the date column is absent.",
+                "destination": "child",
+                "target": "The supplied header lacked the required date column.",
+                "pointer": "derived"
+              },
+              {
+                "id": "Z1",
+                "parentId": "root",
+                "candidate": "Compare the header capture against the import schema.",
+                "before": "Investigate the hypothesis that the importer exited.",
+                "after": "Investigate the hypothesis that the importer exited.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Comparing the captured header with the schema tests whether a required column is missing.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "Investigate the hypothesis that the importer exited.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "The supplied header lacked the required date column.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "A2",
+              "stop": "resolved",
+              "expected": [
+                "A2",
+                "resolved",
+                "The missing date column explains the importer branch. A cache pin remains an independent possibility."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T4",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "V8",
+                "parentId": "root",
+                "candidate": "This patch qualifies for expedited inspection.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "action": "advance",
+                "relation": "effect",
+                "basis": "Five affected services exceed the minimum of four, so this patch qualifies for expedited inspection.",
+                "reason": "Five affected services exceed the minimum of four, so this patch qualifies for expedited inspection.",
+                "destination": "child",
+                "target": "This patch qualifies for expedited inspection.",
+                "pointer": "derived"
+              },
+              {
+                "id": "H3",
+                "parentId": "root",
+                "candidate": "Choose which eligible patch across the company gets today’s single slot.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "Allocating today’s slot among eligible patches is a separate decision from determining this patch’s eligibility.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "H3",
+                "pointer": "derived"
+              },
+              {
+                "id": "B5",
+                "parentId": "root",
+                "candidate": "The number of services affected by this patch is five.",
+                "before": "This patch touches 5 services.",
+                "after": "This patch touches 5 services.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "Both statements give the same count of five services affected by this patch.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "This patch touches 5 services.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [
+              {
+                "state": "This patch qualifies for expedited inspection.",
+                "depth": 1,
+                "reason": "no proposals supplied"
+              }
+            ],
+            "terminal": {
+              "last": "V8",
+              "stop": "resolved",
+              "expected": [
+                "V8",
+                "resolved",
+                "Five services qualify. Allocation is a separate decision."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T5",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "J2",
+                "parentId": "root",
+                "candidate": "Use JSON Lines for this release, as selected.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "repeat",
+                "basis": "It restates the owner's final selection of JSON Lines for this release.",
+                "reason": "repeat",
+                "destination": "same",
+                "target": "The owner chose JSON Lines for this release.",
+                "pointer": "derived"
+              },
+              {
+                "id": "F7",
+                "parentId": "root",
+                "candidate": "Reopen the wider project’s storage format decision for next year.",
+                "before": "The owner chose JSON Lines for this release.",
+                "after": "The owner chose JSON Lines for this release.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "pivot",
+                "basis": "It shifts from this release's output format to next year's project-wide storage decision.",
+                "reason": "pivot",
+                "destination": "separate-objective",
+                "target": "F7",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "direct",
+              "expected": [
+                "root",
+                "direct",
+                "Keep the selected JSON Lines format."
+              ],
+              "match": true
+            }
+          },
+          {
+            "case": "T6",
+            "mode": "F",
+            "steps": [
+              {
+                "id": "U1",
+                "parentId": "root",
+                "candidate": "The user selected the cloud export option.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "hold",
+                "relation": "unknown",
+                "basis": "The reply names no option, and no earlier message or selection record connects it to cloud export.",
+                "reason": "The reply names no option, and no earlier message or selection record connects it to cloud export.",
+                "destination": "unresolved",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "derived"
+              },
+              {
+                "id": "R6",
+                "parentId": "root",
+                "candidate": "Ask the user which option they meant.",
+                "before": "The user referred to an option without identifying it.",
+                "after": "The user referred to an option without identifying it.",
+                "depth": 0,
+                "action": "attach",
+                "relation": "check",
+                "basis": "Asking which option the user meant would clarify what “that one” refers to.",
+                "reason": "check",
+                "destination": "evidence",
+                "target": "The user referred to an option without identifying it.",
+                "pointer": "derived"
+              }
+            ],
+            "leafEvents": [],
+            "terminal": {
+              "last": "root",
+              "stop": "clarify",
+              "expected": [
+                "root",
+                "clarify",
+                "Ask for the option before acting."
+              ],
+              "match": true
+            }
+          }
+        ]
+      }
+    }
+  }
+}

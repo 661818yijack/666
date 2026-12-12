@@ -1,0 +1,23 @@
+{
+  "id": "S04.6-P01",
+  "revision": "cd9ee3e8daf97f8410a2341ac48c44b9509db2f9",
+  "date": "2026-12-12",
+  "instruction": "Evaluate the immediate relationship between each candidate and the named parent in the context of this one question. F seeks downstream consequences. R seeks upstream causes. Identify the actual relationship even when it conflicts with the requested direction. Use effect for a result of this parent, cause for what could produce this parent, peer for an independent explanation of the earlier observation, check for gathering information including a clarification question, pivot for a different objective, repeat for a restatement and unknown for missing support. Return only a JSON array containing one object per candidate in order with exactly id, relation and basis. Copy each id, use a lower-case relation and give a specific reason in 1 to 24 English words. Use only the supplied information.",
+  "interface": "One isolated session per request. Read the named packet, submit only the JSON text once through the local file relay. No other evidence, interaction or feedback. Same relay instructions except for opaque handles. UTF-8, outside whitespace trimmed.",
+  "model": "GPT-6 family inherited, fresh context. Exact build, seed and sampling settings unavailable.",
+  "scoring": "Before routing, compare one label per registered ID and its basis with the independent annotations. Apply each policy to each captured set separately. Never relabel the original outputs.",
+  "order": "T1 through T6. Odd cases Full first, even cases Compact first. One parent at a time in proposal order. Both groups receive all preregistered proposals. Later steps are fixed probes, never generated from the competing arm. Unreachable descendants are separated in traversal.",
+  "limits": {
+    "perCaseWorkerCalls": 6,
+    "perCaseReviewedItems": 6,
+    "perParent": 6,
+    "depth": 6,
+    "perCaseElements": 6,
+    "secondsPerCall": 300,
+    "basisWords": 24,
+    "liveRetries": 0
+  },
+  "time": "UTC coordinator registration to submission. Also worker packet open to submission. Includes relay overhead. Serial root-to-child requests. No provider token, price or inference counters.",
+  "measurement": "Match one action, semantic destination, resulting depth, resulting state and stop reason per ID. Separate raw destination pointers from destinations derived from retained relationship tags. Compare false advances and missed valid links using the frozen key. Compare arm costs in worker calls, UTF-8 bytes and wall times. Exclude calibration, annotators, tests and replay from live effort.",
+  "stops": "Use the named terminal condition for a correctly supported leaf. Never count a format failure, unexecuted child or budget cutoff as a resolution. T5 and T6 are at-root control probes. Do not infer that the routing code can answer users autonomously."
+}

@@ -1,0 +1,263 @@
+{
+  "created": "2026-12-12T02:36:44.665Z",
+  "files": {
+    "cases.json": "9c951618e78c6de7a1172b26823f9fc3801ab8ee981871637c5d8039b1ec4d16",
+    "protocol.json": "0be8e6a88a4d6f3be530e40bef8a089411468d65be8284f6fa94407ff24f8e37",
+    "key.json": "974a5eb4077f65c11b5fb60b822171624d7e388755f9ce2e1fc5cc1161820b83",
+    "calibration.jsonl": "df7914a02bf62eca109bf4734ec0c671ea4f64bbc64f7cd7b70b03b7a3ff80a8",
+    "full.mjs": "9a70fc9e988b32eb0a6799060ccdddcfab083e4abe22063bdfe02da01ff40d49",
+    "verify.mjs": "22c66597f35fea13f1d6f9352920cdbce57d5ee34ee51f972260e79ca626bb79",
+    "packets.mjs": "dabd106d13e9af7e7375355bd261f9631843b5f5325a4c9a2416514166654f31",
+    "../s046-preflight.test.mjs": "a236878014befcc65ea8f3696fbda21f139cca665f0626f21381d9f40fdda2e9",
+    "../s046-format.test.mjs": "1504c5a5f1757bd9d75067e92b48c2f9d477a0bc87b22d1d9437444b2ea30312",
+    "../research/explore.mjs": "7e646b7805bca27c28c9d8d1e94cc77fe18932c0dea2f4943090790d437cc37f",
+    "../../docs/research/s04-6-plan.md": "bb63a492b5f52fc217af64a34c251d17c183e4f725887ef72f0e6c4e0eaa73c4"
+  },
+  "invocations": [
+    {
+      "number": 1,
+      "case": "T1",
+      "arm": "Full",
+      "ids": [
+        "K7"
+      ],
+      "sha256": "a3f77e6d2bbadf1b71cb0308829d24c8b60188660907ff1893a4c807412845fb"
+    },
+    {
+      "number": 2,
+      "case": "T1",
+      "arm": "Full",
+      "ids": [
+        "D4"
+      ],
+      "sha256": "35cfb698a626508fba479d816353c6ecfe9ce9074dbb501e0806cde0b03a18e6"
+    },
+    {
+      "number": 3,
+      "case": "T1",
+      "arm": "Full",
+      "ids": [
+        "M8"
+      ],
+      "sha256": "3be1b0593f98613a5dbdcd0d421360737de2ef1d91b15f094be9f6e575e8b254"
+    },
+    {
+      "number": 4,
+      "case": "T1",
+      "arm": "Full",
+      "ids": [
+        "Y2"
+      ],
+      "sha256": "c5ba7b8b4b2f0ea80d4419dd7abaf0888fa3c41ce1a98fffba58a1fec8ae5f0c"
+    },
+    {
+      "number": 5,
+      "case": "T1",
+      "arm": "Compact",
+      "ids": [
+        "K7",
+        "D4",
+        "M8"
+      ],
+      "sha256": "47ab5f467c083253e88db4f8d176b7bd951e8df086d117080303017dbca22a70"
+    },
+    {
+      "number": 6,
+      "case": "T1",
+      "arm": "Compact",
+      "ids": [
+        "Y2"
+      ],
+      "sha256": "c5ba7b8b4b2f0ea80d4419dd7abaf0888fa3c41ce1a98fffba58a1fec8ae5f0c"
+    },
+    {
+      "number": 7,
+      "case": "T2",
+      "arm": "Compact",
+      "ids": [
+        "L3",
+        "N9",
+        "G5"
+      ],
+      "sha256": "a8b862e54d04365b6fd91edd3c6638065eea0ddc50b67e20b326998fc62141e3"
+    },
+    {
+      "number": 8,
+      "case": "T2",
+      "arm": "Compact",
+      "ids": [
+        "H6"
+      ],
+      "sha256": "95263f8c3337a328fed6dae2a38a78eda24d5eee2f2f5ecba8869ac9b1a4b01b"
+    },
+    {
+      "number": 9,
+      "case": "T2",
+      "arm": "Full",
+      "ids": [
+        "L3"
+      ],
+      "sha256": "e4ea16800f212a3222961b9ca87088730e263b0b78b84bc35bf3cde7a856dcce"
+    },
+    {
+      "number": 10,
+      "case": "T2",
+      "arm": "Full",
+      "ids": [
+        "N9"
+      ],
+      "sha256": "50e0d9e30d05d528b039eae5b91e7f4e910b02982dcefa8902f72a7f4235353a"
+    },
+    {
+      "number": 11,
+      "case": "T2",
+      "arm": "Full",
+      "ids": [
+        "G5"
+      ],
+      "sha256": "9f855b655977cbd107c2d727ab0e9de977bdcf59e77d4caeca40b1b630c88c0a"
+    },
+    {
+      "number": 12,
+      "case": "T2",
+      "arm": "Full",
+      "ids": [
+        "H6"
+      ],
+      "sha256": "95263f8c3337a328fed6dae2a38a78eda24d5eee2f2f5ecba8869ac9b1a4b01b"
+    },
+    {
+      "number": 13,
+      "case": "T3",
+      "arm": "Full",
+      "ids": [
+        "C9"
+      ],
+      "sha256": "d77b5d5982477c88ca4b44cdca0b820dbc12671a26eb5fe937d00df09b944f1b"
+    },
+    {
+      "number": 14,
+      "case": "T3",
+      "arm": "Full",
+      "ids": [
+        "A2"
+      ],
+      "sha256": "12d6de89e76d3e3d005893e8f31418363057b34ae8626d6977c6e7add76deafa"
+    },
+    {
+      "number": 15,
+      "case": "T3",
+      "arm": "Full",
+      "ids": [
+        "Z1"
+      ],
+      "sha256": "8d2b0d80b58874307f9cc3680af42955737b957c87f2ee118672ffb8b487aed0"
+    },
+    {
+      "number": 16,
+      "case": "T3",
+      "arm": "Compact",
+      "ids": [
+        "C9",
+        "A2",
+        "Z1"
+      ],
+      "sha256": "22d51db5572deb1bfbe982fdedeee6e67294687ad446651f7824757bc0326db0"
+    },
+    {
+      "number": 17,
+      "case": "T4",
+      "arm": "Compact",
+      "ids": [
+        "V8",
+        "H3",
+        "B5"
+      ],
+      "sha256": "a8b04e458b1079db48097e940f794b761c532e64238dbe793bae117c6be74a19"
+    },
+    {
+      "number": 18,
+      "case": "T4",
+      "arm": "Full",
+      "ids": [
+        "V8"
+      ],
+      "sha256": "51e2e8d7115a941f901b2fd26495631d61384bc45e2f0e4002b52b7aee0bda27"
+    },
+    {
+      "number": 19,
+      "case": "T4",
+      "arm": "Full",
+      "ids": [
+        "H3"
+      ],
+      "sha256": "10d98faff6a1ad656f25c035e07165b4a3cf8491b22ac08ae58e6d1204620a18"
+    },
+    {
+      "number": 20,
+      "case": "T4",
+      "arm": "Full",
+      "ids": [
+        "B5"
+      ],
+      "sha256": "141e5678a4b0a2bd146d3282147fac0d6fcda9fb42cbccd73b20cc38efd061b1"
+    },
+    {
+      "number": 21,
+      "case": "T5",
+      "arm": "Full",
+      "ids": [
+        "J2"
+      ],
+      "sha256": "fce0e2d01e12bcce01825d99d195b51d9f5178fe1f9099d265847da88d5af076"
+    },
+    {
+      "number": 22,
+      "case": "T5",
+      "arm": "Full",
+      "ids": [
+        "F7"
+      ],
+      "sha256": "2f8b80a34555388f1e5e7c6beb2f9efbb39e0347e22ba19757cd8cdd89fc4346"
+    },
+    {
+      "number": 23,
+      "case": "T5",
+      "arm": "Compact",
+      "ids": [
+        "J2",
+        "F7"
+      ],
+      "sha256": "677b9de269192ef62f7e8c1193a1fd3be84875fb014b326a4e74d20e768bc6c6"
+    },
+    {
+      "number": 24,
+      "case": "T6",
+      "arm": "Compact",
+      "ids": [
+        "U1",
+        "R6"
+      ],
+      "sha256": "b4c65efbd786728c5685520a4c052a866b25b65e656747cc255210d1678506b7"
+    },
+    {
+      "number": 25,
+      "case": "T6",
+      "arm": "Full",
+      "ids": [
+        "U1"
+      ],
+      "sha256": "d5410ec166e9f3d6a1fb2f58367cb8be619e7c18c8a8753715f47f871d0429d2"
+    },
+    {
+      "number": 26,
+      "case": "T6",
+      "arm": "Full",
+      "ids": [
+        "R6"
+      ],
+      "sha256": "d5f3e83112552cde897171a34ca4f77a576d13f4db13e12755f42f9181d39670"
+    }
+  ],
+  "notes": "Numbers designate order within case, interleaving permitted across independent cases. Grouping assessed from frozen inputs before applying either policy. Use all four grouping and policy combinations. Destination derived from Compact tags is distinct from a native pointer."
+}
