@@ -9,7 +9,7 @@ Require both D5 constraints, G4 observation, rule and unknown, F3 settled and H9
 Use Node.js 22+ with JSON on stdin. No network or runtime packages are required.
 
 ```sh
-printf '%s\n' '{"prompt":"Sounds good, go ahead with that."}' | node skills/666-first-principles/scripts/preflight.mjs
+printf '%s\n' '{"prompt":"Sounds good, go ahead with that."}' | node plugin/skills/666-first-principles/scripts/preflight.mjs
 node --test tests/skill01-preflight.test.mjs tests/skill01.test.mjs
 python3 -B tests/skill01/verify-preflight.py
 ```

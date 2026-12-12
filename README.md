@@ -46,9 +46,23 @@ The example uses prepared scenarios. It demonstrates the interface and keeps cha
 - [First draft, v0.1](docs/history/666-project-v0.1.md) preserves the original definition.
 - [Repository layout decision](docs/decisions/001-repository-layout.md) applies 666 to six possible folder structures.
 
+## Package the ChatGPT plugin
+
+[plugin/](plugin/) is the installable package root. JavaScript is the canonical Preflight implementation. [Rust](experiments/preflight-rust/) and its existing offline archive remain experimental. Skill 01 still runs from instructions alone. Packaging the script does not invoke it or update an installed plugin.
+
+From the repository root, use Python 3.10+ and Node.js 22+. Choose a new ZIP filename on each build.
+
+```sh
+python3 tools/package_plugin.py 666-plugin.zip
+python3 -m zipfile -l 666-plugin.zip
+node --test tests/plugin-package.test.mjs
+```
+
+The [builder](tools/package_plugin.py) includes only the manifest, Skill 01 instructions, schema and JavaScript CLI. The manifest sits at the ZIP root. Add any future resources to both the allowlist and the independent package test. The test checks the extracted CLI directly. See the [Preflight report](tests/skill01/preflight.md) for manual usage and limitations.
+
 ## Run the checks
 
-From the repository root, run the following command with Node.js 22 or later.
+From the repository root, run the following command with Node.js 22 or later and Python 3.10+ for the package test.
 
 ```sh
 node --test tests/*.test.mjs

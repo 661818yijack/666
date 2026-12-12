@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { preflight, validate } from '../../skills/666-first-principles/scripts/preflight.mjs';
+import { preflight, validate } from '../../plugin/skills/666-first-principles/scripts/preflight.mjs';
 
 const load = name => JSON.parse(readFileSync(new URL('../../tests/' + name, import.meta.url)));
 const prior = load('s02/requests.json');

@@ -3,10 +3,10 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { preflight, validate } from '../skills/666-first-principles/scripts/preflight.mjs';
+import { preflight, validate } from '../plugin/skills/666-first-principles/scripts/preflight.mjs';
 
 const requests = JSON.parse(readFileSync(new URL('./s02/requests.json', import.meta.url)));
-const script = fileURLToPath(new URL('../skills/666-first-principles/scripts/preflight.mjs', import.meta.url));
+const script = fileURLToPath(new URL('../plugin/skills/666-first-principles/scripts/preflight.mjs', import.meta.url));
 const empty = { schema_version: '1.0.0', evidence: [], warnings: [] };
 function check(prompt, expected, context = '') {
   const input = Object.freeze({ prompt, context });

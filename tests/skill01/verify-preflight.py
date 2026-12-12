@@ -6,7 +6,7 @@ import subprocess
 from jsonschema import Draft202012Validator
 
 root = Path(__file__).resolve().parents[2]
-skill = root / "skills/666-first-principles"
+skill = root / "plugin/skills/666-first-principles"
 
 
 def load(path):
