@@ -27,3 +27,27 @@ cand['properties']['cost']=s
 transition=obj(parent=s,actions=arr(cand),selectedAction=s,outcomes=arr(identified(out),3,3),selectedOutcome=s,when=s,assumption=s,child=state)
 schema={'$schema':'https://json-schema.org/draft/2020-12/schema','$defs':dict(response=response,state=state,transition=transition,stop=stop), '$ref':'#/$defs/response'}
 Path(__file__).with_name('v1.schema.json').write_text(json.dumps(schema,indent=2)+'\n')
+
+# v2 uses child depth, never a level claimed by the model.
+import copy
+v2=copy.deepcopy(schema)
+defs=v2['$defs']
+def distribution(item,names):
+    item=copy.deepcopy(item)
+    item['properties']['category']=enum(*names)
+    a=arr(item,len(names),len(names))
+    a['allOf']=[dict(contains=dict(properties=dict(category=dict(const=name))),minContains=1,maxContains=1) for name in names]
+    return a
+for key,names,levels in [('early',['Good','Average','Bad'],[1,2,3]),
+                         ('late',['Best','Good','Average','Bad','Worst'],[4,5,6])]:
+    response_at=copy.deepcopy(response)
+    response_at['oneOf'][0]['properties']['outcomes']=distribution(out,names)
+    defs[key]=response_at
+    defs[key+'Transition']=distribution(identified(out),names)
+    defs['transition'].setdefault('oneOf',[]).append(dict(properties=dict(
+        child=dict(properties=dict(level=enum(*levels))),
+        outcomes={'$ref':'#/$defs/'+key+'Transition'})))
+del defs['transition']['properties']['outcomes']
+defs['transition']['properties']['outcomes']={}
+defs['response']=dict(anyOf=[{'$ref':'#/$defs/early'},{'$ref':'#/$defs/late'}])
+Path(__file__).with_name('v2.schema.json').write_text(json.dumps(v2,indent=2)+'\n')

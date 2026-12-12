@@ -1,0 +1,71 @@
+test_absent_commit (__main__.Tests.test_absent_commit) ... ok
+test_boundary (__main__.Tests.test_boundary) ... ok
+test_command (__main__.Tests.test_command) ... ok
+test_empty (__main__.Tests.test_empty) ... ok
+test_limit (__main__.Tests.test_limit) ... ok
+test_non_average (__main__.Tests.test_non_average) ... ok
+test_optional (__main__.Tests.test_optional) ... ok
+test_order (__main__.Tests.test_order) ... ok
+test_recovery (__main__.Tests.test_recovery) ... ok
+test_reject_cycle (__main__.Tests.test_reject_cycle) ... ok
+test_reject_dup (__main__.Tests.test_reject_dup) ... ok
+test_reject_duplicate_category (__main__.Tests.test_reject_duplicate_category) ... ok
+test_reject_empty (__main__.Tests.test_reject_empty) ... ok
+test_reject_high (__main__.Tests.test_reject_high) ... ok
+test_reject_immutable (__main__.Tests.test_reject_immutable) ... ok
+test_reject_jump (__main__.Tests.test_reject_jump) ... ok
+test_reject_mass (__main__.Tests.test_reject_mass) ... ok
+test_reject_minus (__main__.Tests.test_reject_minus) ... ok
+test_reject_missing (__main__.Tests.test_reject_missing) ... ok
+test_reject_optional (__main__.Tests.test_reject_optional) ... ok
+test_reject_seven (__main__.Tests.test_reject_seven) ... ok
+test_reject_stop (__main__.Tests.test_reject_stop) ... ok
+test_reject_target (__main__.Tests.test_reject_target) ... ok
+test_reject_unknown_category (__main__.Tests.test_reject_unknown_category) ... ok
+test_reject_why (__main__.Tests.test_reject_why) ... ok
+test_repair (__main__.Tests.test_repair) ... ok
+test_replay_corruption (__main__.Tests.test_replay_corruption) ... ok
+test_stops (__main__.Tests.test_stops) ... ok
+test_tamper_id (__main__.Tests.test_tamper_id) ... ok
+test_tamper_incoming (__main__.Tests.test_tamper_incoming) ... ok
+test_tamper_level (__main__.Tests.test_tamper_level) ... ok
+test_tamper_parent (__main__.Tests.test_tamper_parent) ... ok
+test_tamper_scenario (__main__.Tests.test_tamper_scenario) ... ok
+test_unknown (__main__.Tests.test_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.218s
+
+OK
+test_L1_duplicate (__main__.Depth.test_L1_duplicate) ... ok
+test_L1_mass (__main__.Depth.test_L1_mass) ... ok
+test_L1_missing (__main__.Depth.test_L1_missing) ... ok
+test_L1_opposite (__main__.Depth.test_L1_opposite) ... ok
+test_L1_valid (__main__.Depth.test_L1_valid) ... ok
+test_L1_wrong (__main__.Depth.test_L1_wrong) ... ok
+test_L3_duplicate (__main__.Depth.test_L3_duplicate) ... ok
+test_L3_mass (__main__.Depth.test_L3_mass) ... ok
+test_L3_missing (__main__.Depth.test_L3_missing) ... ok
+test_L3_opposite (__main__.Depth.test_L3_opposite) ... ok
+test_L3_valid (__main__.Depth.test_L3_valid) ... ok
+test_L3_wrong (__main__.Depth.test_L3_wrong) ... ok
+test_L4_duplicate (__main__.Depth.test_L4_duplicate) ... ok
+test_L4_mass (__main__.Depth.test_L4_mass) ... ok
+test_L4_missing (__main__.Depth.test_L4_missing) ... ok
+test_L4_opposite (__main__.Depth.test_L4_opposite) ... ok
+test_L4_valid (__main__.Depth.test_L4_valid) ... ok
+test_L4_wrong (__main__.Depth.test_L4_wrong) ... ok
+test_L6_duplicate (__main__.Depth.test_L6_duplicate) ... ok
+test_L6_mass (__main__.Depth.test_L6_mass) ... ok
+test_L6_missing (__main__.Depth.test_L6_missing) ... ok
+test_L6_opposite (__main__.Depth.test_L6_opposite) ... ok
+test_L6_valid (__main__.Depth.test_L6_valid) ... ok
+test_L6_wrong (__main__.Depth.test_L6_wrong) ... ok
+test_late_priority (__main__.Depth.test_late_priority) ... ok
+test_offline (__main__.Depth.test_offline) ... ok
+test_ties (__main__.Depth.test_ties) ... ok
+
+----------------------------------------------------------------------
+Ran 27 tests in 0.191s
+
+OK

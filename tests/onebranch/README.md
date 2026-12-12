@@ -33,3 +33,18 @@ input.json holds the frozen question, metadata and root. NN.request and NN.raw c
 Generate the versioned JSON Schema with make_schema.py. Its default entry validates model responses. Named definitions cover state, transition and stop. The reader enforces cross-record constraints. Unknown action estimates require a stop. Unavailable outcome distributions use a typed stop instead of fabricated categories. Optional cost is text. Measured claims are outside this contract. Direction, candidate sequence and the open decision are fixed at the run level. Phase meaning and real-world causality require human inspection.
 
 The verifier reconstructs live selections and state links without calling resolve or run. It shares the schema, source, prompt and serialization helpers. For failed fixture attempts it verifies the recorded failure envelope and hashes rather than separately diagnosing every parser error. A valid replay of a failed run still reports failed.
+
+## Depth-based outcomes · v2
+
+New CLI runs use v2. Existing directories resume with the version stored in input.json. Python callers of run can explicitly set version='v2' for a new directory. The Python default for new directories remains v1 for old callers.
+
+The child level selects the response definition in v2.schema.json. Levels 1–3 require Good, Average and Bad once each. Levels 4–6 require Best, Good, Average, Bad and Worst once each. The transition schema checks the saved child level against the same sets. Action estimates can overlap. Conditional outcomes still sum to 10,000 basis points. Highest probability wins. Ties use Average, Good, Bad at early levels. Later levels retain the old Average, Best, Worst priority and append Good, Bad. As with Worst, blocked Bad outcomes cannot advance phase.
+
+From this directory run:
+
+    python3 -B test_engine.py
+    python3 -B test_depth.py
+    python3 -B replay.py run | cmp - replay.json
+    python3 -B replay.py depth-run | cmp - depth-replay.json
+
+The [test log](depth-tests.log) records 34 original and 27 depth tests. The new [EXP-006 trace](depth-run) used six Work Mode JSON submissions. Each was accepted on its first attempt. The [offline reconstruction](depth-replay.json) covers seven states, twelve actions and 24 outcomes. Selected outcomes were Average, Good, Average, Good, Average, Average. Probabilities are subjective. The [third](depth-run/03.json) and [fourth](depth-run/04.json) transitions show the boundary. The original run and v1 schema remain unchanged.

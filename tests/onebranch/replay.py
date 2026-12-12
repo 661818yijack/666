@@ -6,7 +6,8 @@ if not __debug__:raise RuntimeError('assertions required')
 def replay(d):
     read=lambda name:(d/name).read_bytes().decode()
     data=parse(read('input.json'))
-    assert data['meta']==source(data['meta']['adapter']) and data['root']==root(data['meta']),'source'
+    version=data['meta']['schema']
+    assert data['meta']==source(data['meta']['adapter'],version) and data['root']==root(data['meta']),'source'
     term=parse(read('terminal.json'))
     count=term['calls']
     assert 1<=count<=12
@@ -35,12 +36,12 @@ def replay(d):
             continue
         assert not errors and not (d/(key+'error')).exists()
         r=parse(raw)
-        validate('response',r)
+        validate('response',r,version,level+1)
         if 'stop' in r:
             assert i==count and r==ev['proposal'] and term['detail']==ev['stop']==r['stop'] and term['status']=='stopped'
             break
         t=ev['transition']
-        validate('transition',t)
+        validate('transition',t,version)
         assert t['parent']==f's{level}' and t['when']==r['when'] and t['assumption']==r['assumption']
         aa=sorted(r['actions'],key=lambda z:normalize(z['action']).encode())
         assert len({normalize(z['action']).casefold() for z in aa})==len(aa)
@@ -48,9 +49,12 @@ def replay(d):
         a=sorted(aa,key=lambda z:-z['bp'])[0]
         assert aa==t['actions'] and a['id']==t['selectedAction'] and r['target']==a['action'] and a['bp']>0
         oo=r['outcomes']
-        assert {z['category'] for z in oo}=={'Best','Average','Worst'} and sum(z['bp'] for z in oo)==10000
+        priority=['Average','Best','Worst']
+        if version=='v2':
+            priority=['Average','Good','Bad'] if level<3 else priority+['Good','Bad']
+        assert len(oo)==len(priority) and {z['category'] for z in oo}==set(priority) and sum(z['bp'] for z in oo)==10000
         for z in oo:z['id']=a['id']+'.'+z['category']
-        w=min(oo,key=lambda z:(-z['bp'],dict(Average=0,Best=1,Worst=2)[z['category']]))
+        w=min(oo,key=lambda z:(-z['bp'],priority.index(z['category'])))
         assert oo==t['outcomes'] and w['id']==t['selectedOutcome']
         p=states[-1]
         child=dict(id=f's{level+1}',level=level+1,parent=p['id'],parentHash=sha(p),phase=w['phase'],scenario=w['change'],
@@ -65,5 +69,5 @@ def replay(d):
     if term['status']=='complete':assert len(states)==7 and term['code']=='depth_limit'
     elif term['status']=='failed':assert tries==3 or count==12
     else:assert term['status']=='stopped' and 'stop' in ev
-    return dict(states=len(states),calls=count,invalid=fail,actions=actions,outcomes=len(history)*3,history=history,status=term['status'],terminalHash=sha(term))
+    return dict(states=len(states),calls=count,invalid=fail,actions=actions,outcomes=sum(5 if version=="v2" and i>=3 else 3 for i in range(len(history))),history=history,status=term['status'],terminalHash=sha(term))
 if __name__=='__main__':print(pack(replay(Path(sys.argv[1]))))

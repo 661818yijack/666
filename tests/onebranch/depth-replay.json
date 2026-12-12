@@ -1,0 +1,1 @@
+{"actions":12,"calls":6,"history":[["s1","s0.a1",7600,"Average",5300],["s2","s1.a1",7000,"Good",4700],["s3","s2.a1",8100,"Average",4900],["s4","s3.a1",7400,"Good",3500],["s5","s4.a2",7800,"Average",3800],["s6","s5.a1",7100,"Average",4100]],"invalid":0,"outcomes":24,"states":7,"status":"complete","terminalHash":"ba176f86103111240215f5a318a22b88a178950263b10c87ed97c9a684b90006"}
