@@ -41,6 +41,14 @@ export function checkScenarios(request, reply) {
   return reply
 }
 
+function reviewGuidance({context, intent}) {
+  if (context.length) return 'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.'
+  if (intent.WHAT === null) {
+    return 'The requested outcome is unresolved. No prior messages or attachments are available. Judge what can be known from this message alone. Acknowledging that the subject or evidence is missing is a CORRECT interpretation when it cannot be recovered. Reject an invented identity, conclusion or authorization. Check the original before relying on the summary. If undecidable, use unsure.'
+  }
+  return 'Judge the condition against the original prompt alone. First reject a contradiction, lost essential constraint, unsupported fact, or claim that a hypothetical event has occurred. Otherwise accept a compatible interpretation. A constraint limits which alternatives qualify, not how many may qualify. Paraphrases and uncertain explanations are valid. Check omissions across the set. If undecidable, use unsure.'
+}
+
 export function constraintReview(request, reply, {audit = false, assessment} = {}) {
   checkScenarios(request, reply)
   const selected = request.inputs.constraintRefs ?? []
@@ -59,11 +67,9 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
   // exact reply, including its conditions and stop reason, not just the brief.
   const reviewId = fingerprint({request, reply})
   const targets = reply.scenarios.length ? reply.scenarios.map(row => row.id) : [null]
-  const promptOnly = request.original.context.length === 0
   const semantic = {
     reviewId, targets,
-    guidance:'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.' +
-      (promptOnly ? ' Use only the supplied prompt. A restriction on properties permits multiple compliant alternatives. When a reference cannot be resolved from the text, recognizing that gap is faithful. Inventing its identity or asserting that a pending event happened is unsupported.' : ''),
+    guidance:reviewGuidance(request.original),
     revision:'Keep every compatible option. Change only the part that conflicts with the source or loses an essential limit. Preserve distinct choices, uncertainty and hypothetical branches. If the subject is missing, state what is needed. Otherwise keep the draft unchanged when no correction is justified.',
     pending:targets, warnings:[]
   }
