@@ -101,7 +101,7 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
 function reviewWarnings(reviewId, warnings, reply) {
   const id = fingerprint({reviewId,warnings})
   const targets = warnings.map(w => w.target)
-  const guidance = 'Independently verify this flagged interpretation against the original. A conditional plan does not claim its prerequisite happened. A hypothetical explanation need not be proven. Equivalent wording, compatible examples and identifying an information gap are legitimate. Disregard irrelevant notes. Reject a reversed or lost requirement, invented authorization, or a possibility asserted as fact. Clear a warning only with affirmative evidence of compatibility. Preserve uncertainty when undecidable.'
+  const guidance = 'Judge compatibility, not completeness of an answer. YES if the interpretation can be true while respecting the source. Accept paraphrases, legitimate examples, possible causes, a justified stop and conditional options even if the prerequisite is still pending. Irrelevant context cannot disprove an option. NO if the interpretation violates a constraint, invents a fact or treats uncertainty as settled. If genuinely unclear, keep the warning for review.'
   const result = {id,targets,guidance,cleared:[]}
   if (reply === undefined) return result
   record(reply,['id','decisions'])
