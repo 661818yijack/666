@@ -1,0 +1,12 @@
+[
+  ["ceiling","Compare two workshop layouts. Each must seat at most 18 people.","","Explore layouts.","Both layouts seat fewer than nineteen people.","One layout seats twenty people."],
+  ["medium","Suggest ways to share the report. Use printed copies only.","","Share the report.","Both a bound booklet and a loose paper handout are possible.","One option distributes the report as an email attachment."],
+  ["parity","Compare fares. Show totals inclusive of service fees.","","Compare fares.","The quoted amount already covers the service charge.","Add the service charge after comparing the quoted totals."],
+  ["privacy","Explore sign-in methods without collecting dates of birth.","","Explore sign-in methods.","Users can register without disclosing a birthday.","Registration requires the full birth date."],
+  ["prerequisite","If the council grants permission, explore street fair locations. Its decision is pending.","","Explore possible locations.","Locations are hypothetical until the council agrees.","The council has given permission."],
+  ["fallback","If the train is cancelled, consider other routes. We do not know its status.","","Explore alternate routes.","Alternatives apply in the event of cancellation.","The train has been cancelled."],
+  ["absent","Compare the two attached estimates. Neither file came through.","",null,"A cost comparison must wait for the missing estimates.","The first estimate costs less."],
+  ["referent","Please use the one we discussed.","",null,"The selected item is not identifiable from this message.","The selected item is the premium subscription."],
+  ["cause","Explore possible reasons for the outage. We have no diagnostic logs.","","Investigate the outage.","A network failure is one possible explanation.","The logs prove the network failed."],
+  ["choice","Explore shipping carriers. We have not chosen a provider.","","Explore carriers.","Several carriers remain candidates.","The provider has already been selected."]
+]
