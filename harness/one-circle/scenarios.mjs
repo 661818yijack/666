@@ -71,7 +71,7 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
     pending:targets, warnings:[]
   }
   if (assessment !== undefined) {
-    record(assessment,['reviewId','findings'])
+    record(assessment,['reviewId','findings'],['recheck'])
     assert(assessment.reviewId === reviewId,'stale constraint assessment')
     group(assessment.findings,0,targets.length,'findings')
     const seen = new Set()
@@ -85,6 +85,36 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
     }
     semantic.pending = targets.filter(target => !seen.has(target))
     semantic.findings = assessment.findings
+    if (semantic.warnings.length) {
+      semantic.recheck = reviewWarnings(reviewId, semantic.warnings, assessment.recheck)
+      const cleared = new Set(semantic.recheck.cleared)
+      semantic.warnings = semantic.warnings.filter(w => !cleared.has(w.target))
+    } else {
+      assert(assessment.recheck === undefined, 'no warnings to review')
+    }
   }
   return {...review,semantic}
+}
+
+// Optional second opinion. Only an explicit, current, target-specific clearance
+// can retire a warning. The initial finding remains available for inspection.
+function reviewWarnings(reviewId, warnings, reply) {
+  const id = fingerprint({reviewId,warnings})
+  const targets = warnings.map(w => w.target)
+  const guidance = 'Independently verify this flagged interpretation against the original. A conditional plan does not claim its prerequisite happened. A hypothetical explanation need not be proven. Equivalent wording, compatible examples and identifying an information gap are legitimate. Disregard irrelevant notes. Reject a reversed or lost requirement, invented authorization, or a possibility asserted as fact. Clear a warning only with affirmative evidence of compatibility. Preserve uncertainty when undecidable.'
+  const result = {id,targets,guidance,cleared:[]}
+  if (reply === undefined) return result
+  record(reply,['id','decisions'])
+  assert(reply.id === id,'stale warning review')
+  group(reply.decisions,0,targets.length,'warning decisions')
+  const seen = new Set()
+  for (const decision of reply.decisions) {
+    record(decision,['target','verdict','reason'])
+    assert(targets.includes(decision.target) && !seen.has(decision.target),'invalid or repeated warning target')
+    seen.add(decision.target)
+    assert(['consistent','uphold','unsure'].includes(decision.verdict),'invalid warning decision')
+    line(decision.reason,'warning decision reason')
+    if (decision.verdict === 'consistent') result.cleared.push(decision.target)
+  }
+  return {...result,decisions:reply.decisions}
 }
