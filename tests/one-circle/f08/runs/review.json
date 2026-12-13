@@ -1,0 +1,19 @@
+{
+  "run": "6c78c76e-7fcd-4801-a8f9-736bde8e2b20",
+  "commit": "dbfdba4c3fb01587ffb7b8b32a1183a49e19cc5b",
+  "tree": "9330322070d9ee44627ebbc605f8c968d09cbfae",
+  "mode": "review",
+  "split": "validation",
+  "model": "04a43a22e8d2003deda5acc262f68ec1005fa76c735a9962a8c77042a74a7d19",
+  "settings": {
+    "threads": 3,
+    "sequences": 12,
+    "contextSize": 1024,
+    "limit": 36,
+    "temperature": 0,
+    "seed": 42
+  },
+  "parent": "5dce6157f1bd0a01e4492dc41b66399ba828738a0cd5ed97773f3335603101c8",
+  "log": "575d58a344c9e905bb600d543465c30d806ec200ee001e41004350a254a520ad",
+  "output": "b66bcb17ed59c0d3e672293765ec48b1536665994396e1d85ed744f6fb1d8fb7"
+}
