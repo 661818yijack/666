@@ -1,0 +1,14 @@
+[
+["maps","Compare ways to distribute trail maps.","No visitor may need a phone.","Explore map distribution."],
+["lab","If the lab reopens, compare workshop formats.","Reopening is still pending.","Explore workshop formats."],
+["lights","Why did the lights go out?","No diagnosis has been confirmed.","Explore possible causes."],
+["print","Compare print layouts.","The committee chose A5 paper. Orientation is open.","Compare page layouts."],
+["referent","Proceed with the other one.","",null],
+["garden","Explore garden watering systems. Only rainwater may be used.","","Compare watering systems."],
+["classes","Compare ways to schedule tutoring.","Both classes share a total of three tutor hours per week.","Compare schedules."],
+["music","Compare ways to hear the concert recording.","Either streaming or download is allowed. No preference yet.","Explore playback."],
+["copy","Compare ways to back up the collection.","All copies must remain inside the building.","Compare backup designs."],
+["grant","If a grant is awarded, explore exhibits for the foyer.","The application is awaiting a decision.","Explore exhibit formats."],
+["choice","Use the version we discussed.","",null],
+["sign","Compare sign designs. Both English and Malay are required on every sign.","The wall is white.","Explore sign designs."]
+]
