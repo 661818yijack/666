@@ -44,9 +44,9 @@ export function checkScenarios(request, reply) {
 function reviewGuidance({context, intent}) {
   if (context.length) return 'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.'
   if (intent.WHAT === null) {
-    return 'Assess fidelity, not whether the request can be completed. The original message is the only evidence. If necessary information is absent, a candidate that says it is missing or cannot be identified is faithful: accept it. A candidate that supplies unsupported specifics or assumes approval is unfaithful: flag it. Judge meaning, not wording. If undecidable, use unsure.'
+    return 'Evidence check: the user message has no supporting context and Step 01 could not recover a specific target. Check the original message. If the target is still unknown, accepting that uncertainty is the faithful response. Mark a reading consistent when it correctly identifies the information gap. Mark a reading inconsistent if it guesses what the user meant, chose or authorized. Leave genuine doubt unresolved.'
   }
-  return 'Check the candidate against the original message. Would following the candidate break a requirement or assume an unverified fact? Reject that reading. Keep conditions conditional. Accept different ways to satisfy the same requirement, including paraphrases and compatible examples. Multiple options may all meet a single restriction. Check omissions across the set. If undecidable, use unsure.'
+  return 'Judge the condition against the original prompt alone. Reject a contradiction, a lost essential constraint, an invented fact or an assertion that a pending event actually happened. Accept compatible possibilities and equivalent wording. A requirement on the properties of each option does not limit the number of qualifying options. Keep uncertainty open. If undecidable, use unsure.'
 }
 
 export function constraintReview(request, reply, {audit = false, assessment} = {}) {
