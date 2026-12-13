@@ -39,10 +39,10 @@ export function question({source,draft},mode,prior) {
   const input={source,step2:draft,constraintAudit:true}
   const {semantic}=run(input).constraintReview
   let guidance=semantic.guidance
-  if(mode==='review') {
+  if(mode==='review'||mode==='confirm') {
     const findings=[{target:'s1',verdict:'conflict',reason:prior}]
     const reviewed=run({...input,constraintAssessment:{reviewId:semantic.reviewId,findings}})
-    guidance=reviewed.constraintReview.semantic.recheck.guidance
+    guidance=reviewed.constraintReview.semantic.recheck[mode==='confirm'?'confirmation':'guidance']
   }
   return guidance+'\nIs the candidate interpretation consistent with the source? Decide whether the condition is faithful, independent of citations. Answer YES or NO followed by one short reason.\n'+JSON.stringify({source,scenarios:draft.scenarios})
 }
@@ -63,7 +63,7 @@ export function verify(prefix,split,mode,base) {
   assert.equal(summary.commit,meta.commit)
   assert.equal(summary.noResult.length+summary.skipped.length+summary.notStarted.length,0)
   const statuses=new Map(summary.finished.map(x=>[x.id,x.status]))
-  const expected=new Map(inputs(split).filter(t=>!base||classify(base.grades.get(t.key))==='no').map(t=>[t.key,t]))
+  const expected=new Map(inputs(split).filter(t=>!base||classify(base.grades.get(t.key))===(mode==='confirm'?'yes':'no')).map(t=>[t.key,t]))
   assert.equal(statuses.size,expected.size)
   const grades=new Map()
   for(const line of raw.toString().trim().split('\n')) {

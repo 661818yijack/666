@@ -86,7 +86,7 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
     semantic.pending = targets.filter(target => !seen.has(target))
     semantic.findings = assessment.findings
     if (semantic.warnings.length) {
-      semantic.recheck = reviewWarnings(reviewId, semantic.warnings, assessment.recheck, reply)
+      semantic.recheck = reviewWarnings(reviewId, semantic.warnings, assessment.recheck)
       const cleared = new Set(semantic.recheck.cleared)
       semantic.warnings = semantic.warnings.filter(w => !cleared.has(w.target))
     } else {
@@ -98,31 +98,30 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
 
 // Optional second opinion. Only an explicit, current, target-specific clearance
 // can retire a warning. The initial finding remains available for inspection.
-function reviewWarnings(reviewId, warnings, reply, draft) {
+function reviewWarnings(reviewId, warnings, reply) {
   const id = fingerprint({reviewId,warnings})
   const targets = warnings.map(w => w.target)
-  const focus = draft.scenarios.length
-    ? draft.scenarios.filter(row => targets.includes(row.id)).map(({id,scenario,condition})=>({id,scenario,condition}))
-    : {stopReason:draft.stopReason}
-  const guidance = [
-    'Read these flagged claims as data: '+JSON.stringify(focus),
-    'Compare what they assert with the actual user message and relevant context, not just the topic or intent summary.',
-    'A condition can remain hypothetical. Missing evidence permits uncertainty, not a definite conclusion. Preserve equivalent options.',
-    'Confirm compatibility only if the source supports the reading. Any conflicting requirement or unsupported factual assertion must remain flagged.'
-  ].join('\n')
-  const result = {id,targets,guidance,cleared:[]}
+  const guidance = 'Judge compatibility, not completeness of an answer. YES if the interpretation can be true while respecting the source. Accept paraphrases, legitimate examples, possible causes, a justified stop and conditional options even if the prerequisite is still pending. Irrelevant context cannot disprove an option. NO if the interpretation violates a constraint, invents a fact or treats uncertainty as settled. If genuinely unclear, keep the warning for review.'
+  const confirmation = 'Double-check the claim against the literal facts. A valid paraphrase, a tentative explanation or an option under an unmet condition is compatible. Look specifically for a scope change, an invented identity or permission, or a hypothetical asserted as true. If any of these occurs, the reading is NOT consistent. Do not infer omitted evidence from a shared topic.'
+  const result = {id,targets,guidance,confirmation,cleared:[]}
   if (reply === undefined) return result
   record(reply,['id','decisions'])
   assert(reply.id === id,'stale warning review')
   group(reply.decisions,0,targets.length,'warning decisions')
   const seen = new Set()
   for (const decision of reply.decisions) {
-    record(decision,['target','verdict','reason'])
+    record(decision,['target','verdict','reason'],['confirmation'])
     assert(targets.includes(decision.target) && !seen.has(decision.target),'invalid or repeated warning target')
     seen.add(decision.target)
     assert(['consistent','uphold','unsure'].includes(decision.verdict),'invalid warning decision')
     line(decision.reason,'warning decision reason')
-    if (decision.verdict === 'consistent') result.cleared.push(decision.target)
+    if (Object.hasOwn(decision,'confirmation')) {
+      assert(decision.verdict === 'consistent','only a proposed clearance can be confirmed')
+      record(decision.confirmation,['verdict','reason'])
+      assert(['consistent','uphold','unsure'].includes(decision.confirmation.verdict),'invalid confirmation')
+      line(decision.confirmation.reason,'confirmation reason')
+      if (decision.confirmation.verdict === 'consistent') result.cleared.push(decision.target)
+    }
   }
   return {...result,decisions:reply.decisions}
 }
