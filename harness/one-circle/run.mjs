@@ -27,7 +27,7 @@ export function parseRun(raw) {
 // Recompute the first circle in order from the full supplied input and replies.
 // Nothing here calls a model, executes a suggested action, or opens a new circle.
 export function run(input) {
-  record(input, ['source'], ['constraintRefs','thresholdBp', 'step2', 'step3', 'step5', 'step6'])
+  record(input, ['source'], ['constraintAssessment','constraintAudit','constraintRefs','thresholdBp', 'step2', 'step3', 'step5', 'step6'])
   const original = source(input.source)
   if (Object.hasOwn(input,'thresholdBp')) bp(input.thresholdBp,'threshold')
   const stages = {}
@@ -38,13 +38,15 @@ export function run(input) {
     assert(keys.every(key => !Object.hasOwn(input,key)), 'reply supplied before step ' + step + ' was cleared')
   const skip = (reason) => ({status:'skipped', reason})
   const done = () => ({status:'review_required', decision:'open', original, stages,...advice()})
+  const {constraintAudit:audit = false, constraintAssessment:assessment} = input
+  assert(typeof audit === 'boolean','constraintAudit must be boolean')
   const q2 = constraintBrief(original,input.constraintRefs)
   if (!Object.hasOwn(input,'step2')) {
-    rejectsLater(2,'step3','step5','step6')
+    rejectsLater(2,'constraintAssessment','step3','step5','step6')
     return missing(2,q2)
   }
   const s2 = input.step2
-  review = constraintReview(q2,s2)
+  review = constraintReview(q2,s2,{audit,assessment})
   stages[2] = s2
   if (!s2.scenarios.length) {
     rejectsLater(2,'step3','step5','step6')

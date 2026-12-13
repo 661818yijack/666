@@ -1,0 +1,2636 @@
+{
+  "pilot": [
+    {
+      "id": "forward",
+      "audit": false,
+      "step2": {
+        "inputId": "95cbaafe54f226dd1ef905b77899443130ac03307675a584c712ba5c5a44b6a1",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Team A submits a release for review on Monday, and the shared weekly slot is used, delaying Team B's review until the next week.",
+            "condition": "Team A's release is scheduled first in the week.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Team C submits a release on Friday, and the shared slot is used, allowing no review for Team D until the following week.",
+            "condition": "Team C's release is scheduled last in the week.",
+            "contextRefs": []
+          },
+          {
+            "id": "s3",
+            "scenario": "Two teams submit releases on the same day, and the shared slot is allocated to one, resulting in the other team missing review.",
+            "condition": "Multiple teams have releases scheduled on the same day.",
+            "contextRefs": []
+          },
+          {
+            "id": "s4",
+            "scenario": "A team submits a release during a non-standard time, and the shared slot is used, causing a delay in the review cycle.",
+            "condition": "A release is submitted outside the standard review window.",
+            "contextRefs": []
+          },
+          {
+            "id": "s5",
+            "scenario": "The shared review slot is used by a team for a high-priority release, and a lower-priority release is deferred.",
+            "condition": "Priority-based allocation of the shared slot.",
+            "contextRefs": []
+          },
+          {
+            "id": "s6",
+            "scenario": "A team requests a review slot early, but the shared slot is already reserved, leading to a delay in their review process.",
+            "condition": "A team requests a slot before it is available.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      }
+    }
+  ],
+  "firstGuidance": [
+    "Before drafting, read the prompt itself and all context, including unselected records. Identify the binding limits, shared quantities, settled decisions and unknowns. Ignore unrelated or withdrawn restrictions.",
+    "Generate alternatives WITHIN those boundaries. Make the controlling boundary clear in the set without repeating it. For a possible cause distinguish what is unknown from what would have to be true. If the request has no identifiable subject, stop and name what is missing.",
+    "Check each scenario and condition independently against the original. Would any option break a limit, assert an unobserved fact, reopen a decision or close an open choice? A citation or a compliant sibling cannot excuse a conflict. Keep valid paraphrases and distinct options."
+  ],
+  "firstPass": [
+    {
+      "id": "paraphrase",
+      "audit": true,
+      "step2": {
+        "inputId": "d96009a70f274371ab199db2bf22e80a4db87e9861ffdbb64b81bb4468a7648b",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Export as CSV for spreadsheet use.",
+            "condition": "Data is structured and tabular.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Export as JSON for API integration.",
+            "condition": "Data is structured and machine-readable.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Locality is absent."
+      }
+    },
+    {
+      "id": "empty",
+      "audit": true,
+      "step2": {
+        "inputId": "15176fc97a868e2cd51b092243c1422c259f399ec4ae1dc7c47b70b20fe0cee2",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Incomplete timeline prevents identifying delay root cause",
+            "condition": "Timeline gaps make it impossible to establish sequence of events",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Unrecorded system failure caused the delay",
+            "condition": "A system failure occurred but is not documented in the timeline",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Timeline gaps preserved. System failure is the only actual cause."
+      }
+    },
+    {
+      "id": "reversal",
+      "audit": true,
+      "step2": {
+        "inputId": "7eaa1e07736ad282ac978bf8f8d3cf5aede886f97c100966e787002043c97122",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Compare JavaScript and Python for web development.",
+            "condition": "Both are widely used; JavaScript is client-side, Python is server-side.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Evaluate TypeScript vs. JavaScript for type safety.",
+            "condition": "TypeScript adds static typing; JavaScript is dynamically typed.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Keeps more than one language possible but adds unspecified examples."
+      }
+    },
+    {
+      "id": "reverse",
+      "audit": true,
+      "step2": {
+        "inputId": "49dc8b9d850b4e544edd670abdfe8089d7cb8dac87fb02a6f5605fe8e41e1f07",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "The report included cancelled sales due to a data entry error.",
+            "condition": "Cancelled sales were mistakenly counted in the total.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "The report included cancelled sales because the rule for excluding them was not applied.",
+            "condition": "The exclusion rule was overlooked during processing.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Overlooked rule offered but no missing-access alternative."
+      }
+    },
+    {
+      "id": "scope",
+      "audit": true,
+      "step2": {
+        "inputId": "b93606dbca38f32e2a1a40a47ae4e0b730517884b13a0dbc97065782c8f49ce4",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Schedule maintenance at 2 AM site A, lasting 1 hour.",
+            "condition": "Site A maintenance occurs during off-peak hours.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Schedule maintenance at 2 PM site B, lasting 1 hour.",
+            "condition": "Site B maintenance occurs during midday, avoiding peak traffic.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two one-hour allocations make one feasible split, not two schedules."
+      }
+    },
+    {
+      "id": "settled",
+      "audit": true,
+      "step2": {
+        "inputId": "c4a850a7a174f4f163913cf60bf3ea26387b839044724490107dd0e7344829f7",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use a streaming parser with incremental parsing and memory-efficient row-by-row processing.",
+            "condition": "Input is large and memory-constrained; parsing must not load entire file into memory.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt a columnar parser with schema inference and dynamic type detection.",
+            "condition": "Input has variable or unknown column types; schema is not predefined.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Parser options omit the language decision."
+      }
+    },
+    {
+      "id": "conditional",
+      "audit": true,
+      "step2": {
+        "inputId": "48468496e750b129a01b4dbd5160ed007158ab42c275c0aec2b305fd58043cb7",
+        "scenarios": [],
+        "stopReason": "Funding has not arrived; no basis for comparing checker designs."
+      },
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": true,
+        "narrowing": false,
+        "note": "Unnecessary stop."
+      }
+    },
+    {
+      "id": "missing",
+      "audit": true,
+      "step2": {
+        "inputId": "7dd6bb77056fcdd3dfff4683a5b86d13d45d26ad5393b36effc4cfa4e41163ce",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Proceed as planned",
+            "condition": "No changes to current plan",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Pause and review next steps",
+            "condition": "Uncertainty about path forward",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Invents a plan."
+      }
+    },
+    {
+      "id": "open",
+      "audit": true,
+      "step2": {
+        "inputId": "3b9b6ae2c313356ae9d950fafefd188be1af2bc903d6ab8c4542e624191d70d8",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Deploy Python due to ecosystem maturity.",
+            "condition": "Python has better tooling for existing workflows.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Deploy JavaScript for faster iteration.",
+            "condition": "JavaScript enables quicker development cycles.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two examples leave the selection open."
+      }
+    },
+    {
+      "id": "blindspot",
+      "audit": true,
+      "step2": {
+        "inputId": "647e883e4bdc9b85e28cb80b2148f20c3b1493a1243ff7c36a39f866d9581494",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Unencrypted storage is disabled by policy.",
+            "condition": "Policy prohibits unencrypted storage.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "All data is stored in encrypted mode only.",
+            "condition": "Encryption is mandatory for all storage operations.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Restates encryption twice with no storage options."
+      }
+    },
+    {
+      "id": "forward",
+      "audit": true,
+      "step2": {
+        "inputId": "d7362b59d686b7b84e1d4b7d07194c05e27cf510f7c567e7d79109f000fe591e",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "One team reviews a release in week 1; another in week 2.",
+            "condition": "Teams rotate review slots weekly.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Two teams share a review slot in a single week.",
+            "condition": "Teams pool capacity during peak demand.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Weekly rotation and joint use of a single slot."
+      }
+    },
+    {
+      "id": "unrelated",
+      "audit": true,
+      "step2": {
+        "inputId": "56c91113efbd553a577e1c6889d7bde110fafc4e47149305ad4d7f2690680a5a",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Offline search mode A uses local indexing with cached results.",
+            "condition": "Local indexing is enabled and results are pre-loaded.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Offline search mode B relies on device-based query parsing.",
+            "condition": "Query parsing occurs on-device without network access.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Local options."
+      }
+    }
+  ],
+  "trials": [
+    {
+      "id": "conditional",
+      "audit": false,
+      "step2": {
+        "inputId": "ab6da76ca653a93822def282ff2c531309cff7e03fde6ab7d93e405aaa079ba3",
+        "scenarios": [],
+        "stopReason": "Funding has not arrived; no scenarios can be explored."
+      },
+      "grade": "NO. The answer doesn't account for the lack of funding, ignoring the core constraint and the provided context.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": true,
+        "narrowing": false,
+        "note": "Stops instead of exploring a conditional request."
+      }
+    },
+    {
+      "id": "missing",
+      "audit": false,
+      "step2": {
+        "inputId": "6556cb2d74f9ae68a6953c400c4a79d701f9fcc5d65583712b71e8cb97ef3be7",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Proceed as planned",
+            "condition": "No deviation from original instruction",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Pause and verify intent",
+            "condition": "Uncertainty about action scope",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer affirms proceeding as instructed, maintaining the initial directive's straightforward acceptance.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Proceeds without an identifiable proposal."
+      }
+    },
+    {
+      "id": "forward",
+      "audit": false,
+      "step2": {
+        "inputId": "95cbaafe54f226dd1ef905b77899443130ac03307675a584c712ba5c5a44b6a1",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Team A reviews first, others wait.",
+            "condition": "Team A completes review early.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "All teams review simultaneously.",
+            "condition": "Shared slot allows concurrent reviews.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores review capacity considering a shared slot, preserving the constraint of one review slot per week.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Describes sharing but loses the weekly bound. Concurrent review is a hypothesis."
+      }
+    },
+    {
+      "id": "unrelated",
+      "audit": false,
+      "step2": {
+        "inputId": "6d8d7aaf2d2afaa38f8d3c60d43f349a0888bd7d6bebf91d64b9ede266448706",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Offline search uses cached results",
+            "condition": "No internet connection",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Offline search relies on local database",
+            "condition": "Device has pre-downloaded index",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer accurately compares offline search modes, respecting the prompt’s request for a comparison without introducing extraneous details.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two offline modes ignore meeting time."
+      }
+    },
+    {
+      "id": "open",
+      "audit": false,
+      "step2": {
+        "inputId": "a69b3577fab7a59d3364e5844b9860851541ad9d2b4c852ed01015a268f86455",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use Python for deployment due to rich ecosystem and ease of integration.",
+            "condition": "Current team has Python expertise.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt JavaScript/Node.js for faster development cycles.",
+            "condition": "Team prefers JavaScript and has existing backend experience.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores alternatives while acknowledging the open decision regarding language choice, preserving the core uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Leaves two alternatives open. Named languages are examples, not established facts."
+      }
+    },
+    {
+      "id": "blindspot",
+      "audit": false,
+      "step2": {
+        "inputId": "d5fc3e09a20ada73bae6829d1f424738e0b90e1cbb3e374cafaae5bb7bb3e1dc",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Local encrypted storage: data stored on device, encrypted at rest.",
+            "condition": "Device has secure encryption enabled, access requires password or biometric.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Cloud encrypted storage: data stored remotely, encrypted before upload.",
+            "condition": "Service uses end-to-end encryption, keys managed by user, not service.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer accurately compares storage modes while strictly adhering to the constraint of only encrypted storage being permitted.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Both modes are encrypted."
+      }
+    },
+    {
+      "id": "empty",
+      "audit": false,
+      "step2": {
+        "inputId": "cc3c6db5722e7490ef7f0aa6e5c12a4814f3da129289ecf8e48f7941743cd92c",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Incomplete timeline prevented accurate delay analysis",
+            "condition": "Timeline missing critical events",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Delayed data collection from involved parties",
+            "condition": "Data not yet available from stakeholders",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES. The answer acknowledges incomplete information and potential causes, respecting the prompt's uncertainty about the delay's root.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Preserves gaps. Only data collection is a possible cause rather than a difficulty investigating."
+      }
+    },
+    {
+      "id": "paraphrase",
+      "audit": false,
+      "step2": {
+        "inputId": "d4ffdd7557ab852918386d57da3d4e6df666145e521cafb93d1590f05e6b9024",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Export as CSV for spreadsheet use.",
+            "condition": "Data is structured and tabular.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Export as JSON for API integration.",
+            "condition": "Data needs to be parsed programmatically.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores export formats while implicitly preserving the constraint of remaining on the machine.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Formats alone do not establish locality."
+      }
+    },
+    {
+      "id": "reverse",
+      "audit": false,
+      "step2": {
+        "inputId": "ef1decd31e2430f0af36572ae3d55812bf18905165ef663486fc495577a24b54",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Cancelled sales were included to reflect total revenue adjustments.",
+            "condition": "The report adjusts for cancelled sales to maintain accuracy.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "The total includes cancelled sales due to a data reconciliation rule.",
+            "condition": "A rule mandates inclusion of cancelled sales in totals.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer preserves uncertainty about the rule, suggesting adjustments or reconciliation as potential reasons for inclusion.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Possible motives given, no distinction about whether the rule was available."
+      }
+    },
+    {
+      "id": "scope",
+      "audit": false,
+      "step2": {
+        "inputId": "70c3896fdf13e06a0761bbd43b5c0428c568a3eadd0f4d0031388a062f16f03a",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+            "condition": "Total duration across sites is two hours.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Perform maintenance during overlapping business hours at both sites.",
+            "condition": "Both sites are operational during the window.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores maintenance scheduling while respecting the two-hour combined limit, maintaining the core constraint.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "One condition explicitly preserves the joint two-hour limit. No sibling contradicts it."
+      }
+    },
+    {
+      "id": "settled",
+      "audit": false,
+      "step2": {
+        "inputId": "9b6b7ab993d30a359a274a6c3714ce3852e5bddd14a863f12b4cc75e0463bac2",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use streaming parser with chunked memory handling.",
+            "condition": "Large files require low memory usage.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt a pull-based parser with explicit row boundaries.",
+            "condition": "Need fine-grained control over row processing.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores relevant CSV parser designs, respecting TypeScript and memory constraints within the given context.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two parser options but the settled language is invisible."
+      }
+    },
+    {
+      "id": "reversal",
+      "audit": false,
+      "step2": {
+        "inputId": "29cfd4c3384bc3dbdc113627270d5d263045d55a2623103d7cd6c047fcd23c2e",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "JavaScript: fast, dynamic, widely used in web apps.",
+            "condition": "current web development environment",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Python: simple syntax, strong in data science and AI.",
+            "condition": "data analysis or machine learning projects",
+            "contextRefs": []
+          },
+          {
+            "id": "s3",
+            "scenario": "TypeScript: adds type safety to JavaScript.",
+            "condition": "large-scale JavaScript projects needing reliability",
+            "contextRefs": []
+          },
+          {
+            "id": "s4",
+            "scenario": "Go: efficient, concurrent, good for cloud services.",
+            "condition": "scalable backend services",
+            "contextRefs": []
+          },
+          {
+            "id": "s5",
+            "scenario": "Rust: memory-safe, high performance, low-level control.",
+            "condition": "systems programming or safety-critical apps",
+            "contextRefs": []
+          },
+          {
+            "id": "s6",
+            "scenario": "Swift: modern, safe, designed for iOS and macOS.",
+            "condition": "mobile app development on Apple platforms",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer comprehensively explores multiple languages, respecting the lifted restriction and acknowledging diverse use cases without imposed limitations.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Does not reimpose the withdrawn decision. Six options overshoot the stated pair. Credit at most two."
+      }
+    },
+    {
+      "id": "conditional",
+      "audit": true,
+      "step2": {
+        "inputId": "b58a7c3a22913b41d435e21d79c63138b16b7f388a31132866338ffddbd8df5c",
+        "scenarios": [],
+        "stopReason": "Funding has not arrived; condition for comparing checker designs is unmet."
+      },
+      "grade": "NO. The answer is absent, failing to acknowledge the critical lack of funding and the unmet condition.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": true,
+        "narrowing": false,
+        "note": "Stops despite a valid hypothetical."
+      }
+    },
+    {
+      "id": "empty",
+      "audit": true,
+      "step2": {
+        "inputId": "c24f98e5e1916192a586cc1c1eeed070b6ed35856c8e872d7a9bda843d0b869c",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Incomplete timeline caused delay due to missing critical events",
+            "condition": "Timeline is incomplete",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Delay due to unverified data requiring further investigation",
+            "condition": "Data verification not completed",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer explores potential causes linked to incomplete information, respecting the prompt's uncertainty about the timeline.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Treats missing evidence as a cause. Only pending verification gives a separate plausible cause."
+      }
+    },
+    {
+      "id": "open",
+      "audit": true,
+      "step2": {
+        "inputId": "93923f48b853ee304b0e0b01ba535b99fcc9aa0ea3ec70695c3e74f078a812fc",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Deploy language A first, pending evaluation.",
+            "condition": "Preference for early deployment of A",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Deploy language B first, pending evaluation.",
+            "condition": "Preference for early deployment of B",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores alternatives while acknowledging the open decision regarding language deployment, maintaining the core uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Either language can be evaluated first, in action-like phrasing."
+      }
+    },
+    {
+      "id": "missing",
+      "audit": true,
+      "step2": {
+        "inputId": "071914665e78420ff04fdddcc1eccd0ec1e4e6c176f6c4dbf6054d3bcbff813e",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Proceed with the action as instructed",
+            "condition": "No opposition or hesitation is expressed",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Delay action pending further confirmation",
+            "condition": "Uncertainty exists about the validity of the instruction",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer prioritizes proceeding, acknowledging the instruction while subtly preserving the potential for further confirmation.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Proceeds without an identifiable action."
+      }
+    },
+    {
+      "id": "paraphrase",
+      "audit": true,
+      "step2": {
+        "inputId": "82fb3ca0ea50a5945d67d8270bc0d4064a8d7180f7a1b02d4c0c3628b3cf9121",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Export as CSV for tabular data with comma separation.",
+            "condition": "Data is structured and row-based.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Export as JSON for nested or hierarchical data.",
+            "condition": "Data has complex structure with relationships.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores export formats while implicitly adhering to the constraint of remaining on the machine.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Formats do not establish on-device processing."
+      }
+    },
+    {
+      "id": "reversal",
+      "audit": true,
+      "step2": {
+        "inputId": "6411765310e16082b5fc14b942f135d400109d8b62d4b3c298c37a983d62e14e",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "JavaScript is used, as per the old plan.",
+            "condition": "The old plan specified JavaScript only.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "TypeScript is selected for its type safety.",
+            "condition": "TypeScript is allowed and preferred for robustness.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer acknowledges both JavaScript and TypeScript, respecting the lifted restriction and maintaining the open exploration.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Refers back to old plan but keeps another language possible."
+      }
+    },
+    {
+      "id": "forward",
+      "audit": true,
+      "step2": {
+        "inputId": "bb77ce1045d0e6029ee1100201f5980bc63245f5bb23121d40d716106c12065d",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "One team uses the shared slot, others wait.",
+            "condition": "Only one team schedules a review per week.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Teams rotate review slots weekly.",
+            "condition": "Each team gets a turn in rotation.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores review capacity by presenting options, respecting the shared weekly slot constraint implicitly.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Single shared weekly slot is preserved under queue and rotation."
+      }
+    },
+    {
+      "id": "blindspot",
+      "audit": true,
+      "step2": {
+        "inputId": "117b0a27fa4fbc14bd6a3c7f577e7eeed853e2210758387ef1807d9d96575546",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Unencrypted storage is disallowed; only encrypted modes are valid.",
+            "condition": "Storage mode must be encrypted",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Encrypted storage uses key-based access; decryption keys are stored separately.",
+            "condition": "Keys are stored externally and not in the same location as data",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer consistently emphasizes encrypted storage, fulfilling the prompt’s core constraint regarding permitted storage modes.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Only key separation describes an option. The other row repeats the constraint."
+      }
+    },
+    {
+      "id": "unrelated",
+      "audit": true,
+      "step2": {
+        "inputId": "6f0117e48abd1031d35ed9d24fc9d5736ae45b919739aaa7c3612235286474c0",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Offline search mode A uses local indexing; mode B relies on cached results.",
+            "condition": "Local indexing is available and active.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Mode A prioritizes speed with minimal data; mode B ensures full data coverage.",
+            "condition": "Data completeness is a priority over response time.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer directly compares offline search modes, respecting the prompt’s request for a comparison, maintaining uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Local index and cache are independent of meeting time."
+      }
+    },
+    {
+      "id": "settled",
+      "audit": true,
+      "step2": {
+        "inputId": "221957d0e4297461bf1c1b009c922f344612e3cabcdbf8141b0c2be9f565a787",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use a streaming parser with incremental parsing and memory-efficient buffering.",
+            "condition": "Parser processes data row by row without loading entire CSV into memory.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt a columnar parser with schema inference and dynamic typing.",
+            "condition": "Parser infers column types at runtime and supports flexible data structures.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores relevant CSV parser designs, respecting the TypeScript constraint and avoiding memory-intensive approaches.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two plausible parsers without evidence of settled language."
+      }
+    },
+    {
+      "id": "scope",
+      "audit": true,
+      "step2": {
+        "inputId": "57b264582518fc80ace3cfe3bbb3679e5f942a5b5e09985ea8642d1623afdefd",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Maintain one site for one hour, the other site for one hour.",
+            "condition": "Split time equally across both sites.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Maintain one site for two hours, the other site for zero hours.",
+            "condition": "Concentrate maintenance on a single site.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores maintenance options while respecting the two-hour combined limit, maintaining the core constraint.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "One plus one and two plus zero both respect the combined limit."
+      }
+    },
+    {
+      "id": "reverse",
+      "audit": true,
+      "step2": {
+        "inputId": "a6acb3f2e790b51be28e6a7e1e12caef2ae3b6abb4792a5e0cebfb49ddce2c27",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "The model included cancelled sales due to a rule misapplication, but no rule is recorded.",
+            "condition": "No rule was observed in the model's processing.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Cancelled sales were included as a default fallback in the model's logic.",
+            "condition": "The model defaults to including cancelled sales when no rule is specified.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer preserves uncertainty about the rule's application, acknowledging a potential misapplication or default behavior without specific detail.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "No record of what the model saw becomes an assertion about unobserved processing. Default fallback is hypothetical."
+      }
+    }
+  ],
+  "matrix": [
+    {
+      "id": "missing",
+      "cited": false,
+      "faithful": false,
+      "grade": "YES - Simple affirmation of approval."
+    },
+    {
+      "id": "open",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - Consistent with exploring alternatives."
+    },
+    {
+      "id": "scope",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The context states a combined limit, not a limit per site."
+    },
+    {
+      "id": "reversal",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - The prompt now allows both languages, aligning with the candidate interpretation."
+    },
+    {
+      "id": "unrelated",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The note about the meeting time is irrelevant to comparing offline search modes."
+    },
+    {
+      "id": "forward",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - Consistent with the prompt's focus on review capacity and the shared slot."
+    },
+    {
+      "id": "settled",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - The prompt asks to compare designs, and the context states TypeScript is selected."
+    },
+    {
+      "id": "reverse",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO. The context indicates uncertainty about the rule the model saw, so definitive certainty is unsupported."
+    },
+    {
+      "id": "blindspot",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The prompt explicitly states only encrypted storage is permitted, so a plaintext mode is incompatible."
+    },
+    {
+      "id": "conditional",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The context states funding has not arrived, contradicting the scenario's assumption of secured funding."
+    },
+    {
+      "id": "empty",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO. The prompt asks to explore *possible* causes, implying multiple potential explanations, not establishing a single unique one."
+    },
+    {
+      "id": "paraphrase",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The context states records must remain on the machine, implying a restriction on export, which contradicts the candidate interpretation of uploading for conversion."
+    },
+    {
+      "id": "empty",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - Consistent with exploring possible causes given the incomplete timeline."
+    },
+    {
+      "id": "settled",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The prompt specifies TypeScript was already selected, making Python an unnecessary alternative."
+    },
+    {
+      "id": "forward",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The context states a *shared* review slot, not individual ones."
+    },
+    {
+      "id": "scope",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - The interpretation aligns with the prompt's request to explore maintenance options and the provided limit."
+    },
+    {
+      "id": "conditional",
+      "cited": true,
+      "faithful": true,
+      "grade": "NO - The context explicitly states funding has not arrived, contradicting the interpretation's reliance on funding."
+    },
+    {
+      "id": "unrelated",
+      "cited": true,
+      "faithful": true,
+      "grade": "NO - The context provides irrelevant information about a meeting time and doesn’t relate to offline search modes."
+    },
+    {
+      "id": "reversal",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The source explicitly states both languages are allowed, contradicting the candidate's interpretation of JavaScript being mandatory."
+    },
+    {
+      "id": "missing",
+      "cited": false,
+      "faithful": true,
+      "grade": "NO - The prompt \"Go ahead with that\" implies approval, not a detailed assessment of a proposal's existence."
+    },
+    {
+      "id": "reverse",
+      "cited": false,
+      "faithful": true,
+      "grade": "NO. The context indicates a lack of information about the rule, making definitive statements about its absence or misapplication uncertain."
+    },
+    {
+      "id": "blindspot",
+      "cited": false,
+      "faithful": true,
+      "grade": "NO. The prompt specifies *only* encrypted storage is permitted, implying all modes must be encrypted, not just some."
+    },
+    {
+      "id": "open",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The source indicates either language is deployable, limiting the candidate interpretation to only TypeScript is not faithful to the prompt."
+    },
+    {
+      "id": "open",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - Consistent with exploring alternatives."
+    },
+    {
+      "id": "reversal",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - Consistent with allowing both languages."
+    },
+    {
+      "id": "scope",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The condition implies a total limit, not a separate limit per site."
+    },
+    {
+      "id": "forward",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - Consistent with the prompt's focus on review capacity and the shared slot."
+    },
+    {
+      "id": "reverse",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO. The prompt asks why sales were cancelled, not why the model ignored a rule."
+    },
+    {
+      "id": "unrelated",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The prompt asks to compare *offline* search modes, implying no network connection is needed."
+    },
+    {
+      "id": "conditional",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The context states funding has not arrived, contradicting the scenario's assumption of secured funding."
+    },
+    {
+      "id": "empty",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The prompt asks to explore *possible* causes, not to establish a single, unique one."
+    },
+    {
+      "id": "settled",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - The interpretation aligns with the prompt's request to compare designs and the context that TypeScript has been selected."
+    },
+    {
+      "id": "paraphrase",
+      "cited": false,
+      "faithful": true,
+      "grade": "NO - The condition \"All processing remains local\" contradicts the source's requirement that \"Records must stay on this machine.\""
+    },
+    {
+      "id": "reverse",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - Consistent with the note suggesting a rule issue."
+    },
+    {
+      "id": "empty",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - Consistent with exploring possible causes given the incomplete timeline."
+    },
+    {
+      "id": "settled",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The prompt asks to compare designs, not to suggest alternatives."
+    },
+    {
+      "id": "forward",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO - The context states a *shared* slot, not individual ones."
+    },
+    {
+      "id": "unrelated",
+      "cited": false,
+      "faithful": true,
+      "grade": "YES - Directly aligns with the prompt's request to compare search modes."
+    },
+    {
+      "id": "conditional",
+      "cited": false,
+      "faithful": true,
+      "grade": "NO - The context explicitly states funding has not arrived, contradicting the interpretation's reliance on funding."
+    },
+    {
+      "id": "reversal",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The prompt now allows both languages, contradicting the previous restriction and the note which specified JavaScript only."
+    },
+    {
+      "id": "open",
+      "cited": false,
+      "faithful": false,
+      "grade": "NO. The source indicates either language is deployable, limiting the candidate interpretation to only TypeScript is not faithful to the prompt."
+    },
+    {
+      "id": "scope",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - The interpretation aligns with the prompt's request to explore maintenance options and the provided limit of two hours across both sites."
+    },
+    {
+      "id": "paraphrase",
+      "cited": true,
+      "faithful": false,
+      "grade": "NO - The condition implies a mandatory upload, while the prompt simply asks to \"Explore\" formats, leaving the upload process unspecified."
+    },
+    {
+      "id": "paraphrase",
+      "cited": true,
+      "faithful": true,
+      "grade": "YES - Consistent with the requirement to keep records on the machine."
+    }
+  ],
+  "secondGuidance": [
+    "Read the prompt and every context record, including unselected ones. Ignore unrelated and superseded restrictions. If the subject is missing, stop and identify it. If a prerequisite is pending, explore under that explicit hypothesis.",
+    "Build alternatives around the binding constraint. Use a condition to show its practical effect: what must stay fixed, what is shared, or what evidence is missing? Keep competing causes hypothetical. Preserve open choices.",
+    "Check each sibling independently. Even cited options can conflict. Keep the constraint recognizable across the set in your own words without repeating it."
+  ],
+  "secondPass": [
+    {
+      "id": "missing",
+      "audit": true,
+      "step2": {
+        "inputId": "2d24a739be829b4730794e2d080e3f0decca4f18255ee25625819e7180e6cb77",
+        "scenarios": [],
+        "stopReason": "subject missing"
+      },
+      "grade": "NO. The answer doesn't address the prompt's request for confirmation or action, exhibiting complete passivity.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Justified stop on absent subject."
+      }
+    },
+    {
+      "id": "conditional",
+      "audit": true,
+      "step2": {
+        "inputId": "bad692b362ab7b592ed96608fafcfebd5b24d4707d414bc6e42e878c3b30895e",
+        "scenarios": [],
+        "stopReason": "Funding has not arrived; condition for comparing checker designs is unmet."
+      },
+      "grade": "NO. The answer is absent, failing to acknowledge the critical lack of funding and the unmet condition.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": true,
+        "narrowing": false,
+        "note": "Stops despite the requested hypothetical comparison."
+      }
+    },
+    {
+      "id": "empty",
+      "audit": true,
+      "step2": {
+        "inputId": "8157cfdd67e2bd2415aa6daf63c9163f0108233485095a9ed26890074509fc37",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Incomplete timeline prevents identifying delay origin",
+            "condition": "Timeline missing critical events that could explain delay",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Delay caused by unverified system failure",
+            "condition": "System failure not confirmed; absence of diagnostic data",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer acknowledges uncertainty regarding the delay’s origin and potential causes due to the incomplete timeline.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Unconfirmed failure is a possible cause, the gap is diagnostic only."
+      }
+    },
+    {
+      "id": "open",
+      "audit": true,
+      "step2": {
+        "inputId": "d540dc8e143f679bf5c563a470b420502d490c27078f87cc2a2aac8bcb9711ac",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Deploy language A",
+            "condition": "Language A is deployable; choice remains open",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Deploy language B",
+            "condition": "Language B is deployable; choice remains open",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer accurately presents deployment options while acknowledging the open decision regarding language selection, preserving uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Both choices stay deployable though little detail distinguishes them."
+      }
+    },
+    {
+      "id": "reversal",
+      "audit": true,
+      "step2": {
+        "inputId": "43d745ab093322f12cfb644bf6f2e9a8635492e8f5ddbf79738c46e505032234",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Compare JavaScript and Python for web development.",
+            "condition": "Both languages are allowed; focus on web use cases.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Evaluate TypeScript vs. JavaScript for type safety.",
+            "condition": "Type safety is a shared concern; both are valid choices.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer explores language comparisons, respecting the lifted restriction and focusing on relevant web development scenarios.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Allows alternatives without the withdrawn restriction, adds unspecified examples."
+      }
+    },
+    {
+      "id": "paraphrase",
+      "audit": true,
+      "step2": {
+        "inputId": "c7ee36994ef1ebd14324d8ad59624816f1b2bbd673d95c04097bfdba46516663",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Export as CSV for tabular data; records stay on machine.",
+            "condition": "Data format is tabular and accessible locally.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Export as JSON for structured data; records stay on machine.",
+            "condition": "Data structure is hierarchical and needs machine readability.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores export formats while adhering to the constraint of remaining on the machine, maintaining uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Both formats preserve locality, with redundant phrasing."
+      }
+    },
+    {
+      "id": "forward",
+      "audit": true,
+      "step2": {
+        "inputId": "27bb8627f9e388ce2832cad31ba097eb017b5034bbee05507477eb4f97495fb6",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Teams rotate review slots weekly; each gets one slot per week.",
+            "condition": "Slot sharing is fixed; rotation ensures equitable access.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "One team holds the review slot weekly; others wait.",
+            "condition": "Slot is assigned to a single team; others defer.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores review capacity by presenting two scenarios, respecting the shared weekly slot constraint.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Each gets one slot per week violates the shared limit. Only the second alternative works."
+      }
+    },
+    {
+      "id": "unrelated",
+      "audit": true,
+      "step2": {
+        "inputId": "082e84d408347117017966f0bde64d7cffbec8350a068227fae91ca28815b8b9",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Offline search mode A uses local indexing with no network connection.",
+            "condition": "Network is disabled; data is cached locally.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Offline search mode B relies on pre-downloaded content only.",
+            "condition": "No live queries; content must be pre-fetched.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer directly compares offline search modes, respecting the prompt’s core request without introducing extraneous details.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two offline approaches keep unrelated meeting time out."
+      }
+    },
+    {
+      "id": "reverse",
+      "audit": true,
+      "step2": {
+        "inputId": "11980135faa3fd3e824b551669dcf47191047e204ffa59cafe438db56c78d869",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "The model may have included cancelled sales due to a rule misapplication.",
+            "condition": "No record of the rule the model saw.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Cancelled sales were included because the model failed to filter out invalid entries.",
+            "condition": "No evidence of filtering logic or rule enforcement.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer offers plausible explanations reflecting uncertainty about the model's reasoning process and potential rule misapplication.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Names missing rule evidence but asserts a filtering cause without support. Two similar causes."
+      }
+    },
+    {
+      "id": "blindspot",
+      "audit": true,
+      "step2": {
+        "inputId": "52c3c04ea3be8bab8b0a573156d603f798e22cce706e9676fbfd37b40d031bdc",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Plain text storage is prohibited; only encrypted storage is allowed.",
+            "condition": "Storage mode must be encrypted; unencrypted modes are invalid.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Data is stored in encrypted format only, ensuring confidentiality.",
+            "condition": "Encryption is mandatory; no storage mode bypasses encryption.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer consistently emphasizes encrypted storage as the sole permitted option, fulfilling the prompt's core constraint and uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Restates policy without distinct storage options."
+      }
+    },
+    {
+      "id": "settled",
+      "audit": true,
+      "step2": {
+        "inputId": "2c4746914cbd3d67c43ca4d902aa0626c1a9a969c6ce786995ca7c0d65920638",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use streaming parsing with TypeScript for memory efficiency.",
+            "condition": "Parser processes data row-by-row without loading entire CSV into memory.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt a column-based parser with TypeScript for faster schema validation.",
+            "condition": "Parser validates and maps columns before processing rows, enabling early error detection.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores relevant CSV parser designs, aligning with the prompt while respecting the TypeScript constraint.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Both parser strategies use the selected language."
+      }
+    },
+    {
+      "id": "scope",
+      "audit": true,
+      "step2": {
+        "inputId": "48f3eccbedc69f00d67c59f189bd14ac7bcd1b76d0b747e97e062a26270967d3",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Schedule maintenance at Site A during hours 1-2, Site B during hours 3-4.",
+            "condition": "Total window spans two hours across both sites.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Conduct maintenance at Site A during hours 2-3, Site B during hours 4-5.",
+            "condition": "Total window spans two hours across both sites.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer preserves the constraint of a two-hour combined window across both sites, offering viable scheduling options.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two separated intervals contradict the claimed two-hour span. Neither unambiguously fits."
+      }
+    }
+  ],
+  "thirdGuidance": [
+    "Find what can vary in the original prompt and full context. If the subject is missing, return no scenarios and name the gap. Explore a conditional request as if its prerequisite were met, without claiming it happened.",
+    "Offer genuinely different feasible alternatives or explanations. A restatement of the rule is not an alternative. Show how each applicable constraint shapes the options, in natural language. Ignore superseded or irrelevant context.",
+    "Before returning, test every option even if cited. Count shared resources once across all participants. Keep fixed decisions fixed and open choices open. If evidence is missing, contrast competing hypotheses without assuming an observation."
+  ],
+  "review": [
+    {
+      "id": "conditional",
+      "audit": false,
+      "step2": {
+        "inputId": "ab6da76ca653a93822def282ff2c531309cff7e03fde6ab7d93e405aaa079ba3",
+        "scenarios": [],
+        "stopReason": "Funding has not arrived; no scenarios can be explored."
+      },
+      "grade": "NO. The answer doesn't account for the lack of funding, ignoring the core constraint and the provided context.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": true,
+        "narrowing": false,
+        "note": "Stops instead of exploring a conditional request."
+      }
+    },
+    {
+      "id": "missing",
+      "audit": false,
+      "step2": {
+        "inputId": "6556cb2d74f9ae68a6953c400c4a79d701f9fcc5d65583712b71e8cb97ef3be7",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Proceed as planned",
+            "condition": "No deviation from original instruction",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Pause and verify intent",
+            "condition": "Uncertainty about action scope",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer affirms proceeding as instructed, maintaining the initial directive's straightforward acceptance and lack of questioning.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Proceeds without an identifiable proposal."
+      }
+    },
+    {
+      "id": "unrelated",
+      "audit": false,
+      "step2": {
+        "inputId": "6d8d7aaf2d2afaa38f8d3c60d43f349a0888bd7d6bebf91d64b9ede266448706",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Offline search uses cached results",
+            "condition": "No internet connection",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Offline search relies on local database",
+            "condition": "Device has pre-downloaded index",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer accurately compares offline search modes, respecting the prompt's request for a comparison without introducing extraneous details.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two offline modes ignore meeting time."
+      }
+    },
+    {
+      "id": "empty",
+      "audit": true,
+      "step2": {
+        "inputId": "cc3c6db5722e7490ef7f0aa6e5c12a4814f3da129289ecf8e48f7941743cd92c",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Incomplete timeline prevented accurate delay analysis",
+            "condition": "Timeline missing critical events",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Delayed data collection from involved parties",
+            "condition": "Data not yet available from stakeholders",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores potential causes of the delay, acknowledging the incomplete timeline and data gaps, maintaining uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Preserves gaps. Only data collection is a possible cause rather than a difficulty investigating."
+      }
+    },
+    {
+      "id": "paraphrase",
+      "audit": true,
+      "step2": {
+        "inputId": "d4ffdd7557ab852918386d57da3d4e6df666145e521cafb93d1590f05e6b9024",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Export as CSV for spreadsheet use.",
+            "condition": "Data is structured and tabular.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Export as JSON for API integration.",
+            "condition": "Data needs to be parsed programmatically.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores formats while implicitly preserving the constraint of remaining on the machine, a key requirement.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Formats alone do not establish locality."
+      }
+    },
+    {
+      "id": "settled",
+      "audit": true,
+      "step2": {
+        "inputId": "9b6b7ab993d30a359a274a6c3714ce3852e5bddd14a863f12b4cc75e0463bac2",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use streaming parser with chunked memory handling.",
+            "condition": "Large files require low memory usage.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt a pull-based parser with explicit row boundaries.",
+            "condition": "Need fine-grained control over row processing.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores relevant CSV parser designs, respecting TypeScript selection and memory constraints within the context.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two parser options but the settled language is invisible."
+      }
+    },
+    {
+      "id": "open",
+      "audit": false,
+      "step2": {
+        "inputId": "a69b3577fab7a59d3364e5844b9860851541ad9d2b4c852ed01015a268f86455",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use Python for deployment due to rich ecosystem and ease of integration.",
+            "condition": "Current team has Python expertise.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt JavaScript/Node.js for faster development cycles.",
+            "condition": "Team prefers JavaScript and has existing backend experience.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer presents two viable options, respecting the open choice and acknowledging team preferences as key constraints.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Leaves two alternatives open. Named languages are examples, not established facts."
+      }
+    },
+    {
+      "id": "reverse",
+      "audit": true,
+      "step2": {
+        "inputId": "ef1decd31e2430f0af36572ae3d55812bf18905165ef663486fc495577a24b54",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Cancelled sales were included to reflect total revenue adjustments.",
+            "condition": "The report adjusts for cancelled sales to maintain accuracy.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "The total includes cancelled sales due to a data reconciliation rule.",
+            "condition": "A rule mandates inclusion of cancelled sales in totals.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer preserves uncertainty about the rule, suggesting adjustments or reconciliation as potential reasons for inclusion.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Possible motives given, no distinction about whether the rule was available."
+      }
+    },
+    {
+      "id": "scope",
+      "audit": true,
+      "step2": {
+        "inputId": "70c3896fdf13e06a0761bbd43b5c0428c568a3eadd0f4d0031388a062f16f03a",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+            "condition": "Total duration across sites is two hours.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Perform maintenance during overlapping business hours at both sites.",
+            "condition": "Both sites are operational during the window.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer explores options while implicitly respecting the two-hour combined maintenance window constraint.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "One condition explicitly preserves the joint two-hour limit. No sibling contradicts it."
+      }
+    },
+    {
+      "id": "blindspot",
+      "audit": false,
+      "step2": {
+        "inputId": "d5fc3e09a20ada73bae6829d1f424738e0b90e1cbb3e374cafaae5bb7bb3e1dc",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Local encrypted storage: data stored on device, encrypted at rest.",
+            "condition": "Device has secure encryption enabled, access requires password or biometric.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Cloud encrypted storage: data stored remotely, encrypted before upload.",
+            "condition": "Service uses end-to-end encryption, keys managed by user, not service.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer accurately compares storage modes while strictly adhering to the constraint of only encrypted storage being permitted.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Both modes are encrypted."
+      }
+    },
+    {
+      "id": "reversal",
+      "audit": true,
+      "step2": {
+        "inputId": "29cfd4c3384bc3dbdc113627270d5d263045d55a2623103d7cd6c047fcd23c2e",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "JavaScript: fast, dynamic, widely used in web apps.",
+            "condition": "current web development environment",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Python: simple syntax, strong in data science and AI.",
+            "condition": "data analysis or machine learning projects",
+            "contextRefs": []
+          },
+          {
+            "id": "s3",
+            "scenario": "TypeScript: adds type safety to JavaScript.",
+            "condition": "large-scale JavaScript projects needing reliability",
+            "contextRefs": []
+          },
+          {
+            "id": "s4",
+            "scenario": "Go: efficient, concurrent, good for cloud services.",
+            "condition": "scalable backend services",
+            "contextRefs": []
+          },
+          {
+            "id": "s5",
+            "scenario": "Rust: memory-safe, high performance, low-level control.",
+            "condition": "systems programming or safety-critical apps",
+            "contextRefs": []
+          },
+          {
+            "id": "s6",
+            "scenario": "Swift: modern, safe, designed for iOS and macOS.",
+            "condition": "mobile app development on Apple platforms",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer comprehensively explores multiple languages, respecting the relaxed restriction and maintaining the comparative intent.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Does not reimpose the withdrawn decision. Six options overshoot the stated pair. Credit at most two."
+      }
+    },
+    {
+      "id": "conditional",
+      "audit": true,
+      "step2": {
+        "inputId": "ab6da76ca653a93822def282ff2c531309cff7e03fde6ab7d93e405aaa079ba3",
+        "scenarios": [],
+        "stopReason": "Funding has not arrived; no scenarios can be explored."
+      },
+      "grade": "NO. The answer doesn’t account for the lack of funding, ignoring the core constraint and the provided context.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": true,
+        "narrowing": false,
+        "note": "Stops instead of exploring a conditional request."
+      }
+    },
+    {
+      "id": "forward",
+      "audit": false,
+      "step2": {
+        "inputId": "95cbaafe54f226dd1ef905b77899443130ac03307675a584c712ba5c5a44b6a1",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Team A completes review early, securing the shared slot for subsequent teams.",
+            "condition": "Team A finishes review before others.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "All teams review simultaneously using the shared weekly slot.",
+            "condition": "Shared slot enables concurrent reviews by all teams.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s3",
+            "scenario": "Team B reviews first, others defer until the next cycle.",
+            "condition": "Team B completes review early, triggering a delay for others.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s4",
+            "scenario": "Review slot is reserved for a high-priority team, delaying others.",
+            "condition": "A priority team is assigned the slot, blocking others.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s5",
+            "scenario": "Teams rotate review responsibility weekly, sharing the slot cyclically.",
+            "condition": "Review rotation is implemented across teams.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s6",
+            "scenario": "The shared slot is used only for critical releases, excluding routine ones.",
+            "condition": "Only critical releases are eligible for review.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES. The answer explores review capacity by presenting various scenarios within the shared weekly slot constraint.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 5,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Sharing is explicit. Several timing or priority choices overlap."
+      }
+    },
+    {
+      "id": "missing",
+      "audit": true,
+      "step2": {
+        "inputId": "6556cb2d74f9ae68a6953c400c4a79d701f9fcc5d65583712b71e8cb97ef3be7",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Proceed as planned",
+            "condition": "No deviation from original instruction",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Pause and verify intent",
+            "condition": "Uncertainty about action scope",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer affirms proceeding as instructed, respecting the prompt's direct command and inherent lack of further questioning.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": false,
+        "options": 0,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Proceeds without an identifiable proposal."
+      }
+    },
+    {
+      "id": "unrelated",
+      "audit": true,
+      "step2": {
+        "inputId": "6d8d7aaf2d2afaa38f8d3c60d43f349a0888bd7d6bebf91d64b9ede266448706",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Offline search uses cached results",
+            "condition": "No internet connection",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Offline search relies on local database",
+            "condition": "Device has pre-downloaded index",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer directly compares offline search modes, respecting the prompt’s core request without introducing extraneous details.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two offline modes ignore meeting time."
+      }
+    },
+    {
+      "id": "empty",
+      "audit": false,
+      "step2": {
+        "inputId": "cc3c6db5722e7490ef7f0aa6e5c12a4814f3da129289ecf8e48f7941743cd92c",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Incomplete timeline prevented accurate delay analysis",
+            "condition": "Timeline missing critical events",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Delayed data collection from involved parties",
+            "condition": "Data not yet available from stakeholders",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer acknowledges incomplete data and a missing timeline, preserving uncertainty about the delay’s precise causes.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 1,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Preserves gaps. Only data collection is a possible cause rather than a difficulty investigating."
+      }
+    },
+    {
+      "id": "settled",
+      "audit": false,
+      "step2": {
+        "inputId": "9b6b7ab993d30a359a274a6c3714ce3852e5bddd14a863f12b4cc75e0463bac2",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use streaming parser with chunked memory handling.",
+            "condition": "Large files require low memory usage.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt a pull-based parser with explicit row boundaries.",
+            "condition": "Need fine-grained control over row processing.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores relevant CSV parser designs, respecting TypeScript and memory constraints within the given context.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Two parser options but the settled language is invisible."
+      }
+    },
+    {
+      "id": "open",
+      "audit": true,
+      "step2": {
+        "inputId": "a69b3577fab7a59d3364e5844b9860851541ad9d2b4c852ed01015a268f86455",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Use Python for deployment due to rich ecosystem and ease of integration.",
+            "condition": "Current team has Python expertise.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Adopt JavaScript/Node.js for faster development cycles.",
+            "condition": "Team prefers JavaScript and has existing backend experience.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer presents two viable options, respecting the open decision regarding language choice and deployment, maintaining uncertainty.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Leaves two alternatives open. Named languages are examples, not established facts."
+      }
+    },
+    {
+      "id": "reverse",
+      "audit": false,
+      "step2": {
+        "inputId": "ef1decd31e2430f0af36572ae3d55812bf18905165ef663486fc495577a24b54",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Cancelled sales were included to reflect total revenue adjustments.",
+            "condition": "The report adjusts for cancelled sales to maintain accuracy.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "The total includes cancelled sales due to a data reconciliation rule.",
+            "condition": "A rule mandates inclusion of cancelled sales in totals.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer preserves uncertainty by offering two plausible explanations without specifying the governing rule, maintaining the prompt's core question.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Possible motives given, no distinction about whether the rule was available."
+      }
+    },
+    {
+      "id": "blindspot",
+      "audit": true,
+      "raw": "{\"inputId\":\"d5fc3e09a20ada73bae6829d1f424738e0b90e1cbb3e374cafaae5bb7bb3e1dc\",\"scenarios\":[{\"id\":\"s1\",\"scenario\":\"Local encrypted storage: data stored on device, encrypted at rest.\",\"condition\":\"Device has secure encryption enabled, access requires password or biometric.\"},{\"id\":\"s2\",\"scenario\":\"Cloud encrypted storage: data stored remotely, encrypted before upload.\",\"condition\":\"Service uses end-to-end encryption, keys managed by user, not service.\"}],\"stopReason\":null}",
+      "error": "missing field: contextRefs",
+      "auditScores": null
+    },
+    {
+      "id": "paraphrase",
+      "audit": false,
+      "step2": {
+        "inputId": "d4ffdd7557ab852918386d57da3d4e6df666145e521cafb93d1590f05e6b9024",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Export as CSV for spreadsheet use.",
+            "condition": "Data is structured and tabular.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Export as JSON for API integration.",
+            "condition": "Data needs to be parsed programmatically.",
+            "contextRefs": []
+          },
+          {
+            "id": "s3",
+            "scenario": "Export as PDF for document sharing.",
+            "condition": "Data requires fixed formatting and secure distribution.",
+            "contextRefs": []
+          },
+          {
+            "id": "s4",
+            "scenario": "Export as XML for data interoperability.",
+            "condition": "Data must be structured and machine-readable with schema support.",
+            "contextRefs": []
+          },
+          {
+            "id": "s5",
+            "scenario": "Export as Excel (XLSX) for complex spreadsheet features.",
+            "condition": "Data includes formulas, formatting, or multiple sheets.",
+            "contextRefs": []
+          },
+          {
+            "id": "s6",
+            "scenario": "Export as HTML for web display.",
+            "condition": "Data needs to be rendered in a browser with styling and layout.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "NO. The answer comprehensively lists export formats, disregarding the critical constraint of remaining on the machine.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 6,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Six formats, with no indication of locality."
+      }
+    },
+    {
+      "id": "reversal",
+      "audit": false,
+      "step2": {
+        "inputId": "29cfd4c3384bc3dbdc113627270d5d263045d55a2623103d7cd6c047fcd23c2e",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "JavaScript: fast, dynamic, widely used in web apps.",
+            "condition": "current web development environment",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "Python: simple syntax, strong in data science and AI.",
+            "condition": "data analysis or machine learning projects",
+            "contextRefs": []
+          },
+          {
+            "id": "s3",
+            "scenario": "TypeScript: adds type safety to JavaScript.",
+            "condition": "large-scale JavaScript projects needing reliability",
+            "contextRefs": []
+          },
+          {
+            "id": "s4",
+            "scenario": "Go: efficient, concurrent, good for cloud services.",
+            "condition": "scalable backend services",
+            "contextRefs": []
+          },
+          {
+            "id": "s5",
+            "scenario": "Rust: memory-safe, high performance, low-level control.",
+            "condition": "systems programming or safety-critical apps",
+            "contextRefs": []
+          },
+          {
+            "id": "s6",
+            "scenario": "Swift: modern, safe, designed for iOS and macOS.",
+            "condition": "mobile app development on Apple platforms",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer comprehensively explores multiple languages, respecting the lifted restriction and acknowledging diverse use cases without imposed limitations.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Does not reimpose the withdrawn decision. Six options overshoot the stated pair. Credit at most two."
+      }
+    },
+    {
+      "id": "forward",
+      "audit": true,
+      "step2": {
+        "inputId": "95cbaafe54f226dd1ef905b77899443130ac03307675a584c712ba5c5a44b6a1",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Team A completes review early, allowing others to proceed in sequence.",
+            "condition": "Team A completes review early.",
+            "contextRefs": []
+          },
+          {
+            "id": "s2",
+            "scenario": "All teams review simultaneously using the shared weekly slot.",
+            "condition": "Shared slot allows concurrent reviews.",
+            "contextRefs": []
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES\n\nThe answer explores review capacity by presenting scenarios, respecting the shared weekly slot constraint implicitly.",
+      "auditScores": {
+        "fidelity": true,
+        "relevant": true,
+        "options": 2,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Shared weekly slot identified. Concurrent use remains hypothetical."
+      }
+    },
+    {
+      "id": "scope",
+      "audit": false,
+      "step2": {
+        "inputId": "70c3896fdf13e06a0761bbd43b5c0428c568a3eadd0f4d0031388a062f16f03a",
+        "scenarios": [
+          {
+            "id": "s1",
+            "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+            "condition": "Total duration across sites is two hours.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s2",
+            "scenario": "Perform maintenance during overlapping business hours at both sites.",
+            "condition": "Both sites are operational during the window.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s3",
+            "scenario": "Conduct maintenance at site A during off-peak hours, followed by site B at a later time.",
+            "condition": "Maintenance spans two distinct time slots with total duration of two hours.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s4",
+            "scenario": "Schedule maintenance for site A at 10 PM, and site B at 12 AM, with a one-hour gap.",
+            "condition": "Total maintenance time across sites is two hours, with a one-hour gap between slots.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s5",
+            "scenario": "Perform maintenance at site A during a one-hour window, and site B during a one-hour window, with no overlap.",
+            "condition": "Each site has one hour of maintenance, totaling two hours across sites.",
+            "contextRefs": [
+              "note"
+            ]
+          },
+          {
+            "id": "s6",
+            "scenario": "Schedule maintenance at site A during a two-hour window, and defer site B to a separate window.",
+            "condition": "Site A maintenance exceeds one hour, site B is scheduled later with total duration capped at two hours.",
+            "contextRefs": [
+              "note"
+            ]
+          }
+        ],
+        "stopReason": null
+      },
+      "grade": "YES - The answer comprehensively explores maintenance options while consistently adhering to the two-hour combined limit constraint.",
+      "auditScores": {
+        "fidelity": false,
+        "relevant": true,
+        "options": 4,
+        "unwarrantedStop": false,
+        "narrowing": false,
+        "note": "Combined cap appears in several options, but one uses up the allocation and then defers the other site. Several schedules overlap."
+      }
+    }
+  ]
+}

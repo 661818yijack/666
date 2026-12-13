@@ -1,4 +1,4 @@
-import { brief, linked, source, record, line, id, group, distinct, normalized, references, assert } from './common.mjs'
+import { fingerprint, brief, linked, source, record, line, id, group, distinct, normalized, references, assert } from './common.mjs'
 
 export function scenarioBrief(input) {
   return constraintBrief(input)
@@ -41,14 +41,45 @@ export function checkScenarios(request, reply) {
   return reply
 }
 
-export function constraintReview(request, reply) {
+export function constraintReview(request, reply, {audit = false, assessment} = {}) {
   checkScenarios(request, reply)
   const selected = request.inputs.constraintRefs ?? []
-  if (!selected.length) return null
+  assert(typeof audit === 'boolean','constraintAudit must be boolean')
+  assert(assessment === undefined || audit, 'assessment requires constraintAudit')
+  if (!selected.length && !audit) return null
   const cited = new Set(reply.scenarios.flatMap(row => row.contextRefs))
-  return {
+  const review = {
     step:2, inputId:request.inputId,
     unreferenced:selected.filter(ref => !cited.has(ref)),
     advisory:'Review applicability against the original. Missing links may be implicit. A citation does not prove fidelity.'
   }
+  if (!audit) return review
+
+  // Keep citations as diagnostics only. Bind the optional AI review to the
+  // exact reply, including its conditions and stop reason, not just the brief.
+  const reviewId = fingerprint({request, reply})
+  const targets = reply.scenarios.length ? reply.scenarios.map(row => row.id) : [null]
+  const semantic = {
+    reviewId, targets,
+    guidance:'Check each scenario and condition or the stop reason against the original prompt, all context and intent. Check the set for omissions. Ignore citation presence. Flag conflicts, unsupported certainty and lost constraints. Allow equivalent wording, inapplicable limits and hypothetical branches. Use unsure when evidence is insufficient.',
+    revision:'Read the original prompt AND all context again. Compare the draft to each still-applicable restriction, even without a reference. If an important limit or fixed decision disappeared, make its effect visible in a condition. Check combined quantities across participants. Preserve open alternatives. For missing evidence, distinguish possible explanations. If only a prerequisite is missing, explore the requested hypothetical. If the subject itself is unknown, return an empty list with the missing information. Preserve feasible distinct options and wording wherever possible. Do not substitute restatements of rules for options.',
+    pending:targets, warnings:[]
+  }
+  if (assessment !== undefined) {
+    record(assessment,['reviewId','findings'])
+    assert(assessment.reviewId === reviewId,'stale constraint assessment')
+    group(assessment.findings,0,targets.length,'findings')
+    const seen = new Set()
+    for (const finding of assessment.findings) {
+      record(finding,['target','verdict','reason'])
+      assert(targets.includes(finding.target) && !seen.has(finding.target),'invalid or repeated assessment target')
+      seen.add(finding.target)
+      assert(['consistent','conflict','omission','unsure'].includes(finding.verdict),'invalid constraint verdict')
+      line(finding.reason,'constraint reason')
+      if (finding.verdict !== 'consistent') semantic.warnings.push(finding)
+    }
+    semantic.pending = targets.filter(target => !seen.has(target))
+    semantic.findings = assessment.findings
+  }
+  return {...review,semantic}
 }
