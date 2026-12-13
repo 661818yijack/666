@@ -41,14 +41,6 @@ export function checkScenarios(request, reply) {
   return reply
 }
 
-function reviewGuidance({context, intent}) {
-  if (context.length) return 'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.'
-  if (intent.WHAT === null) {
-    return 'Evidence check: the user message has no supporting context and Step 01 could not recover a specific target. Check the original message. If the target is still unknown, accepting that uncertainty is the faithful response. Mark a reading consistent when it correctly identifies the information gap. Mark a reading inconsistent if it guesses what the user meant, chose or authorized. Leave genuine doubt unresolved.'
-  }
-  return 'Judge the condition against the original prompt alone. Reject a contradiction, a lost essential constraint, an invented fact or an assertion that a pending event actually happened. Accept compatible possibilities and equivalent wording. A requirement on the properties of each option does not limit the number of qualifying options. Keep uncertainty open. If undecidable, use unsure.'
-}
-
 export function constraintReview(request, reply, {audit = false, assessment} = {}) {
   checkScenarios(request, reply)
   const selected = request.inputs.constraintRefs ?? []
@@ -67,9 +59,14 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
   // exact reply, including its conditions and stop reason, not just the brief.
   const reviewId = fingerprint({request, reply})
   const targets = reply.scenarios.length ? reply.scenarios.map(row => row.id) : [null]
+  const {context,intent} = request.original
+  const promptOnly = context.length === 0
   const semantic = {
     reviewId, targets,
-    guidance:reviewGuidance(request.original),
+    guidance:promptOnly && intent.WHAT === null
+      ? 'Review whether the interpretation correctly recognizes an information gap. A missing target is a valid reason to stop. YES (consistent) when the interpretation acknowledges missing information that the prompt does not supply. NO (conflict) when the interpretation assumes specifics despite the missing information. Check the original prompt. Use unsure if neither is supported.'
+      : 'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.' +
+      (promptOnly ? ' Use only the supplied prompt. A restriction on properties permits multiple compliant alternatives. When a reference cannot be resolved from the text, recognizing that gap is faithful. Inventing its identity or asserting that a pending event happened is unsupported.' : ''),
     revision:'Keep every compatible option. Change only the part that conflicts with the source or loses an essential limit. Preserve distinct choices, uncertainty and hypothetical branches. If the subject is missing, state what is needed. Otherwise keep the draft unchanged when no correction is justified.',
     pending:targets, warnings:[]
   }
