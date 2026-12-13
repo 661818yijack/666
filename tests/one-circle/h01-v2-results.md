@@ -70,6 +70,18 @@ node tests/one-circle/h01-v2-score.mjs
 
 The legacy command intentionally retains its original nonzero result. Its entire output matched the earlier artifact. The new scorer revalidates the complete comparison replies, replays the AI verdicts through the runner and tallies author annotations. It cannot independently prove them.
 
+### Progress and interruption recovery
+
+From a Git checkout, run `node tests/one-circle/progress-pilot.mjs` for a free, three-call stub probe. It kills the child during call two, verifies all three states, and prints the recovered JSONL to stdout. The file path and summary go to stderr. To test the actual copied H01 runner against local stubs in all modes, run `node --test tests/one-circle-progress.test.mjs`.
+
+Each inference command below creates one exclusive `.progress/<uuid>.jsonl` and reports the path on stderr before loading weights. Set `H01_PROGRESS_FILE` to choose a fresh path. For example, after the setup below, run and retrieve a matrix log in one shell command:
+
+```sh
+( export H01_PROGRESS_FILE="$(mktemp -d)/progress.jsonl"; node "$d/run.mjs" "$GEMMA" matrix > "$d/matrix.jsonl"; rc=$?; cat "$H01_PROGRESS_FILE"; exit "$rc" )
+```
+
+Run `node tools/progress.mjs PATH` to reconcile a saved log. IDs use mode, case and audit flag (matrix uses cited then faithful). A skipped judgment has no start. A start without a result only means the outcome was not recorded. Valid means the existing parser and checks accepted a reply or the scorer recognized a vote. It says nothing about correctness. The commit is repository HEAD, so use a clean checkout and recopy the runner after switching revisions. Keep result stdout separate because it can contain raw responses.
+
 ### Optional inference
 
 External GGUF weights used on Linux x64 CPU, SHA256 below. No model files or inference dependencies in the repository.

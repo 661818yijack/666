@@ -6,7 +6,7 @@ import {cases,fixture,answer} from './h01-score.mjs'
 import {run,parseRun} from '../../harness/one-circle/run.mjs'
 
 
-const classify=grade=>grade?.trim().replaceAll('*','').match(/^(yes|no)\b/i)?.[1].toLowerCase()
+import {classify} from './h01-grade.mjs'
 const counts = () => ({correct:0,falseAlarm:0,miss:0,invalid:0})
 const byLink={cited:counts(),uncited:counts(),noContext:counts()}
 const legacy=counts()
