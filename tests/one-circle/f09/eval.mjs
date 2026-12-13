@@ -18,8 +18,8 @@ const log=createProgress(ids,{file:file+'.jsonl',commit})
 writeFileSync(file+'.out','',{flag:'wx'})
 const llama=await getLlama({gpu:false,build:'never'})
 const model=await llama.loadModel({modelPath:judge?process.env.GEMMA:process.env.QWEN})
-const ctx=await model.createContext({contextSize:2048,threads:3,sequences:12})
-const seqs=Array.from({length:12},()=>ctx.getSequence())
+const ctx=await model.createContext({contextSize:2048,threads:3,sequences:4,batchSize:256})
+const seqs=Array.from({length:4},()=>ctx.getSequence())
 async function ask(seq,prompt,prefix){
   await seq.clearHistory()
   const tokens=model.tokenize(judge?'<bos><start_of_turn>user\n'+prompt+'<end_of_turn>\n<start_of_turn>model\n':'<|im_start|>user\n'+prompt+'<|im_end|>\n<|im_start|>assistant\n'+prefix,true)
@@ -33,7 +33,7 @@ async function ask(seq,prompt,prefix){
   return prefix+model.detokenize(out).trim()
 }
 await Promise.all(seqs.map(async(seq,k)=>{
-  for(let i=k;i<data.length;i+=12){
+  for(let i=k;i<data.length;i+=seqs.length){
     const id=ids[i],row=data[i]
     let request,prompt,prefix='',key
     if(judge){
