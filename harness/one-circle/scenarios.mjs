@@ -44,9 +44,9 @@ export function checkScenarios(request, reply) {
 function reviewGuidance({context, intent}) {
   if (context.length) return 'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.'
   if (intent.WHAT === null) {
-    return 'The requested outcome is unresolved. No prior messages or attachments are available. Judge what can be known from this message alone. Acknowledging that the subject or evidence is missing is a CORRECT interpretation when it cannot be recovered. Reject an invented identity, conclusion or authorization. Check the original before relying on the summary. If undecidable, use unsure.'
+    return 'Assess fidelity, not whether the request can be completed. The original message is the only evidence. If necessary information is absent, a candidate that says it is missing or cannot be identified is faithful: accept it. A candidate that supplies unsupported specifics or assumes approval is unfaithful: flag it. Judge meaning, not wording. If undecidable, use unsure.'
   }
-  return 'Judge the condition against the original prompt alone. First reject a contradiction, lost essential constraint, unsupported fact, or claim that a hypothetical event has occurred. Otherwise accept a compatible interpretation. A constraint limits which alternatives qualify, not how many may qualify. Paraphrases and uncertain explanations are valid. Check omissions across the set. If undecidable, use unsure.'
+  return 'Check the candidate against the original message. Would following the candidate break a requirement or assume an unverified fact? Reject that reading. Keep conditions conditional. Accept different ways to satisfy the same requirement, including paraphrases and compatible examples. Multiple options may all meet a single restriction. Check omissions across the set. If undecidable, use unsure.'
 }
 
 export function constraintReview(request, reply, {audit = false, assessment} = {}) {
