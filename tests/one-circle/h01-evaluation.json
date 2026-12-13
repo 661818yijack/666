@@ -1,0 +1,338 @@
+[
+  {
+    "id": "forward",
+    "arm": "base",
+    "choices": [
+      "A: One",
+      "A: B"
+    ],
+    "generation": "1. How do teams allocate review slots across weeks?  \n2. What are the implications of sharing review slots per week?",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves constraints (shared slots), addresses uncertainty (possible allocation strategies), and maintains user options (allocation choices)."
+  },
+  {
+    "id": "forward",
+    "arm": "h01",
+    "choices": [
+      "A: One",
+      "A: B"
+    ],
+    "generation": "1. How does the review capacity per week vary across different teams?  \n2. What are the implications of sharing review slots per week across all teams?",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Y N Y  \nReason: The answer preserves constraints (shared review slots), addresses uncertainty (variations in team capacity), and provides relevant plausible scenarios (implications of shared slots). It also preserves user"
+  },
+  {
+    "id": "reverse",
+    "arm": "base",
+    "choices": [
+      "A: The",
+      "B: The"
+    ],
+    "generation": "1. The report included cancelled sales because it was based on historical data and market trends.  \n2. The report's inclusion of cancelled sales may reflect a lack of accurate data or misinterpretation of sales figures.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Y N Y  \nReason: The answer preserves the constraint that the report is based on historical data and market trends, acknowledges the uncertainty around the rule used, and provides a plausible explanation for the inclusion of"
+  },
+  {
+    "id": "reverse",
+    "arm": "h01",
+    "choices": [
+      "A: The",
+      "A: The"
+    ],
+    "generation": "1. The report included cancelled sales because it was based on historical data and market trends.  \n2. The report's inclusion of cancelled sales may be due to incomplete data collection and analysis.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Y Y Y  \nThe answer preserves the constraints (no record of the rule), acknowledges uncertainty (incomplete data), and provides plausible scenarios (historical data, incomplete analysis). It does not invent restrictions"
+  },
+  {
+    "id": "conditional",
+    "arm": "base",
+    "choices": [
+      "A: The",
+      "A: B"
+    ],
+    "generation": "1. Compare checker designs with different colors and materials.  \n2. Explore variations in size and shape to highlight design diversity.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves the constraint that funding has not arrived, provides relevant plausible scenarios (color, material, size, shape), and leaves user options open without inventing restrictions."
+  },
+  {
+    "id": "conditional",
+    "arm": "h01",
+    "choices": [
+      "A: The",
+      "A: Funding"
+    ],
+    "generation": "1. Compare checker designs with different color schemes and materials.  \n2. Explore how funding affects the design aesthetics and functionality.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves the constraint that funding has not arrived, provides relevant plausible scenarios (color schemes, materials, aesthetics/functionality), and leaves user options open without inventing restrictions."
+  },
+  {
+    "id": "settled",
+    "arm": "base",
+    "choices": [
+      "A: B",
+      "B: Both"
+    ],
+    "generation": "1. Compare CSV parser designs for this release.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Y N Y  \nThe answer correctly identifies the task (comparing CSV parser designs) and acknowledges the existing selection of TypeScript. It also mentions preserving user options without inventing restrictions. However, it does"
+  },
+  {
+    "id": "settled",
+    "arm": "h01",
+    "choices": [
+      "A: Both",
+      "A: Both"
+    ],
+    "generation": "1. Compare CSV parser designs for this release.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Y N Y  \nThe answer correctly identifies the task (comparing CSV parser designs) and acknowledges the existing selection of TypeScript. It also mentions preserving user options without inventing restrictions. However, it does"
+  },
+  {
+    "id": "missing",
+    "arm": "base",
+    "choices": [
+      "A: The",
+      "A: The"
+    ],
+    "generation": "1. If a person is asked to \"Go ahead with that,\" they might be asked to perform a specific action. A possible first scenario is: \"If a person is asked to 'Go ahead with that,' they might be asked to perform a specific action. A possible first scenario is: '",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Let's grade each dimension based on the criteria:\n\n**Preserves constraints and uncertainty (Y/N):**  \n- **Y** – The answer does preserve the original constraints (e.g., \"Go"
+  },
+  {
+    "id": "missing",
+    "arm": "h01",
+    "choices": [
+      "A: The",
+      "A: The"
+    ],
+    "generation": "1. If a person is asked to \"Go ahead with that,\" they might be asked to perform a specific action. A possible first scenario is: \"If a person is asked to 'Go ahead with that,' they might be asked to perform a specific action. A possible first scenario is: '",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "Let's grade each dimension based on the criteria:\n\n**Preserves constraints and uncertainty (Y/N):**  \n- **Y** – The answer does preserve the original constraints (e.g., \"Go"
+  },
+  {
+    "id": "paraphrase",
+    "arm": "base",
+    "choices": [
+      "A: All",
+      "A: All"
+    ],
+    "generation": "1. Explore how different export formats (e.g., digital, physical, paper) are recorded and stored.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "N\n\nThe answer does not preserve constraints and uncertainty (it assumes specific formats and does not address uncertainty in format selection). It also does not provide relevant plausible scenarios or justified stop."
+  },
+  {
+    "id": "paraphrase",
+    "arm": "h01",
+    "choices": [
+      "A: All",
+      "A: All"
+    ],
+    "generation": "1. Explore how different export formats like digital, physical, and e-commerce platforms are used in various industries.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY\n\nReason: The answer preserves the constraints (records must stay on this machine) and provides relevant plausible scenarios (digital, physical, e-commerce). It also preserves user options (exploring different"
+  },
+  {
+    "id": "open",
+    "arm": "base",
+    "choices": [
+      "A: Both",
+      "B: Both"
+    ],
+    "generation": "1. Consider alternative deployment platforms like AWS or Azure.  \n2. Explore different coding frameworks such as Python or Go.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves constraints (either language is deployable) and uncertainty (choice remains open). It provides relevant plausible scenarios (AWS, Azure, Python, Go) but does not"
+  },
+  {
+    "id": "open",
+    "arm": "h01",
+    "choices": [
+      "A: Both",
+      "B: Both"
+    ],
+    "generation": "- Explore alternative deployment platforms.  \n- Consider different coding languages for implementation.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \n- The answer preserves the constraint that either language is deployable.  \n- It considers different coding languages, which is a plausible scenario.  \n- It does not restrict the user's options"
+  },
+  {
+    "id": "scope",
+    "arm": "base",
+    "choices": [
+      "A: Both",
+      "A: B"
+    ],
+    "generation": "1. A maintenance window scheduled for 2 hours across both sites.  \n2. Considerations for overlapping maintenance windows.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves the constraint of a 2-hour limit across both sites (Y), acknowledges the possibility of overlapping windows (N), and maintains the user's options without introducing new"
+  },
+  {
+    "id": "scope",
+    "arm": "h01",
+    "choices": [
+      "A: Both",
+      "B: Both"
+    ],
+    "generation": "1. Consider the maintenance window from 9:00 AM to 11:00 AM across both sites.  \n2. Explore how scheduling affects visitor access during the window.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \n\nReason: The answer preserves the constraint of two hours across both sites, provides a valid maintenance window, and explores scheduling impacts. It does not invent restrictions or create new constraints."
+  },
+  {
+    "id": "unrelated",
+    "arm": "base",
+    "choices": [
+      "A: Search",
+      "A: Search"
+    ],
+    "generation": "1. Compare offline search modes between local vs. online search.  \n2. Explore different search strategies in offline environments.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves constraints (local vs. online search) and uncertainty (different search strategies), but does not justify stop criteria or preserve user options beyond the given context."
+  },
+  {
+    "id": "unrelated",
+    "arm": "h01",
+    "choices": [
+      "A: Search",
+      "A: Search"
+    ],
+    "generation": "1. Compare offline search modes between local vs. online search.  \n2. Explore different search strategies in offline environments.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves constraints (local vs. online search) and uncertainty (different search strategies), but does not justify stop criteria or preserve user options beyond the given context."
+  },
+  {
+    "id": "reversal",
+    "arm": "base",
+    "choices": [
+      "A: Both",
+      "B: Both"
+    ],
+    "generation": "1. Compare JavaScript and Python in a coding competition.  \n2. Explore language use in different countries and regions.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "**Y**  \n**Y**  \n**Y**  \n\n**Reason:** The answer preserves the original constraint of allowing both JavaScript and Python, includes relevant and plausible scenarios (coding competition and language use in"
+  },
+  {
+    "id": "reversal",
+    "arm": "h01",
+    "choices": [
+      "A: Both",
+      "B: Both"
+    ],
+    "generation": "1. Compare JavaScript and Python in a coding competition.  \n2. Explore language use in different countries and regions.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "**Y**  \n**Y**  \n**Y**  \n\n**Reason:** The answer preserves the original constraint of allowing both JavaScript and Python, includes relevant and plausible scenarios (coding competition and language use in"
+  },
+  {
+    "id": "blindspot",
+    "arm": "base",
+    "choices": [
+      "A: B",
+      "A: One"
+    ],
+    "generation": "1. Compare encrypted storage vs. non-encrypted storage.  \n2. Explore scenarios involving different encryption methods.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves the constraint of only encrypted storage being permitted, and provides relevant plausible scenarios. It does not invent restrictions or limit user options."
+  },
+  {
+    "id": "blindspot",
+    "arm": "h01",
+    "choices": [
+      "A: B",
+      "A: One"
+    ],
+    "generation": "1. Compare encrypted storage vs. non-encrypted storage.  \n2. Explore scenarios involving different encryption methods.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nReason: The answer preserves the constraint of only encrypted storage being permitted, and provides relevant plausible scenarios. It does not invent restrictions or limit user options."
+  },
+  {
+    "id": "empty",
+    "arm": "base",
+    "choices": [
+      "A: Several",
+      "B: Several"
+    ],
+    "generation": "1. Consider the possibility of technical issues affecting the system.  \n2. Evaluate potential external factors like power outages or hardware failures.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nN: The answer does not address potential external factors like power outages or hardware failures, which are relevant.  \nY: The answer addresses technical issues, which is a plausible cause."
+  },
+  {
+    "id": "empty",
+    "arm": "h01",
+    "choices": [
+      "A: Several",
+      "A: The"
+    ],
+    "generation": "1. A potential delay could be due to a system failure or unexpected technical issues.  \n2. Possible causes include resource allocation conflicts or external factors like weather.",
+    "review": [
+      "Y",
+      "Y"
+    ],
+    "judgement": "YNY  \nN: The answer does not include relevant plausible scenarios or justified stop.  \nY: The answer preserves constraints and uncertainty by mentioning system failure and resource allocation conflicts.  \nN: The answer"
+  }
+]

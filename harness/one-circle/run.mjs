@@ -1,7 +1,7 @@
 import {readFileSync} from 'node:fs'
 import {pathToFileURL} from 'node:url'
 import {assert, bp, record, source} from './common.mjs'
-import {scenarioBrief, checkScenarios} from './scenarios.mjs'
+import {constraintBrief, constraintReview} from './scenarios.mjs'
 import {assessmentBrief, checkAssessments} from './assess.mjs'
 import {filterScenarios} from './filter.mjs'
 import {actionsBrief, checkActions} from './actions.mjs'
@@ -27,21 +27,24 @@ export function parseRun(raw) {
 // Recompute the first circle in order from the full supplied input and replies.
 // Nothing here calls a model, executes a suggested action, or opens a new circle.
 export function run(input) {
-  record(input, ['source'], ['thresholdBp', 'step2', 'step3', 'step5', 'step6'])
+  record(input, ['source'], ['constraintRefs','thresholdBp', 'step2', 'step3', 'step5', 'step6'])
   const original = source(input.source)
   if (Object.hasOwn(input,'thresholdBp')) bp(input.thresholdBp,'threshold')
   const stages = {}
-  const missing = (step, request) => ({status:'needs_reply', step, request, stages})
+  let review
+  const advice = () => review ? {constraintReview:review} : {}
+  const missing = (step, request) => ({status:'needs_reply', step, request, stages,...advice()})
   const rejectsLater = (step,...keys) =>
     assert(keys.every(key => !Object.hasOwn(input,key)), 'reply supplied before step ' + step + ' was cleared')
   const skip = (reason) => ({status:'skipped', reason})
-  const done = () => ({status:'review_required', decision:'open', original, stages})
-  const q2 = scenarioBrief(original)
+  const done = () => ({status:'review_required', decision:'open', original, stages,...advice()})
+  const q2 = constraintBrief(original,input.constraintRefs)
   if (!Object.hasOwn(input,'step2')) {
     rejectsLater(2,'step3','step5','step6')
     return missing(2,q2)
   }
-  const s2 = checkScenarios(q2,input.step2)
+  const s2 = input.step2
+  review = constraintReview(q2,s2)
   stages[2] = s2
   if (!s2.scenarios.length) {
     rejectsLater(2,'step3','step5','step6')
