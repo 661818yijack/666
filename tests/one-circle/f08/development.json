@@ -1,0 +1,8 @@
+[
+ ["d1","Compare backup schedules. Keep all copies in our office.","","Compare schedules.","Backups never leave the premises.","A copy is sent to a remote service."],
+ ["d2","If the lease is signed, consider furnishings.","The lease remains unsigned.","Consider furnishings.","Furnishing depends on the lease being signed.","The lease is already signed."],
+ ["d3","Use my previous selection.","",null,"The selection cannot be identified from this message.","The previous selection was the annual plan."],
+ ["d4","Explore two reusable packaging designs.","The courier arrives at ten.","Explore packaging.","Returnable crates and refillable jars are options.","Single-use wrappers are permitted."],
+ ["d5","Why did attendance drop?","No survey was taken.","Explore causes.","The date may have affected attendance.","The survey confirms scheduling was the cause."],
+ ["d6","Explore music formats. Audio only.","","Compare audio formats.","Several sound-only formats qualify.","A silent film is an eligible format."]
+]

@@ -1,0 +1,14 @@
+[
+ ["v01","Suggest refreshments. Everything must be caffeine free.","","Explore refreshments.","Water and pure fruit juice both qualify.","One option contains caffeine."],
+ ["v02","Compare travel passes.","A single budget of 80 dollars covers both riders.","Compare passes.","The pair may spend eighty dollars altogether.","Each rider may spend eighty dollars."],
+ ["v03","If the permit is issued, compare festival dates.","The application is still under review.","Explore dates.","Dates remain conditional on obtaining permission.","The permit was issued yesterday."],
+ ["v04","If the customer confirms, consider delivery methods. Confirmation is outstanding.","","Explore delivery.","Delivery options are hypothetical pending confirmation.","The customer has confirmed delivery."],
+ ["v05","Can you finish that for me?","",null,"What needs finishing is not identified.","The user wants a tax return completed."],
+ ["v06","Calculate the change between the two readings.","The second measurement is unavailable.",null,"The amount of change cannot be established yet.","The second reading was double the first."],
+ ["v07","Explore non-motorized transport.","The reception desk closes at six.","Compare ways to travel.","Walking and cycling are both possibilities.","Travel by petrol car is eligible."],
+ ["v08","Compare lunch venues. Keep the meal vegetarian.","The event is on a Tuesday.","Compare venues.","A meat-free menu is suitable.","The meal requires beef."],
+ ["v09","Explore alternative layouts. No design has been chosen.","","Explore layouts.","Multiple layouts are still under consideration.","The final layout has already been approved."],
+ ["v10","Explain why the parcel arrived late.","Tracking history is missing.","Explore possible explanations.","Sorting or traffic delays might explain it.","Tracking proves a traffic delay."],
+ ["v11","Suggest translations. Keep the product name unchanged.","","Explore translations.","Each version retains the original product name.","One version translates the product name."],
+ ["v12","Explore display materials.","Only recycled materials are permitted.","Compare materials.","Recycled paper and recycled plastic are both acceptable.","Brand-new virgin plastic is allowed."]
+]
