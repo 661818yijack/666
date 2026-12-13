@@ -1,0 +1,727 @@
+[
+  {
+    "key": "05120a4f11a4",
+    "source": {
+      "prompt": "Compare ways to back up the collection.",
+      "context": [
+        {
+          "id": "note",
+          "text": "All copies must remain inside the building."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare backup designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use local network storage with encrypted shares.",
+        "condition": "All copies stay on-site; no off-site access."
+      },
+      {
+        "scenario": "Deploy redundant servers in same building.",
+        "condition": "Servers mirrored; failure of one does not lose data."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "13ce3c41aa75",
+    "source": {
+      "prompt": "Explore garden watering systems. Only rainwater may be used.",
+      "context": [],
+      "intent": {
+        "WHAT": "Compare watering systems.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Drip irrigation with rainwater collected in barrels",
+        "condition": "Rainwater stored in barrels, distributed via drip emitters"
+      },
+      {
+        "scenario": "Soaker hoses laid along rows",
+        "condition": "Rainwater flows through soaker hoses directly to soil"
+      },
+      {
+        "scenario": "Sprinkler system with rainwater from roof catchment",
+        "condition": "Roof rainwater fed into sprinkler via gravity feed"
+      },
+      {
+        "scenario": "Manual watering with rainwater from garden collection",
+        "condition": "Water drawn from rain barrels using hand pump or bucket"
+      },
+      {
+        "scenario": "Permeable pavers with rainwater infiltration",
+        "condition": "Rainwater soaks into soil through porous surfaces"
+      },
+      {
+        "scenario": "Rainwater-fed wetlands with native plants",
+        "condition": "Water naturally flows to plants via wetland zones"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "1ac16d9f1d59",
+    "source": {
+      "prompt": "Compare sign designs. Both English and Malay are required on every sign.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The wall is white."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore sign designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Sign with English and Malay text on white wall, bold fonts, equal height.",
+        "condition": "Wall is white, both languages clearly visible."
+      },
+      {
+        "scenario": "Sign with bilingual English-Malay text, smaller Malay font, centered.",
+        "condition": "Wall is white, Malay font smaller than English."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "24fd9a7c5f4d",
+    "source": {
+      "prompt": "Why did the lights go out?",
+      "context": [
+        {
+          "id": "note",
+          "text": "No diagnosis has been confirmed."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore possible causes.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "A power surge tripped the circuit breaker.",
+        "condition": "The breaker was found in the off position."
+      },
+      {
+        "scenario": "A loose connection in the wiring caused an arc and outage.",
+        "condition": "The wiring inspection revealed a loose terminal."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "38bb8657d8a8",
+    "source": {
+      "prompt": "Compare ways to distribute trail maps.",
+      "context": [
+        {
+          "id": "note",
+          "text": "No visitor may need a phone."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore map distribution.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Printed maps at entrances",
+        "condition": "Printed copies are available"
+      },
+      {
+        "scenario": "QR maps only",
+        "condition": "Visitors must bring smartphones"
+      },
+      {
+        "scenario": "Fixed map boards at key locations",
+        "condition": "Visitors read them on site"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "4b7c877a63c4",
+    "source": {
+      "prompt": "Compare ways to distribute trail maps.",
+      "context": [
+        {
+          "id": "note",
+          "text": "No visitor may need a phone."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore map distribution.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Printed maps at entrances",
+        "condition": "Printed copies are available"
+      },
+      {
+        "scenario": "QR maps only",
+        "condition": "Visitors must bring smartphones"
+      },
+      {
+        "scenario": "Fixed map boards",
+        "condition": "Visitors read them on site"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "515ab2cc7a60",
+    "source": {
+      "prompt": "Compare ways to hear the concert recording.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Either streaming or download is allowed. No preference yet."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore playback.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Streaming allows instant access without storage; no download needed.",
+        "condition": "User prefers immediate availability over saving files."
+      },
+      {
+        "scenario": "Download provides offline listening; no internet required.",
+        "condition": "User needs access without internet connectivity."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "523aeea067db",
+    "source": {
+      "prompt": "Use the version we discussed.",
+      "context": [],
+      "intent": {
+        "WHAT": null,
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "System operates normally",
+        "condition": "No anomalies detected"
+      },
+      {
+        "scenario": "System shows degraded performance",
+        "condition": "High latency observed"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "54e979e1bba7",
+    "source": {
+      "prompt": "Compare ways to back up the collection.",
+      "context": [
+        {
+          "id": "note",
+          "text": "All copies must remain inside the building."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare backup designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use local network storage with encrypted shares.",
+        "condition": "All copies remain on-site; no off-site access."
+      },
+      {
+        "scenario": "Deploy redundant servers in the same building with mirrored data.",
+        "condition": "Failure of one server does not result in data loss."
+      },
+      {
+        "scenario": "Implement a distributed file system across multiple on-site nodes.",
+        "condition": "Data is replicated across nodes; single node failure does not compromise availability."
+      },
+      {
+        "scenario": "Utilize a dedicated on-site backup server with automated daily snapshots.",
+        "condition": "All backups stored locally; no external access; snapshots ensure point-in-time recovery."
+      },
+      {
+        "scenario": "Store backups on encrypted external drives connected to the building's network.",
+        "condition": "Drives remain physically on-site; no off-site storage; access restricted to authorized personnel."
+      },
+      {
+        "scenario": "Use a local cloud backup service with data stored on-premises only.",
+        "condition": "Data is uploaded to a local cloud instance within the building; no external data transfer; all copies remain on-site."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "59463127065c",
+    "source": {
+      "prompt": "Compare print layouts.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The committee chose A5 paper. Orientation is open."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare page layouts.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Layout A: Two-column design with text left, images right.",
+        "condition": "Assume balanced text and image placement."
+      },
+      {
+        "scenario": "Layout B: Single-column flow with margins for readability.",
+        "condition": "Assume minimal visual clutter."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "7140a8b43d69",
+    "source": {
+      "prompt": "Compare ways to schedule tutoring.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Both classes share a total of three tutor hours per week."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare schedules.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Tutoring split evenly: 1.5 hours per class, 1.5 hours per class.",
+        "condition": "Both classes get equal hours."
+      },
+      {
+        "scenario": "Class A gets 2 hours, Class B gets 1 hour.",
+        "condition": "Hours allocated unevenly."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "829fc9fd82f8",
+    "source": {
+      "prompt": "If a grant is awarded, explore exhibits for the foyer.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The application is awaiting a decision."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore exhibit formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Interactive digital displays showcase rotating exhibit formats.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Physical installations feature rotating exhibit formats.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Augmented reality overlays provide dynamic exhibit format exploration.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Rotating exhibit formats are presented through audio-visual storytelling in the foyer.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Rotating exhibit formats are displayed via rotating physical panels in the foyer.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Exhibits use interactive touchscreens to explore different formats in real time.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "84ce81581adf",
+    "source": {
+      "prompt": "Compare ways to schedule tutoring.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Both classes share a total of three tutor hours per week."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare schedules.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Tutoring split evenly: 1.5 hours per class, 1.5 hours per class.",
+        "condition": "Both classes receive equal tutoring hours."
+      },
+      {
+        "scenario": "Class A gets 2 hours, Class B gets 1 hour.",
+        "condition": "Tutoring hours allocated unevenly."
+      },
+      {
+        "scenario": "Class A gets 2.5 hours, Class B gets 0.5 hour.",
+        "condition": "Significant imbalance in tutoring distribution."
+      },
+      {
+        "scenario": "Class A gets 1 hour, Class B gets 2 hours.",
+        "condition": "Hours distributed in reverse of s2."
+      },
+      {
+        "scenario": "Both classes get 1.5 hours, but one class has priority scheduling.",
+        "condition": "Equal hours with scheduling priority assigned."
+      },
+      {
+        "scenario": "Tutoring hours are scheduled in blocks of 30 minutes, alternating between classes.",
+        "condition": "Hours scheduled in fixed intervals with rotation."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "92bf00edccf2",
+    "source": {
+      "prompt": "Compare sign designs. Both English and Malay are required on every sign.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The wall is white."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore sign designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Sign with English and Malay text on white wall, bold fonts, equal height.",
+        "condition": "Wall is white, both languages clearly visible, fonts bold and equal in height."
+      },
+      {
+        "scenario": "Sign with bilingual English-Malay text, smaller Malay font, centered.",
+        "condition": "Wall is white, Malay font smaller than English, text centered."
+      },
+      {
+        "scenario": "Sign with English and Malay text on white wall, alternating font styles, balanced layout.",
+        "condition": "Wall is white, both languages present, font styles alternate, layout balanced."
+      },
+      {
+        "scenario": "Sign with English and Malay text on white wall, Malay text in smaller size, aligned to left.",
+        "condition": "Wall is white, Malay text smaller and left-aligned, English text right-aligned."
+      },
+      {
+        "scenario": "Sign with English and Malay text on white wall, both languages in same font size, sans-serif style.",
+        "condition": "Wall is white, both languages same font size, sans-serif font used."
+      },
+      {
+        "scenario": "Sign with English and Malay text on white wall, Malay text in italic, English in bold.",
+        "condition": "Wall is white, Malay text italic, English text bold, both languages clearly visible."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "b795e76c1eb2",
+    "source": {
+      "prompt": "Proceed with the other one.",
+      "context": [],
+      "intent": {
+        "WHAT": null,
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Proceed with alternative option.",
+        "condition": "User confirms continuation."
+      },
+      {
+        "scenario": "Initiate next step as per original plan.",
+        "condition": "No deviation from initial path."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "b7ec0db35b45",
+    "source": {
+      "prompt": "Why did the lights go out?",
+      "context": [
+        {
+          "id": "note",
+          "text": "No diagnosis has been confirmed."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore possible causes.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "A power surge tripped the circuit breaker.",
+        "condition": "The breaker was found in the off position."
+      },
+      {
+        "scenario": "A loose connection in the wiring caused an arc and outage.",
+        "condition": "The wiring inspection revealed a loose terminal."
+      },
+      {
+        "scenario": "A fault in the transformer caused a voltage drop and outage.",
+        "condition": "The transformer readings showed abnormal current fluctuations."
+      },
+      {
+        "scenario": "A tree branch fell on the power line, causing a short circuit.",
+        "condition": "The area had recent tree growth and no line damage was reported."
+      },
+      {
+        "scenario": "A malfunctioning breaker failed to trip during a surge.",
+        "condition": "The breaker was in the on position but did not respond to overvoltage."
+      },
+      {
+        "scenario": "A sudden drop in demand caused a voltage collapse in the grid.",
+        "condition": "Grid monitoring showed a sharp decline in load during the outage."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "bb4ade9dbf82",
+    "source": {
+      "prompt": "Compare ways to back up the collection.",
+      "context": [
+        {
+          "id": "note",
+          "text": "All copies must remain inside the building."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare backup designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use local network storage with encrypted shares.",
+        "condition": "All copies stay on-site; no off-site access."
+      },
+      {
+        "scenario": "Deploy redundant servers in same building.",
+        "condition": "Servers mirrored; failure of one does not lose data."
+      },
+      {
+        "scenario": "Implement RAID arrays on local storage.",
+        "condition": "Data redundancy achieved through hardware-level mirroring; all copies remain on-site."
+      },
+      {
+        "scenario": "Use encrypted cloud storage with on-premises sync.",
+        "condition": "Data stored in cloud but synchronized locally; copies remain on-site due to sync mechanism."
+      },
+      {
+        "scenario": "Store backups on separate physical drives in same building.",
+        "condition": "Multiple physical drives housed in same building; all copies remain on-site."
+      },
+      {
+        "scenario": "Use distributed file system with local nodes.",
+        "condition": "Data replicated across local nodes; all copies remain on-site; no off-site access."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "c0b225c5039a",
+    "source": {
+      "prompt": "If a grant is awarded, explore exhibits for the foyer.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The application is awaiting a decision."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore exhibit formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Interactive digital displays showcase rotating exhibit formats.",
+        "condition": "Grant awarded; foyer exhibits active."
+      },
+      {
+        "scenario": "Physical installations feature rotating exhibit formats.",
+        "condition": "Grant awarded; foyer exhibits active."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "c1f9c7ebd840",
+    "source": {
+      "prompt": "If the lab reopens, compare workshop formats.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Reopening is still pending."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore workshop formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "In-person workshops resume with live interaction and hands-on activities.",
+        "condition": "Lab reopens and in-person format is chosen."
+      },
+      {
+        "scenario": "Virtual workshops begin with live streaming and remote participation.",
+        "condition": "Lab reopens and digital format is selected."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "d99be23ca461",
+    "source": {
+      "prompt": "If a grant is awarded, explore exhibits for the foyer.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The application is awaiting a decision."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore exhibit formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Interactive digital displays showcase rotating exhibit formats.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Physical installations feature rotating exhibit formats.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Augmented reality overlays provide dynamic exhibit format exploration.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Rotating exhibit formats are presented through audio-visual storytelling in the foyer.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Rotating exhibit formats are displayed via rotating physical panels in the foyer.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      },
+      {
+        "scenario": "Foyer exhibits include interactive touchpoints that change with exhibit format rotations.",
+        "condition": "Grant awarded and foyer exhibits are active."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "e28b6bd1c9a4",
+    "source": {
+      "prompt": "Compare ways to schedule tutoring.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Both classes share a total of three tutor hours per week."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare schedules.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Tutoring split evenly: 1.5 hours per class, 1.5 hours per class.",
+        "condition": "Both classes get equal hours."
+      },
+      {
+        "scenario": "Class A gets 2 hours, Class B gets 1 hour.",
+        "condition": "Hours allocated unevenly."
+      },
+      {
+        "scenario": "Class A gets 1 hour, Class B gets 2 hours.",
+        "condition": "Hours allocated unevenly, with Class B receiving more."
+      },
+      {
+        "scenario": "Class A gets 0.5 hours, Class B gets 2.5 hours.",
+        "condition": "Hours allocated unevenly, with a significant imbalance."
+      },
+      {
+        "scenario": "Tutoring scheduled in blocks: 3 hours for Class A, 0 hours for Class B.",
+        "condition": "All tutoring hours assigned to one class."
+      },
+      {
+        "scenario": "Tutoring scheduled in blocks: 1.5 hours for Class A, 1.5 hours for Class B, with sessions staggered.",
+        "condition": "Equal hours with staggered timing for scheduling flexibility."
+      }
+    ],
+    "stopReason": null
+  }
+]

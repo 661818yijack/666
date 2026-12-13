@@ -34,3 +34,33 @@ test('F09 retention uses both comparators, strict fidelity and no rounding',()=>
     assert.ok(!passes({...candidate,...change},b,a))
   }
 })
+
+test('F09 archived calls reconcile by unique run, status, input and revision',async()=>{
+  const {replay}=await import('./one-circle/f09/replay.mjs')
+  const {readFileSync}=await import('node:fs')
+  const results=replay()
+  assert.equal(results.attempts,158)
+  assert.deepEqual(results,JSON.parse(readFileSync(new URL('one-circle/f09/results.json',import.meta.url))))
+  assert.deepEqual(results.dev.acceptance,{local:false,source:false,state:false})
+  assert.deepEqual(results.final.acceptance,{'final-local':false})
+})
+
+test('F09 distinguishes a justified stop from an unwarranted stop and binds advice to each',async()=>{
+  const {verify}=await import('./one-circle/f09/score.mjs')
+  const missing=cases.find(row=>row[0]==='missing')
+  const {request}=run(fixture(missing))
+  const stop=verify('stop-baseline')[0].step2
+  assert.equal(stop.stopReason,missing[4])
+  assert.deepEqual(stop.scenarios,[])
+  const reviewed=constraintReview(request,stop,{audit:true}).semantic
+  assert.deepEqual(reviewed.targets,[null])
+  for(const arm of ['stop-local','stop-ordinary']){
+    const changed=verify(arm)[0].step2
+    assert.equal(changed.scenarios.length,6)
+    assert.notEqual(constraintReview(request,changed,{audit:true}).semantic.reviewId,reviewed.reviewId)
+  }
+  const conditional=data.trials.find(t=>t.id==='conditional'&&!t.audit).step2
+  const q=run(fixture(cases.find(row=>row[0]==='conditional'))).request
+  assert.deepEqual(constraintReview(q,conditional,{audit:true}).semantic.targets,[null])
+  assert.notEqual(conditional.inputId,stop.inputId)
+})
