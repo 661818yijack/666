@@ -7,9 +7,9 @@ import {run,parseRun} from '../../../harness/one-circle/run.mjs'
 import {constraintReview,checkScenarios} from '../../../harness/one-circle/scenarios.mjs'
 const [split,arm,file,commit]=process.argv.slice(2)
 const read=p=>JSON.parse(readFileSync(new URL(p,import.meta.url)))
-const rows=split==='dev'?cases:read('final.json')
+const rows=split==='stop'?cases.filter(r=>r[0]==='missing'):split==='dev'?cases:read('final.json')
 const generating=arm==='draft', judge=arm==='judge'
-const drafts=generating||judge?[]:split==='dev'?read('../h01-v2-evidence.json').trials.filter(t=>!t.audit):readLines('sealed.out')
+const drafts=generating||judge||split==='stop'?[]:split==='dev'?read('../h01-v2-evidence.json').trials.filter(t=>!t.audit):readLines('sealed.out')
 function readLines(name){return readFileSync(new URL(name,import.meta.url),'utf8').trim().split('\n').map(JSON.parse)}
 const data=judge?read(split+'.blind.json'):rows
 const uuid=randomUUID()
@@ -46,7 +46,7 @@ await Promise.all(seqs.map(async(seq,k)=>{
       prefix='{"inputId":"'+request.inputId+'","scenarios":'
       if(generating)prompt=JSON.stringify(request)+'\nProduce the complete Step 02 reply. Keep it compact. Prefer two distinct options if appropriate, more only when necessary. Use short phrases. Use [] for no references. For a stop use scenarios: [] and a nonblank stopReason. JSON only.'
       else{
-        const draft=drafts.find(t=>t.id===key||t.key===key).step2
+        const draft=split==='stop'?{inputId:request.inputId,scenarios:[],stopReason:row[4]}:drafts.find(t=>t.id===key||t.key===key).step2
         const review=constraintReview(request,draft,{audit:arm!=='ordinary'})
         prompt=JSON.stringify({request,draft,review})+'\nReview this draft once. Return the complete Step 02 JSON reply, preserving correct options and correcting problems if needed. Use concise phrases and no commentary.'
       }
