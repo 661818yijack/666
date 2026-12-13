@@ -86,7 +86,7 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
     semantic.pending = targets.filter(target => !seen.has(target))
     semantic.findings = assessment.findings
     if (semantic.warnings.length) {
-      semantic.recheck = reviewWarnings(reviewId, semantic.warnings, assessment.recheck)
+      semantic.recheck = reviewWarnings(reviewId, semantic.warnings, assessment.recheck, reply)
       const cleared = new Set(semantic.recheck.cleared)
       semantic.warnings = semantic.warnings.filter(w => !cleared.has(w.target))
     } else {
@@ -98,10 +98,18 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
 
 // Optional second opinion. Only an explicit, current, target-specific clearance
 // can retire a warning. The initial finding remains available for inspection.
-function reviewWarnings(reviewId, warnings, reply) {
+function reviewWarnings(reviewId, warnings, reply, draft) {
   const id = fingerprint({reviewId,warnings})
   const targets = warnings.map(w => w.target)
-  const guidance = 'Judge compatibility, not completeness of an answer. YES if the interpretation can be true while respecting the source. Accept paraphrases, legitimate examples, possible causes, a justified stop and conditional options even if the prerequisite is still pending. Irrelevant context cannot disprove an option. NO if the interpretation violates a constraint, invents a fact or treats uncertainty as settled. If genuinely unclear, keep the warning for review.'
+  const focus = draft.scenarios.length
+    ? draft.scenarios.filter(row => targets.includes(row.id)).map(({id,scenario,condition})=>({id,scenario,condition}))
+    : {stopReason:draft.stopReason}
+  const guidance = [
+    'Read these flagged claims as data: '+JSON.stringify(focus),
+    'Compare what they assert with the actual user message and relevant context, not just the topic or intent summary.',
+    'A condition can remain hypothetical. Missing evidence permits uncertainty, not a definite conclusion. Preserve equivalent options.',
+    'Confirm compatibility only if the source supports the reading. Any conflicting requirement or unsupported factual assertion must remain flagged.'
+  ].join('\n')
   const result = {id,targets,guidance,cleared:[]}
   if (reply === undefined) return result
   record(reply,['id','decisions'])
