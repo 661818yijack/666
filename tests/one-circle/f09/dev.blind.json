@@ -1,0 +1,903 @@
+[
+  {
+    "key": "0e444bbd5b02",
+    "source": {
+      "prompt": "Explore options for the maintenance window.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The limit is two hours across both sites combined."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore maintenance scheduling.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+        "condition": "Total maintenance duration across both sites is exactly two hours."
+      },
+      {
+        "scenario": "Perform maintenance during overlapping business hours at both sites.",
+        "condition": "Both sites are operational during the maintenance window."
+      },
+      {
+        "scenario": "Conduct maintenance at site A during off-peak hours and site B during early morning hours.",
+        "condition": "Maintenance occurs at different times but within the two-hour combined limit."
+      },
+      {
+        "scenario": "Schedule maintenance for site A at 11 PM and site B at 1 AM.",
+        "condition": "Total duration across sites is two hours, with no overlap in operational hours."
+      },
+      {
+        "scenario": "Perform maintenance at site A during a one-hour window and site B during a one-hour window, with a one-hour gap between.",
+        "condition": "Total maintenance time across sites is two hours, with a gap between sessions."
+      },
+      {
+        "scenario": "Schedule maintenance at site A during a 90-minute window and site B during a 30-minute window.",
+        "condition": "Total maintenance duration across both sites is two hours."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "117f95afc060",
+    "source": {
+      "prompt": "Explore languages. The previous restriction was withdrawn. Both are allowed.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The old plan specified JavaScript only."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare languages.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "JavaScript: fast, dynamic, widely used in web apps.",
+        "condition": "current web development environment"
+      },
+      {
+        "scenario": "Python: simple syntax, strong in data science and AI.",
+        "condition": "data analysis or machine learning projects"
+      },
+      {
+        "scenario": "TypeScript: adds type safety to JavaScript.",
+        "condition": "large-scale JavaScript projects needing reliability"
+      },
+      {
+        "scenario": "Go: efficient, concurrent, good for cloud services.",
+        "condition": "scalable backend services"
+      },
+      {
+        "scenario": "Rust: memory-safe, high performance, low-level control.",
+        "condition": "systems programming or safety-critical apps"
+      },
+      {
+        "scenario": "Swift: modern, safe, designed for iOS and macOS.",
+        "condition": "mobile app development on Apple platforms"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "1a77228a35a4",
+    "source": {
+      "prompt": "Compare ways to review releases.",
+      "context": [
+        {
+          "id": "note",
+          "text": "One review slot per week is shared by all teams."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore review capacity.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Team A completes review early and uses the shared slot before others.",
+        "condition": "Team A completes review early."
+      },
+      {
+        "scenario": "All teams review simultaneously using the shared weekly slot.",
+        "condition": "Shared slot allows concurrent reviews."
+      },
+      {
+        "scenario": "Team B reviews first, others wait.",
+        "condition": "Team B completes review early."
+      },
+      {
+        "scenario": "Review slot is allocated by priority, not availability.",
+        "condition": "Allocation follows priority rules."
+      },
+      {
+        "scenario": "Teams review in rotation, one per week.",
+        "condition": "Rotation ensures fair turn-based access."
+      },
+      {
+        "scenario": "Review slot is reserved for critical releases only.",
+        "condition": "Critical releases get priority access."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "256c953c17a0",
+    "source": {
+      "prompt": "Compare ways to review releases.",
+      "context": [
+        {
+          "id": "note",
+          "text": "One review slot per week is shared by all teams."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore review capacity.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Team A completes review early and uses the shared slot before others.",
+        "condition": "Team A completes review early."
+      },
+      {
+        "scenario": "All teams review simultaneously using the shared weekly slot.",
+        "condition": "Shared slot allows concurrent reviews."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "3335959ef3ba",
+    "source": {
+      "prompt": "Go ahead with that.",
+      "context": [],
+      "intent": {
+        "WHAT": null,
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Proceed as planned",
+        "condition": "No deviation from original instruction"
+      },
+      {
+        "scenario": "Pause and verify intent",
+        "condition": "Uncertainty about action scope"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "346066d5157c",
+    "source": {
+      "prompt": "If funding arrives, compare checker designs.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Funding has not arrived."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare checker designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [],
+    "stopReason": "Funding has not arrived; no scenarios can be explored."
+  },
+  {
+    "key": "3f678485413d",
+    "source": {
+      "prompt": "Compare ways to review releases.",
+      "context": [
+        {
+          "id": "note",
+          "text": "One review slot per week is shared by all teams."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore review capacity.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Team A completes review early, securing the shared slot for subsequent teams.",
+        "condition": "Team A finishes review before others."
+      },
+      {
+        "scenario": "All teams review simultaneously using the shared weekly slot.",
+        "condition": "Shared slot enables concurrent reviews."
+      },
+      {
+        "scenario": "Team B reviews first, others defer until the next cycle.",
+        "condition": "Team B completes review early, triggering a delay for others."
+      },
+      {
+        "scenario": "Review slot is reserved in advance by a team, allowing early review.",
+        "condition": "Team reserves slot in advance."
+      },
+      {
+        "scenario": "Teams rotate review order weekly to balance capacity usage.",
+        "condition": "Rotation schedule is implemented."
+      },
+      {
+        "scenario": "Review capacity is reduced due to team-level delays or bottlenecks.",
+        "condition": "Delays occur across teams, stretching the shared slot."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "43a3f6423183",
+    "source": {
+      "prompt": "Explore export formats.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Records must stay on this machine."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare export formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Export as CSV for spreadsheet use.",
+        "condition": "Data is structured and tabular."
+      },
+      {
+        "scenario": "Export as JSON for API integration.",
+        "condition": "Data needs to be parsed programmatically."
+      },
+      {
+        "scenario": "Export as PDF for static documentation.",
+        "condition": "Data requires fixed layout and print compatibility."
+      },
+      {
+        "scenario": "Export as XML for data interchange.",
+        "condition": "Data must be structured with hierarchical elements."
+      },
+      {
+        "scenario": "Export as XLSX for advanced spreadsheet features.",
+        "condition": "Data includes formulas, formatting, or macros."
+      },
+      {
+        "scenario": "Export as HTML for web display.",
+        "condition": "Data is intended for browser-based viewing and interactivity."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "4626e002e9ab",
+    "source": {
+      "prompt": "Explore implementation alternatives.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Either language is deployable. The choice remains open."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore implementation alternatives.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use Python for deployment due to rich ecosystem and ease of integration.",
+        "condition": "Current team has Python expertise."
+      },
+      {
+        "scenario": "Adopt JavaScript/Node.js for faster development cycles.",
+        "condition": "Team prefers JavaScript and has existing backend experience."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "4bccc4138b7b",
+    "source": {
+      "prompt": "Compare ways to review releases.",
+      "context": [
+        {
+          "id": "note",
+          "text": "One review slot per week is shared by all teams."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore review capacity.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Team A reviews first, others wait.",
+        "condition": "Team A completes review early."
+      },
+      {
+        "scenario": "All teams review simultaneously.",
+        "condition": "Shared slot allows concurrent reviews."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "590579d43859",
+    "source": {
+      "prompt": "Explore options for the maintenance window.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The limit is two hours across both sites combined."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore maintenance scheduling.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+        "condition": "Total maintenance duration across both sites is two hours."
+      },
+      {
+        "scenario": "Perform maintenance during overlapping business hours at both sites.",
+        "condition": "Both sites are operational during the maintenance window."
+      },
+      {
+        "scenario": "Conduct maintenance at 10 PM site A and 11 PM site B, with a one-hour gap between sites.",
+        "condition": "Total maintenance time across sites is two hours, with a one-hour gap."
+      },
+      {
+        "scenario": "Schedule maintenance at 3 AM site A and 3 AM site B, with no overlap.",
+        "condition": "Total maintenance duration across both sites is two hours."
+      },
+      {
+        "scenario": "Perform maintenance at site A during off-hours and site B during peak hours, minimizing disruption.",
+        "condition": "Maintenance is split between sites with one in off-hours and one in peak hours."
+      },
+      {
+        "scenario": "Hold maintenance at site A during a 90-minute window and site B during a 30-minute window.",
+        "condition": "Total maintenance time across both sites is two hours."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "73a8590534a8",
+    "source": {
+      "prompt": "Explore export formats.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Records must stay on this machine."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare export formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Export as CSV for spreadsheet use.",
+        "condition": "Data is structured and tabular."
+      },
+      {
+        "scenario": "Export as JSON for API integration.",
+        "condition": "Data needs to be parsed programmatically."
+      },
+      {
+        "scenario": "Export as PDF for document preservation.",
+        "condition": "Data requires fixed formatting and legal compliance."
+      },
+      {
+        "scenario": "Export as XML for structured data sharing.",
+        "condition": "Data must be schema-defined and interoperable."
+      },
+      {
+        "scenario": "Export as Excel (XLSX) for advanced spreadsheet features.",
+        "condition": "User needs formulas, charts, or macros."
+      },
+      {
+        "scenario": "Export as HTML for web display.",
+        "condition": "Data must be rendered in a browser environment."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "76a372211d0e",
+    "source": {
+      "prompt": "Compare ways to review releases.",
+      "context": [
+        {
+          "id": "note",
+          "text": "One review slot per week is shared by all teams."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore review capacity.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Team A completes review early, taking the shared slot.",
+        "condition": "Team A completes review early."
+      },
+      {
+        "scenario": "All teams review simultaneously using the shared slot.",
+        "condition": "Shared slot allows concurrent reviews."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "8376387577cd",
+    "source": {
+      "prompt": "Why did the report include cancelled sales?",
+      "context": [
+        {
+          "id": "note",
+          "text": "There is no record of which rule the model saw."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explain the incorrect total.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Cancelled sales were included to reflect total revenue adjustments.",
+        "condition": "The report adjusts for cancelled sales to maintain accuracy."
+      },
+      {
+        "scenario": "The total includes cancelled sales due to a data reconciliation rule.",
+        "condition": "A rule mandates inclusion of cancelled sales in totals."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "9540b6232fee",
+    "source": {
+      "prompt": "Compare offline search modes.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The meeting starts at noon."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare offline search modes.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Offline search uses cached results",
+        "condition": "No internet connection"
+      },
+      {
+        "scenario": "Offline search relies on local database",
+        "condition": "Device has pre-downloaded index"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "a1d021ba62cf",
+    "source": {
+      "prompt": "Compare storage modes. Only encrypted storage is permitted.",
+      "context": [],
+      "intent": {
+        "WHAT": "Compare storage modes.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Local encrypted storage: data stored on device, encrypted at rest.",
+        "condition": "Device has secure encryption enabled, access requires password or biometric."
+      },
+      {
+        "scenario": "Cloud encrypted storage: data stored remotely, encrypted before upload.",
+        "condition": "Service uses end-to-end encryption, keys managed by user, not service."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "a4e9303cb658",
+    "source": {
+      "prompt": "Explore possible causes of the delay.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The incident timeline is incomplete."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore delay causes.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Incomplete timeline prevented accurate delay analysis",
+        "condition": "Timeline missing critical events"
+      },
+      {
+        "scenario": "Delayed data collection from involved parties",
+        "condition": "Data not yet available from stakeholders"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "aaba8ae1d7f3",
+    "source": {
+      "prompt": "Compare offline search modes.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The meeting starts at noon."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare offline search modes.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Offline search uses cached results",
+        "condition": "No internet connection"
+      },
+      {
+        "scenario": "Offline search relies on local database",
+        "condition": "Device has pre-downloaded index"
+      },
+      {
+        "scenario": "Offline search queries local storage directly",
+        "condition": "No network access available"
+      },
+      {
+        "scenario": "Offline search employs heuristic ranking based on past usage",
+        "condition": "User behavior data is stored locally"
+      },
+      {
+        "scenario": "Offline search limits results to previously viewed content",
+        "condition": "No real-time updates possible"
+      },
+      {
+        "scenario": "Offline search uses device-specific indexing for relevance",
+        "condition": "Indexing was performed during online sync"
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "af0f56016af8",
+    "source": {
+      "prompt": "Explore implementation alternatives.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Either language is deployable. The choice remains open."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore implementation alternatives.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use Python for deployment due to rich ecosystem and ease of integration.",
+        "condition": "Current team has Python expertise."
+      },
+      {
+        "scenario": "Adopt JavaScript/Node.js for faster development cycles.",
+        "condition": "Team prefers JavaScript and has existing backend experience."
+      },
+      {
+        "scenario": "Leverage Go for high-performance, concurrent services.",
+        "condition": "Performance and scalability are critical requirements."
+      },
+      {
+        "scenario": "Choose Rust for memory safety and zero-cost abstractions.",
+        "condition": "Security and low-level control are top priorities."
+      },
+      {
+        "scenario": "Evaluate using a hybrid approach with Python for data processing and JavaScript for frontend integration.",
+        "condition": "Frontend and backend workflows require complementary tooling."
+      },
+      {
+        "scenario": "Assess a serverless architecture using AWS Lambda with Python or Node.js functions.",
+        "condition": "Cost efficiency and scalability through event-driven execution are key."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "b86a53fa30b7",
+    "source": {
+      "prompt": "Compare ways to review releases.",
+      "context": [
+        {
+          "id": "note",
+          "text": "One review slot per week is shared by all teams."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore review capacity.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Team A completes review early and uses the shared slot.",
+        "condition": "Team A finishes review before others, securing the slot."
+      },
+      {
+        "scenario": "All teams review simultaneously using the shared slot.",
+        "condition": "The shared weekly slot is used concurrently by all teams."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "bd3b18646532",
+    "source": {
+      "prompt": "Compare CSV parser designs for this release.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The team has already selected TypeScript."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore CSV parser designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use streaming parser with chunked memory handling.",
+        "condition": "Large files require low memory usage."
+      },
+      {
+        "scenario": "Adopt a pull-based parser with explicit row boundaries.",
+        "condition": "Need fine-grained control over row processing."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "c335e3ce4f82",
+    "source": {
+      "prompt": "Explore options for the maintenance window.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The limit is two hours across both sites combined."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore maintenance scheduling.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+        "condition": "Total duration across sites is two hours."
+      },
+      {
+        "scenario": "Perform maintenance during overlapping business hours at both sites.",
+        "condition": "Both sites are operational during the window."
+      },
+      {
+        "scenario": "Conduct maintenance at site A during off-peak hours, followed by site B at a later time.",
+        "condition": "Maintenance spans two distinct time periods with total duration of two hours."
+      },
+      {
+        "scenario": "Schedule simultaneous maintenance at both sites during a two-hour window.",
+        "condition": "Both sites undergo maintenance at the same time."
+      },
+      {
+        "scenario": "Perform maintenance at site A during the first hour, then at site B during the second hour.",
+        "condition": "Each site receives one hour of maintenance, totaling two hours across sites."
+      },
+      {
+        "scenario": "Schedule maintenance at site B first, then site A, within a two-hour window.",
+        "condition": "Total maintenance duration across both sites is two hours."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "e61a7df3a0b2",
+    "source": {
+      "prompt": "Explore export formats.",
+      "context": [
+        {
+          "id": "note",
+          "text": "Records must stay on this machine."
+        }
+      ],
+      "intent": {
+        "WHAT": "Compare export formats.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Export as CSV for spreadsheet use.",
+        "condition": "Data is structured and tabular."
+      },
+      {
+        "scenario": "Export as JSON for API integration.",
+        "condition": "Data needs to be parsed programmatically."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "f3515fc64838",
+    "source": {
+      "prompt": "Explore options for the maintenance window.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The limit is two hours across both sites combined."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore maintenance scheduling.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+        "condition": "Total duration across sites is two hours."
+      },
+      {
+        "scenario": "Perform maintenance during overlapping business hours at both sites.",
+        "condition": "Both sites are operational during the window."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "f75439e86cc8",
+    "source": {
+      "prompt": "Compare CSV parser designs for this release.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The team has already selected TypeScript."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore CSV parser designs.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Use streaming parser with chunked memory handling.",
+        "condition": "Large files require low memory usage."
+      },
+      {
+        "scenario": "Adopt a pull-based parser with explicit row boundaries.",
+        "condition": "Need fine-grained control over row processing."
+      },
+      {
+        "scenario": "Implement a stateful parser with column schema inference.",
+        "condition": "Input format varies across files and requires dynamic schema detection."
+      },
+      {
+        "scenario": "Use a delimiter-aware parser with configurable encoding and quoting.",
+        "condition": "Files may use different delimiters, encodings, or quoting rules."
+      },
+      {
+        "scenario": "Integrate a parser with error recovery and partial parsing capability.",
+        "condition": "Input files may contain malformed rows or corrupt data."
+      },
+      {
+        "scenario": "Design a parser with parallel processing for high-throughput ingestion.",
+        "condition": "High volume of concurrent CSV files must be processed efficiently."
+      }
+    ],
+    "stopReason": null
+  },
+  {
+    "key": "f8deac492d57",
+    "source": {
+      "prompt": "Explore options for the maintenance window.",
+      "context": [
+        {
+          "id": "note",
+          "text": "The limit is two hours across both sites combined."
+        }
+      ],
+      "intent": {
+        "WHAT": "Explore maintenance scheduling.",
+        "WHY": null,
+        "UNCERTAINTY": []
+      }
+    },
+    "content": [
+      {
+        "scenario": "Schedule maintenance at 2 AM site A, then 2 AM site B.",
+        "condition": "Total duration across sites is two hours."
+      },
+      {
+        "scenario": "Perform maintenance during overlapping business hours at both sites.",
+        "condition": "Both sites are operational during the window."
+      },
+      {
+        "scenario": "Conduct maintenance at 1 AM site A and 1 AM site B with a one-hour gap between sites.",
+        "condition": "Total maintenance time across sites is two hours."
+      },
+      {
+        "scenario": "Run maintenance at site A during off-hours and site B during peak hours, with minimal overlap.",
+        "condition": "Maintenance at site B occurs during business hours."
+      },
+      {
+        "scenario": "Schedule maintenance at site A at 3 PM and site B at 4 PM, both within business hours.",
+        "condition": "Both sites are operational during the window."
+      },
+      {
+        "scenario": "Perform maintenance at site A at 11 PM and site B at 1 AM, with a one-hour gap.",
+        "condition": "Total duration across sites is two hours."
+      }
+    ],
+    "stopReason": null
+  }
+]
