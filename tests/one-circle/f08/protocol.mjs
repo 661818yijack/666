@@ -80,3 +80,16 @@ export function verify(prefix,split,mode,base) {
   assert.equal(expected.size,0)
   return {grades,digest:hash(JSON.stringify(meta)),meta}
 }
+
+// Check the actual model input against the currently selected code. Older
+// experimental arms intentionally require their own guidance to reproduce.
+export function verifyPrompts(prefix,split,mode,parent,initial) {
+  const result=verify(prefix,split,mode,parent)
+  const tasks=new Map(inputs(split).map(task=>[task.key,task]))
+  for (const line of readFileSync(prefix+'.out','utf8').trim().split('\n')) {
+    if(!line) continue
+    const {key,promptHash}=JSON.parse(line)
+    assert.equal(promptHash,hash(question(tasks.get(key),mode,initial?.grades.get(key))),key)
+  }
+  return result
+}

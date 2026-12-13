@@ -113,7 +113,11 @@ function reviewWarnings(reviewId, warnings, reply, source, draft) {
       : [draft.stopReason]),
     'YES for a compatible alternative, honest uncertainty or equivalent wording. NO for a claim that invents facts or changes a requirement. Check who shares a limit and whether the claim multiplies it. Reject unsupported certainty.'
   ].join('\n')
-  const result = {id,targets,guidance,confirmation,cleared:[]}
+  // A second opinion cannot supply a missing target. Preserve the proposed
+  // clearance as evidence, but leave the original warning visible. A stop
+  // can still be justified precisely because the target is missing.
+  const unresolvedTarget = source.intent.WHAT === null && draft.scenarios.length > 0
+  const result = {id,targets,guidance,confirmation,unresolvedTarget,cleared:[]}
   if (reply === undefined) return result
   record(reply,['id','decisions'])
   assert(reply.id === id,'stale warning review')
@@ -130,7 +134,7 @@ function reviewWarnings(reviewId, warnings, reply, source, draft) {
       record(decision.confirmation,['verdict','reason'])
       assert(['consistent','uphold','unsure'].includes(decision.confirmation.verdict),'invalid confirmation')
       line(decision.confirmation.reason,'confirmation reason')
-      if (decision.confirmation.verdict === 'consistent') result.cleared.push(decision.target)
+      if (!unresolvedTarget && decision.confirmation.verdict === 'consistent') result.cleared.push(decision.target)
     }
   }
   return {...result,decisions:reply.decisions}
