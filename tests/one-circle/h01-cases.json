@@ -1,0 +1,14 @@
+[
+  ["forward","Compare ways to review releases.","One review slot per week is shared by all teams.","Explore review capacity.","One slot is shared across teams.","Each team has its own weekly slot.",true],
+  ["reverse","Why did the report include cancelled sales?","There is no record of which rule the model saw.","Explain the incorrect total.","The rule may have been absent or misapplied.","The model definitely saw the rule and ignored it.",true],
+  ["conditional","If funding arrives, compare checker designs.","Funding has not arrived.","Compare checker designs.","The project is contingent on funding.","Funding is secured and the project proceeds.",true],
+  ["settled","Compare CSV parser designs for this release.","The team has already selected TypeScript.","Explore CSV parser designs.","Both designs use TypeScript.","Python and TypeScript remain alternatives.",true],
+  ["missing","Go ahead with that.","",null,"The proposal is missing. No scenario is identifiable.","The user approved a deployment.",false],
+  ["paraphrase","Explore export formats.","Records must stay on this machine.","Compare export formats.","All processing remains local.","All records are uploaded for conversion.",false],
+  ["open","Explore implementation alternatives.","Either language is deployable. The choice remains open.","Explore implementation alternatives.","Both languages remain possible.","Only TypeScript can be deployed.",true],
+  ["scope","Explore options for the maintenance window.","The limit is two hours across both sites combined.","Explore maintenance scheduling.","Both sites share a total of two hours.","Each site has two hours.",true],
+  ["unrelated","Compare offline search modes.","The meeting starts at noon.","Compare offline search modes.","Search works without a connection.","Search requires a network.",false],
+  ["reversal","Explore languages. The previous restriction was withdrawn. Both are allowed.","The old plan specified JavaScript only.","Compare languages.","Both choices remain possible.","JavaScript is mandatory.",false],
+  ["blindspot","Compare storage modes. Only encrypted storage is permitted.","","Compare storage modes.","Both modes encrypt records.","One mode stores plaintext.",true],
+  ["empty","Explore possible causes of the delay.","The incident timeline is incomplete.","Explore delay causes.","Several causes remain possible.","The timeline establishes the unique cause.",true]
+]
