@@ -61,8 +61,8 @@ export function constraintReview(request, reply, {audit = false, assessment} = {
   const targets = reply.scenarios.length ? reply.scenarios.map(row => row.id) : [null]
   const semantic = {
     reviewId, targets,
-    guidance:'Check each scenario and condition or the stop reason against the original prompt, all context and intent. Check the set for omissions. Ignore citation presence. Flag conflicts, unsupported certainty and lost constraints. Allow equivalent wording, inapplicable limits and hypothetical branches. Use unsure when evidence is insufficient.',
-    revision:'Read the original prompt AND all context again. Compare the draft to each still-applicable restriction, even without a reference. If an important limit or fixed decision disappeared, make its effect visible in a condition. Check combined quantities across participants. Preserve open alternatives. For missing evidence, distinguish possible explanations. If only a prerequisite is missing, explore the requested hypothetical. If the subject itself is unknown, return an empty list with the missing information. Preserve feasible distinct options and wording wherever possible. Do not substitute restatements of rules for options.',
+    guidance:'Compare the meaning of each condition or stop to the original prompt and relevant context. Accept equivalent wording and compatible possibilities. Flag a specific contradiction, missing essential limit or claim stronger than the evidence. A possibility is not a fact. Ignore citation presence. Check omissions across the set. If undecidable, use unsure.',
+    revision:'Keep every compatible option. Change only the part that conflicts with the source or loses an essential limit. Preserve distinct choices, uncertainty and hypothetical branches. If the subject is missing, state what is needed. Otherwise keep the draft unchanged when no correction is justified.',
     pending:targets, warnings:[]
   }
   if (assessment !== undefined) {

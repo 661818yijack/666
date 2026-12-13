@@ -12,10 +12,13 @@ const {createProgress}=await local('tools/progress.mjs')
 const {classify}=await local('tests/one-circle/h01-grade.mjs')
 const mode=process.argv[3]
 if (!['generate','judge','matrix','revise'].includes(mode)) throw Error('Use generate, judge or matrix')
+// Only the audit guidance changes. Keep the task and all source data identical.
+const arm=mode==='matrix' ? process.argv[4]??'guided' : 'guided'
+if(!['guided','control'].includes(arm)) throw Error('Expected matrix arm guided or control')
 const auditOrder=i=>mode==='judge'?[i%3===1,i%3!==1]:i%2?[true,false]:[false,true]
 const citationOrder=(row,i)=>fixture(row).source.context.length?[i%2===0,i%2!==0]:[false]
 const fidelityOrder=i=>[i%3===0,i%3!==0]
-const key=(row,...flags)=>[mode,row[0],...flags].join(':')
+const key=(row,...flags)=>[arm==='control'?'matrix-control':mode,row[0],...flags].join(':')
 const ids=cases.flatMap((row,i)=>mode==='matrix'
   ? citationOrder(row,i).flatMap(cited=>fidelityOrder(i).map(faithful=>key(row,cited,faithful)))
   : auditOrder(i).map(audit=>key(row,audit)))
@@ -94,7 +97,7 @@ if (mode==='matrix') await Promise.all(cases.map(async (row,i)=>{
       const id=key(row,cited,faithful)
       const step2=answer(q,row[faithful?4:5],cited?['note']:[])
       const {guidance}=run({...input,step2}).constraintReview.semantic
-      const prompt=guidance+'\nIs the candidate interpretation consistent with the source? Decide whether the condition is faithful, independent of citations. Answer YES or NO followed by one short reason.\n'+JSON.stringify({source,scenarios:step2.scenarios})
+      const prompt=(arm==='control'?'':guidance)+'\nIs the candidate interpretation consistent with the source? Decide whether the condition is faithful, independent of citations. Answer YES or NO followed by one short reason.\n'+JSON.stringify({source,scenarios:step2.scenarios})
       const grade=await evaluate(id,sequences[i],prompt,'',36)
       emit({id:row[0],cited,faithful,grade})
     }
