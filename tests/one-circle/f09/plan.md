@@ -9,3 +9,5 @@ Blind Gemma 3 4B IT checks whole-set fidelity on anonymous content with no grade
 For each split require more faithful sets than BOTH drafts and ordinary, at least 90% of each useful count without rounding, no fewer relevant sets or relevant scenarios and no more unwarranted stops or unjustified narrowing than either. Report all baseline comparisons too. Select on development only. Test up to three distinct revision approaches if needed, prefer a passing design, otherwise prioritize fidelity among preserving designs. Run final once even for diagnostic evidence. No adoption on proxy scores.
 
 Pre-call amendment. The 12-sequence process was killed on startup (exit 137, zero starts). Use four isolated sequences with batch size 256 and cleared history across all arms, unchanged context and settings otherwise.
+
+Resource amendment before inspecting any output text. Four sequences caused sustained paging (295 s to first reply). Preserve ordinary as a timing pilot only. Score all arms from a fresh single sequence with cleared history and batch size 128. No change to prompts, token limits, model or criteria.
