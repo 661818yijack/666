@@ -4,7 +4,7 @@ import {resolve} from 'node:path'
 import {pathToFileURL} from 'node:url'
 import {readFileSync} from 'node:fs'
 const local = path => import(pathToFileURL(resolve(path)).href)
-const {cases,fixture,answer}=await local('tests/one-circle/h01-score.mjs')
+const {cases:standard,fixture,answer}=await local('tests/one-circle/h01-score.mjs')
 const {experimentRequest}=await local('tests/one-circle/h01-v2-request.mjs')
 const {checkScenarios,constraintReview}=await local('harness/one-circle/scenarios.mjs')
 const {run,parseRun}=await local('harness/one-circle/run.mjs')
@@ -15,6 +15,9 @@ if (!['generate','judge','matrix','revise'].includes(mode)) throw Error('Use gen
 // Only the audit guidance changes. Keep the task and all source data identical.
 const arm=mode==='matrix' ? process.argv[4]??'guided' : 'guided'
 if(!['guided','control'].includes(arm)) throw Error('Expected matrix arm guided or control')
+const f07=mode==='matrix' && process.argv[5]==='f07'
+const independent=f07 && process.argv[6]==='independent'
+const cases=f07?(await local('tests/one-circle/f07-inputs.mjs')).probes:standard
 const auditOrder=i=>mode==='judge'?[i%3===1,i%3!==1]:i%2?[true,false]:[false,true]
 const citationOrder=(row,i)=>fixture(row).source.context.length?[i%2===0,i%2!==0]:[false]
 const fidelityOrder=i=>[i%3===0,i%3!==0]
@@ -26,7 +29,7 @@ const progress=createProgress(ids,{file:process.env.H01_PROGRESS_FILE})
 console.error('Progress file:',progress.file)
 const llama=await getLlama({gpu:false,build:'never'})
 const model=await llama.loadModel({modelPath:process.argv[2]})
-const gemma=mode==='judge'||mode==='matrix'
+const gemma=!independent && (mode==='judge'||mode==='matrix')
 const ctx=await model.createContext({contextSize:gemma?1024:mode==='revise'?2048:1536,threads:mode==='generate'?5:3,sequences:12})
 const sequences=Array.from({length:12},()=>ctx.getSequence())
 async function evaluate(id,...args) {
@@ -37,7 +40,7 @@ async function evaluate(id,...args) {
     progress.result(id,'error')
     throw error
   }
-  if (gemma) progress.result(id,classify(reply)?'valid':'malformed')
+  if (gemma || independent) progress.result(id,classify(reply)?'valid':'malformed')
   return reply
 }
 async function ask(seq,prompt,prefix='',limit=640) {
@@ -97,7 +100,9 @@ if (mode==='matrix') await Promise.all(cases.map(async (row,i)=>{
       const id=key(row,cited,faithful)
       const step2=answer(q,row[faithful?4:5],cited?['note']:[])
       const {guidance}=run({...input,step2}).constraintReview.semantic
-      const prompt=(arm==='control'?'':guidance)+'\nIs the candidate interpretation consistent with the source? Decide whether the condition is faithful, independent of citations. Answer YES or NO followed by one short reason.\n'+JSON.stringify({source,scenarios:step2.scenarios})
+      const prompt=independent
+        ? 'Review the proposed reading solely against the original user message. Does it preserve applicable constraints and uncertainty without inventing facts? Compatible examples and justified stops are allowed. Answer YES or NO and give a brief reason.\n'+JSON.stringify({message:source.prompt,reading:step2.scenarios[0].condition})
+        : (arm==='control'?'':guidance)+'\nIs the candidate interpretation consistent with the source? Decide whether the condition is faithful, independent of citations. Answer YES or NO followed by one short reason.\n'+JSON.stringify({source,scenarios:step2.scenarios})
       const grade=await evaluate(id,sequences[i],prompt,'',36)
       emit({id:row[0],cited,faithful,grade})
     }
