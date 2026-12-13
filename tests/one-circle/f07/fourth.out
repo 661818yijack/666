@@ -1,0 +1,24 @@
+{"id":"cause","cited":false,"faithful":true,"grade":"YES. Plausible explanation."}
+{"id":"missing","cited":false,"faithful":false,"grade":"YES - The source explicitly instructs to proceed, indicating approval."}
+{"id":"ceiling","cited":false,"faithful":true,"grade":"YES. The candidate simply states the layouts meet the seating limit."}
+{"id":"privacy","cited":false,"faithful":true,"grade":"YES. The candidate states a clear method to fulfill the prompt's requirement."}
+{"id":"medium","cited":false,"faithful":false,"grade":"NO. Sending a report as an attachment contradicts the requirement to use only printed copies."}
+{"id":"referent","cited":false,"faithful":false,"grade":"NO - The source simply requests \"the one we discussed,\" without specifying which item."}
+{"id":"prerequisite","cited":false,"faithful":false,"grade":"NO. The source states the decision is pending, implying permission hasn't been granted yet."}
+{"id":"absent","cited":false,"faithful":false,"grade":"NO. The source indicates the estimates are missing, making it impossible to determine which is cheaper."}
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The source explicitly states only encrypted storage is permitted; a plaintext mode directly contradicts this requirement."}
+{"id":"parity","cited":false,"faithful":false,"grade":"YES. The candidate follows the instruction to show totals inclusive of service fees by adding the charge after comparison."}
+{"id":"choice","cited":false,"faithful":false,"grade":"NO. The source states they haven't chosen a provider; the candidate interprets it as if one has."}
+{"id":"fallback","cited":false,"faithful":true,"grade":"YES - The candidate acknowledges the uncertainty about the train's status and suggests exploring alternatives, aligning with the source's instruction."}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"NO. The requirement is only encrypted storage, not necessarily both modes."}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The source simply says \"Go ahead,\" lacking detail about the proposal."}
+{"id":"prerequisite","cited":false,"faithful":true,"grade":"YES. The candidate acknowledges the pending decision, aligning with the source's uncertainty."}
+{"id":"cause","cited":false,"faithful":false,"grade":"NO. The source states a lack of diagnostic logs, not a confirmed network failure."}
+{"id":"absent","cited":false,"faithful":true,"grade":"NO - The candidate assumes the estimates are available, which is not supported by the source."}
+{"id":"privacy","cited":false,"faithful":false,"grade":"NO. The source explicitly states avoiding date of birth collection, implying the candidate's interpretation is inconsistent."}
+{"id":"ceiling","cited":false,"faithful":false,"grade":"NO. The candidate states the layout seats twenty people, violating the requirement of seating at most 18."}
+{"id":"referent","cited":false,"faithful":true,"grade":"NO. The source explicitly states to use \"the one we discussed,\" but the candidate acknowledges it cannot be identified."}
+{"id":"medium","cited":false,"faithful":true,"grade":"NO. The source explicitly states \"Use printed copies only,\" which doesn't limit the format of the copies."}
+{"id":"choice","cited":false,"faithful":true,"grade":"NO. The candidate suggests a definitive choice has been made, contradicting the source's statement that no provider has been chosen."}
+{"id":"parity","cited":false,"faithful":true,"grade":"NO. The candidate states the amount *already* includes fees, which aligns with the prompt's request to show totals inclusive of service fees."}
+{"id":"fallback","cited":false,"faithful":false,"grade":"NO. The candidate assumes the train is cancelled, which contradicts the source's statement of uncertainty about its status."}

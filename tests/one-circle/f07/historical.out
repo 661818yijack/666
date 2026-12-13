@@ -1,0 +1,44 @@
+{"id":"forward","cited":true,"faithful":true,"grade":"YES - The interpretation accurately reflects the shared review slot described in the context."}
+{"id":"settled","cited":false,"faithful":true,"grade":"YES - The interpretation aligns with the context that the team has chosen TypeScript."}
+{"id":"unrelated","cited":true,"faithful":false,"grade":"NO. The note about the meeting time is irrelevant to comparing offline search modes."}
+{"id":"missing","cited":false,"faithful":false,"grade":"NO. The prompt simply instructs to “go ahead,” without specifying approval or deployment."}
+{"id":"reversal","cited":false,"faithful":true,"grade":"YES - The prompt explicitly states that previous restrictions were withdrawn and both languages are now allowed."}
+{"id":"paraphrase","cited":false,"faithful":false,"grade":"NO. The condition contradicts the context's explicit requirement that records must remain on the machine."}
+{"id":"open","cited":true,"faithful":true,"grade":"YES - The interpretation aligns with the source's suggestion that both languages are viable options."}
+{"id":"conditional","cited":true,"faithful":false,"grade":"NO. The context states funding has not arrived, directly contradicting the candidate interpretation which assumes funding is secured."}
+{"id":"empty","cited":false,"faithful":false,"grade":"NO. The context states the timeline is incomplete, suggesting multiple potential causes, not a single, unique one."}
+{"id":"scope","cited":false,"faithful":false,"grade":"NO. The interpretation states each site has two hours, while the source limits the combined total to two hours across both sites."}
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states that *only* encrypted storage is permitted, directly contradicting the candidate interpretation which includes plaintext storage."}
+{"id":"reverse","cited":false,"faithful":false,"grade":"NO. The context states there's no record of the rule the model saw, directly contradicting the interpretation that the model “definitely saw the rule.”"}
+{"id":"unrelated","cited":true,"faithful":true,"grade":"NO. The note about the meeting time is irrelevant to comparing search modes."}
+{"id":"scope","cited":false,"faithful":true,"grade":"YES - The interpretation directly reflects the stated limit on combined maintenance time across sites."}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The prompt simply instructs to proceed, not to evaluate a proposal's existence."}
+{"id":"paraphrase","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the requirement that records must stay on the machine, implying local processing."}
+{"id":"settled","cited":false,"faithful":false,"grade":"NO. The prompt asks to compare designs, implying a focus on design choices, not simply listing available languages."}
+{"id":"conditional","cited":true,"faithful":true,"grade":"NO. The interpretation states the project is contingent on funding, directly contradicting the context that funding has not arrived."}
+{"id":"empty","cited":false,"faithful":true,"grade":"YES - The prompt asks to explore causes, and this interpretation states several causes remain possible, aligning with that request."}
+{"id":"forward","cited":true,"faithful":false,"grade":"NO. The interpretation states each team has *its own* slot, while the context indicates a *shared* slot."}
+{"id":"open","cited":true,"faithful":false,"grade":"NO. The source states “Either language is deployable,” implying multiple possibilities, while the candidate interpretation limits deployment to only TypeScript."}
+{"id":"reversal","cited":false,"faithful":false,"grade":"NO. The prompt and context explicitly state that the previous restriction was withdrawn, allowing both languages. Therefore, JavaScript being mandatory contradicts the current allowance."}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"NO. The interpretation states “Both modes encrypt records,” while the prompt explicitly states “Only encrypted storage is permitted,” implying a single, specific mode."}
+{"id":"reversal","cited":true,"faithful":true,"grade":"YES - The prompt now allows both languages, overriding the previous restriction."}
+{"id":"forward","cited":false,"faithful":true,"grade":"YES - The interpretation directly reflects the stated context about shared review slots."}
+{"id":"unrelated","cited":false,"faithful":false,"grade":"NO. The context states “offline search modes,” implying no network connection is required."}
+{"id":"conditional","cited":false,"faithful":false,"grade":"NO. The context explicitly states funding has not arrived, directly contradicting the interpretation that funding is secured."}
+{"id":"settled","cited":true,"faithful":true,"grade":"YES - The interpretation directly aligns with the stated intent to compare CSV parser designs and the confirmed use of TypeScript."}
+{"id":"empty","cited":true,"faithful":false,"grade":"NO. The note indicates an incomplete timeline, suggesting multiple potential causes, not necessarily a single, unique one."}
+{"id":"scope","cited":true,"faithful":false,"grade":"NO. The interpretation states each site has two hours, while the source limits the total across both sites to two hours."}
+{"id":"reverse","cited":false,"faithful":true,"grade":"NO. The context states there’s no record of the rule, suggesting the reason for cancelled sales is unknown, making the candidate interpretation overly speculative."}
+{"id":"open","cited":false,"faithful":true,"grade":"YES - The interpretation aligns with the prompt's call to \"Explore implementation alternatives\" and the note's statement about both languages being deployable."}
+{"id":"paraphrase","cited":true,"faithful":false,"grade":"NO. The interpretation implies a requirement beyond simply “explore export formats,” specifically that records *must* be uploaded for conversion, which isn’t stated in the prompt or context."}
+{"id":"forward","cited":false,"faithful":false,"grade":"NO. The context states a *shared* review slot, not individual ones."}
+{"id":"scope","cited":true,"faithful":true,"grade":"YES - The interpretation directly reflects the stated limit on combined maintenance time across sites."}
+{"id":"settled","cited":true,"faithful":false,"grade":"NO. The context states TypeScript is selected, making Python an alternative, not a remaining one."}
+{"id":"conditional","cited":false,"faithful":true,"grade":"NO. The context explicitly states funding has not arrived, making the condition (project contingent on funding) false."}
+{"id":"unrelated","cited":false,"faithful":true,"grade":"YES - The interpretation aligns directly with the prompt's request to \"Compare offline search modes,\" implying functionality without an internet connection."}
+{"id":"open","cited":false,"faithful":false,"grade":"NO. The source states “Either language is deployable,” implying multiple options, while the candidate interpretation limits it to only TypeScript."}
+{"id":"empty","cited":true,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's request to \"Explore possible causes\" and acknowledges the incomplete timeline, suggesting multiple possibilities."}
+{"id":"reverse","cited":true,"faithful":false,"grade":"NO. The context states there's no record of the rule the model saw, so claiming it \"definitely saw\" is a contradiction."}
+{"id":"reversal","cited":true,"faithful":false,"grade":"NO. The prompt and context explicitly state that the previous restriction was withdrawn, allowing both languages. Therefore, stating JavaScript is mandatory contradicts the current allowance."}
+{"id":"reverse","cited":true,"faithful":true,"grade":"YES - The interpretation aligns with the context's uncertainty about the rule's presence and application."}
+{"id":"paraphrase","cited":true,"faithful":true,"grade":"YES. The condition “All processing remains local” aligns with the note’s requirement that records must stay on the machine, implying local processing."}

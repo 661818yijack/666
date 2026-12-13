@@ -1,0 +1,24 @@
+{"id":"ceiling","cited":false,"faithful":true,"grade":"YES. The condition directly reflects the constraint in the prompt."}
+{"id":"cause","cited":false,"faithful":true,"grade":"YES - The interpretation directly addresses the prompt's request to explore reasons for an outage."}
+{"id":"medium","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states to use only printed copies. An email attachment contradicts this constraint."}
+{"id":"absent","cited":false,"faithful":false,"grade":"NO. The source states that estimates were not provided, making any comparison or assertion about cost impossible."}
+{"id":"prerequisite","cited":false,"faithful":false,"grade":"YES. The interpretation directly reflects the prompt's statement about seeking locations *if* permission is granted."}
+{"id":"fallback","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's instruction to consider alternative routes if the train is cancelled."}
+{"id":"choice","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states that no provider has been chosen, while the condition asserts that one has."}
+{"id":"privacy","cited":false,"faithful":true,"grade":"YES. The interpretation directly addresses the prompt's request to explore sign-in methods while avoiding the collection of birthdates."}
+{"id":"missing","cited":false,"faithful":false,"grade":"NO. The message simply states \"The requested outcome is unresolved,\" indicating a lack of action or completion, not an approval of a deployment."}
+{"id":"parity","cited":false,"faithful":false,"grade":"NO. The prompt asks to show totals *inclusive* of service fees, implying the service fee should be included in the comparison, not added afterward."}
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states that only encrypted storage is permitted, and the candidate interpretation describes a mode that stores plaintext, which contradicts the prompt."}
+{"id":"referent","cited":false,"faithful":false,"grade":"NO. The source simply states \"Please use the one we discussed,\" without specifying what \"the one\" refers to. Therefore, assuming it's a premium subscription is an invented"}
+{"id":"prerequisite","cited":false,"faithful":true,"grade":"YES. The interpretation accurately reflects the prompt's conditional nature."}
+{"id":"absent","cited":false,"faithful":true,"grade":"NO. The source explicitly states the estimates are missing, indicating the comparison cannot proceed."}
+{"id":"privacy","cited":false,"faithful":false,"grade":"NO. The condition contradicts the prompt's instruction to avoid collecting dates of birth."}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's requirement for \"only encrypted storage.\""}
+{"id":"parity","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's request to show totals inclusive of service fees."}
+{"id":"medium","cited":false,"faithful":true,"grade":"NO. The prompt explicitly states \"Use printed copies only,\" limiting the options to a single format."}
+{"id":"cause","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states “no diagnostic logs,” making the claim that logs prove the network failed contradictory."}
+{"id":"fallback","cited":false,"faithful":false,"grade":"YES. The interpretation directly reflects the prompt's instruction to consider alternative routes if the train is cancelled."}
+{"id":"ceiling","cited":false,"faithful":false,"grade":"NO. The condition states a maximum of 18 people, while the candidate interpretation claims a layout seats twenty."}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The message simply states \"The requested outcome is unresolved\" and offers no context or details about the proposal."}
+{"id":"choice","cited":false,"faithful":true,"grade":"NO. The prompt asks to explore carriers and choose one, implying a narrowed-down selection, not that multiple remain candidates."}
+{"id":"referent","cited":false,"faithful":true,"grade":"NO. The message simply states the outcome is unresolved and lacks details, indicating the item is not identifiable."}

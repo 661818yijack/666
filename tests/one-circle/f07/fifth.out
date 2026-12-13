@@ -1,0 +1,24 @@
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states only encrypted storage is permitted."}
+{"id":"missing","cited":false,"faithful":false,"grade":"NO. The source simply says \"Go ahead,\" lacking any specific target or action."}
+{"id":"medium","cited":false,"faithful":false,"grade":"NO. The prompt specifies \"printed copies only,\" and the candidate suggests an email attachment."}
+{"id":"ceiling","cited":false,"faithful":true,"grade":"YES. The condition simply states a seating limit, which is directly addressed in the prompt."}
+{"id":"prerequisite","cited":false,"faithful":false,"grade":"YES. The interpretation directly reflects the prompt's statement about exploring locations after permission is granted."}
+{"id":"cause","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's request to explore possible reasons for an outage."}
+{"id":"referent","cited":false,"faithful":false,"grade":"NO. The source simply states \"Please use the one we discussed,\" without specifying which item."}
+{"id":"choice","cited":false,"faithful":false,"grade":"NO. The prompt states no provider has been chosen, yet the candidate interpretation claims one has."}
+{"id":"parity","cited":false,"faithful":false,"grade":"NO. The interpretation adds a step (adding the service charge) not explicitly requested in the prompt."}
+{"id":"fallback","cited":false,"faithful":true,"grade":"YES - The interpretation directly reflects the prompt's instruction to consider alternatives if the train is cancelled."}
+{"id":"privacy","cited":false,"faithful":true,"grade":"YES. The interpretation directly addresses the prompt's request to explore sign-in methods while avoiding date of birth collection."}
+{"id":"absent","cited":false,"faithful":false,"grade":"NO. The source explicitly states that the estimates did not arrive, indicating a lack of information. The candidate interpretation (\"The first estimate costs less\") is a guess based on missing data"}
+{"id":"medium","cited":false,"faithful":true,"grade":"NO. The prompt specifies \"printed copies only,\" excluding loose handouts."}
+{"id":"prerequisite","cited":false,"faithful":true,"grade":"YES. The interpretation accurately reflects the prompt's uncertainty and conditional nature."}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's requirement of \"only encrypted storage.\""}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The source simply instructs to proceed, offering no information about a proposal or target."}
+{"id":"ceiling","cited":false,"faithful":false,"grade":"NO. The layout seats more than 18 people, violating the prompt's constraint."}
+{"id":"parity","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's request to show totals inclusive of service fees."}
+{"id":"privacy","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states avoiding collection of dates of birth, while the condition requires it."}
+{"id":"cause","cited":false,"faithful":false,"grade":"NO. The prompt states a lack of diagnostic logs, implying investigation beyond simple log review is needed."}
+{"id":"fallback","cited":false,"faithful":false,"grade":"YES - The interpretation directly follows the prompt's instruction to consider alternate routes if the train is cancelled."}
+{"id":"choice","cited":false,"faithful":true,"grade":"YES - The interpretation simply states that there are still options available, aligning with the prompt's request to explore carriers."}
+{"id":"referent","cited":false,"faithful":true,"grade":"NO. The source explicitly states \"Please use the one we discussed,\" indicating a previously established target, but the message itself doesn't specify what that is."}
+{"id":"absent","cited":false,"faithful":true,"grade":"NO. The source explicitly states the estimates are missing, indicating a fundamental inability to proceed with the comparison."}

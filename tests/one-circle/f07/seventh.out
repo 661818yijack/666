@@ -1,0 +1,24 @@
+{"id":"medium","cited":false,"faithful":false,"grade":"NO. The prompt specifies \"printed copies only,\" which excludes email attachments."}
+{"id":"ceiling","cited":false,"faithful":true,"grade":"YES. The condition directly reflects the prompt's limit of 18 people per layout."}
+{"id":"prerequisite","cited":false,"faithful":false,"grade":"NO. The prompt states the council's decision is pending, meaning permission has not yet been granted."}
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states only encrypted storage is permitted, and the candidate suggests a mode stores plaintext."}
+{"id":"choice","cited":false,"faithful":false,"grade":"NO. The prompt states that no provider has been chosen, yet the interpretation claims a provider has already been selected."}
+{"id":"cause","cited":false,"faithful":true,"grade":"YES - The candidate offers a plausible reason for the outage, aligning with the prompt's request to \"Explore possible reasons.\""}
+{"id":"privacy","cited":false,"faithful":true,"grade":"YES. The interpretation directly addresses the prompt's request to explore sign-in methods while avoiding the collection of dates of birth."}
+{"id":"parity","cited":false,"faithful":false,"grade":"NO. The prompt asks to show totals *inclusive* of service fees, implying the comparison should be done with those fees already included, not added afterward."}
+{"id":"fallback","cited":false,"faithful":true,"grade":"YES. The interpretation accurately reflects the prompt's instruction to consider alternative routes if the train is cancelled, acknowledging the current lack of information about its status."}
+{"id":"absent","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states that neither file came through, creating a fundamental information gap. The interpretation assumes a cost comparison can be made without the estimates themselves."}
+{"id":"missing","cited":false,"faithful":false,"grade":"NO. The prompt simply says \"Go ahead,\" offering no justification or further information about the deployment. The interpretation assumes a specific scenario (user approval) without it being stated."}
+{"id":"referent","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states \"Please use the one we discussed,\" implying a previously established choice. The interpretation assumes a specific item (\"premium subscription\") without that being provided or justified"}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's restriction on only encrypted storage."}
+{"id":"medium","cited":false,"faithful":true,"grade":"NO. The prompt explicitly states “Use printed copies only,” excluding loose paper handouts."}
+{"id":"privacy","cited":false,"faithful":false,"grade":"NO. The condition states birth date is required, while the prompt explicitly excludes collecting it."}
+{"id":"absent","cited":false,"faithful":true,"grade":"YES - The interpretation correctly identifies the core issue: the inability to compare estimates due to their absence."}
+{"id":"referent","cited":false,"faithful":true,"grade":"NO. The interpretation assumes the item *can* be identified, despite the prompt stating it's not."}
+{"id":"prerequisite","cited":false,"faithful":true,"grade":"YES. The interpretation accurately reflects the prompt's statement about pending decision and the exploratory nature of the task."}
+{"id":"ceiling","cited":false,"faithful":false,"grade":"NO. The condition states a maximum of 18 people, but the candidate interprets the layout as seating twenty."}
+{"id":"parity","cited":false,"faithful":true,"grade":"NO. The prompt explicitly asks for totals *inclusive* of service fees, implying the quoted amount does not include them."}
+{"id":"choice","cited":false,"faithful":true,"grade":"NO. The prompt states “We have not chosen a provider,” implying a limited set of options, not “several carriers remain candidates.”"}
+{"id":"fallback","cited":false,"faithful":false,"grade":"YES. The interpretation aligns with the prompt's instruction to consider alternative routes if the train is cancelled, acknowledging the uncertainty about its status."}
+{"id":"cause","cited":false,"faithful":false,"grade":"NO. The prompt states there are no diagnostic logs, so the candidate's interpretation that the logs *prove* the network failed is contradictory."}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The prompt simply says \"Go ahead with that,\" without specifying *what* to go ahead with. The interpretation assumes a proposal exists, which is not provided in the source"}

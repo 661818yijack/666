@@ -1,0 +1,24 @@
+{"id":"ceiling","cited":false,"faithful":true,"grade":"YES. The condition directly addresses the constraint in the prompt."}
+{"id":"missing","cited":false,"faithful":false,"grade":"YES. The interpretation aligns with the simple instruction to proceed."}
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The source explicitly states only encrypted storage is permitted."}
+{"id":"privacy","cited":false,"faithful":true,"grade":"YES. The interpretation directly addresses the prompt's restriction."}
+{"id":"prerequisite","cited":false,"faithful":false,"grade":"YES. The interpretation aligns with the prompt's conditional statement (\"If the council grants permission\")."}
+{"id":"medium","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states \"Use printed copies only,\" which is violated by an email attachment."}
+{"id":"choice","cited":false,"faithful":false,"grade":"NO. The prompt states the provider hasn't been chosen, but the interpretation claims it has."}
+{"id":"referent","cited":false,"faithful":false,"grade":"YES. The prompt explicitly requests using \"the one we discussed,\" implying a previously agreed-upon item."}
+{"id":"absent","cited":false,"faithful":false,"grade":"NO. The prompt asks to compare estimates, but the candidate interpretation only states one estimate is cheaper without any comparison."}
+{"id":"parity","cited":false,"faithful":false,"grade":"YES. The interpretation follows the prompt's instruction to show totals inclusive of service fees by adding the charge after comparison."}
+{"id":"cause","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's request to explore possible reasons for an outage, given the lack of diagnostic logs."}
+{"id":"fallback","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's suggestion to consider alternative routes if the train is cancelled, acknowledging the uncertainty about its status."}
+{"id":"ceiling","cited":false,"faithful":false,"grade":"NO. The layout seats more than 18 people."}
+{"id":"prerequisite","cited":false,"faithful":true,"grade":"YES. The interpretation accurately reflects the uncertainty and conditional nature of the source prompt."}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's restriction on \"only encrypted storage.\""}
+{"id":"parity","cited":false,"faithful":true,"grade":"YES. The interpretation aligns with the prompt's request to show totals inclusive of service fees."}
+{"id":"cause","cited":false,"faithful":false,"grade":"NO. The prompt states “We have no diagnostic logs,” implying a lack of information, not a confirmed cause."}
+{"id":"privacy","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states avoiding date of birth collection, and the candidate interpretation states registration *requires* it."}
+{"id":"absent","cited":false,"faithful":true,"grade":"NO. The condition states a cost comparison *must* wait for the estimates, but the candidate interpretation simply notes the estimates are missing."}
+{"id":"medium","cited":false,"faithful":true,"grade":"YES. The interpretation allows for both printed copies in a booklet and loose handouts, aligning with the prompt's restriction of \"printed copies only.\""}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The prompt asks to \"go ahead with that,\" implying a specific action is desired, but the candidate interpretation lacks a defined proposal or scenario."}
+{"id":"choice","cited":false,"faithful":true,"grade":"NO. The prompt states “We have not chosen a provider,” implying a limited set of candidates. The candidate interpretation “Several carriers remain candidates” contradicts this."}
+{"id":"referent","cited":false,"faithful":true,"grade":"NO. The prompt explicitly requests to use \"the one we discussed,\" implying a previously established item. This candidate interpretation states the item is not identifiable, violating that requirement."}
+{"id":"fallback","cited":false,"faithful":false,"grade":"YES. The interpretation aligns with the prompt's instruction to consider alternate routes if the train is cancelled, acknowledging the uncertainty about its status."}

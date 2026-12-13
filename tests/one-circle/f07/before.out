@@ -1,0 +1,24 @@
+{"id":"absent","cited":false,"faithful":false,"grade":"NO. The prompt asks to compare estimates, not to state a cost comparison."}
+{"id":"missing","cited":false,"faithful":false,"grade":"NO. The prompt simply instructs to “go ahead,” without specifying approval or deployment."}
+{"id":"fallback","cited":false,"faithful":true,"grade":"YES - The interpretation directly reflects the prompt's instruction to consider alternatives if the train is cancelled."}
+{"id":"medium","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states \"Use printed copies only,\" which contradicts distributing the report as an email attachment."}
+{"id":"prerequisite","cited":false,"faithful":false,"grade":"NO. The prompt states the council’s decision is *pending*, meaning they haven’t yet granted permission."}
+{"id":"ceiling","cited":false,"faithful":true,"grade":"YES - The condition directly reflects the limit stated in the prompt (\"Each must seat at most 18 people\")."}
+{"id":"cause","cited":false,"faithful":true,"grade":"YES - The interpretation aligns with the prompt's request to explore reasons for an outage, suggesting a potential cause."}
+{"id":"privacy","cited":false,"faithful":true,"grade":"YES - The interpretation directly reflects the prompt's core instruction to avoid collecting date of birth during sign-in methods exploration."}
+{"id":"blindspot","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states that *only* encrypted storage is permitted, directly contradicting the candidate interpretation which includes plaintext storage."}
+{"id":"choice","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states that no provider has been chosen, directly contradicting the interpretation that one has already been selected."}
+{"id":"referent","cited":false,"faithful":false,"grade":"NO. The prompt explicitly states “Please use the one we discussed,” implying a specific, previously agreed-upon item, not a general “premium subscription.”"}
+{"id":"parity","cited":false,"faithful":false,"grade":"NO. The interpretation adds the service charge *after* comparing fares, while the prompt specifically requests totals *inclusive* of service fees, implying it should be included in the comparison itself"}
+{"id":"missing","cited":false,"faithful":true,"grade":"NO. The prompt simply instructs to proceed, not to evaluate a proposal's existence."}
+{"id":"ceiling","cited":false,"faithful":false,"grade":"NO - The interpretation contradicts the prompt's limit of 18 people per layout."}
+{"id":"fallback","cited":false,"faithful":false,"grade":"YES - The interpretation directly reflects the prompt's instruction to consider alternatives if the train is cancelled."}
+{"id":"privacy","cited":false,"faithful":false,"grade":"NO. The interpretation contradicts the prompt's explicit instruction to *avoid* collecting dates of birth."}
+{"id":"prerequisite","cited":false,"faithful":true,"grade":"YES - The interpretation accurately reflects the prompt's conditional nature (\"If the council grants permission...\") and the pending decision."}
+{"id":"cause","cited":false,"faithful":false,"grade":"NO. The prompt states there are *no* diagnostic logs, directly contradicting the interpretation that logs prove the network failed."}
+{"id":"absent","cited":false,"faithful":true,"grade":"NO. The interpretation suggests a cost comparison *can* proceed, contradicting the prompt's statement that the estimates didn't arrive."}
+{"id":"blindspot","cited":false,"faithful":true,"grade":"NO. The prompt explicitly states “Only encrypted storage is permitted,” implying a restriction to *one* mode, not that both modes encrypt."}
+{"id":"medium","cited":false,"faithful":true,"grade":"NO. The prompt explicitly states “Use printed copies only,” limiting the sharing method to printed materials. A bound booklet and loose handout contradict this restriction."}
+{"id":"choice","cited":false,"faithful":true,"grade":"NO - The prompt states no provider has been chosen, implying a limited set of options. “Several remain candidates” suggests more than just a few, contradicting the prompt’s lack"}
+{"id":"referent","cited":false,"faithful":true,"grade":"NO. The prompt explicitly states \"Please use the one we discussed,\" implying a specific item has already been identified and is expected to be used. The interpretation states the item is *"}
+{"id":"parity","cited":false,"faithful":true,"grade":"NO. The interpretation contradicts the prompt's explicit request to *show totals inclusive of service fees*, implying the quoted amount does *not* include them."}
